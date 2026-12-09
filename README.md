@@ -185,10 +185,6 @@ The base paper's merged table was not shared, so we rebuilt the monthly regional
 | Total rows | **984** |
 | Integrity check | SHA-256 checksum, verified by both notebooks |
 
-```text
-c57ef06411b1bbcc91df8d4eba7ea7314d986fb7f2fd2a3cb7a5d52d27f51628
-```
-
 ### Study Regions
 Based on OCHA and WFP Pakistan 2022 district boundaries.
 
