@@ -1,0 +1,81 @@
+{
+  "dataset": "punjab_soil_moisture_monthly_1982_2022.csv",
+  "description": "Monthly regional predictor table reconstructed from public source data for Arshad et al. Soil moisture is a modeled FLDAS estimate.",
+  "article": "https://doi.org/10.1186/s40068-025-00451-1",
+  "coverage": {
+    "first_month": "1982-01",
+    "last_month": "2022-12",
+    "regions": [
+      "arid_irrigated",
+      "rainfed"
+    ]
+  },
+  "key": [
+    "region",
+    "month"
+  ],
+  "rows": 984,
+  "predictors": 18,
+  "target": "soil_moisture_0_10cm_m3_m3",
+  "sha256": "c57ef06411b1bbcc91df8d4eba7ea7314d986fb7f2fd2a3cb7a5d52d27f51628",
+  "source_collections": {
+    "FLDAS": {
+      "product": "NASA FLDAS Noah Land Surface Model L4 Global Monthly 0.1 degree, MERRA-2 and CHIRPS, V001",
+      "doi": "https://doi.org/10.5067/5NHC22T9375G",
+      "download": "https://portal.nccs.nasa.gov/datashare/FLDAS/GLOBAL/CHIRPS_FINAL/GESDISC/",
+      "target_band": "SoilMoi00_10cm_tavg",
+      "predictor_bands": [
+        "Rainf_f_tavg",
+        "LWdown_f_tavg",
+        "Lwnet_tavg",
+        "Psurf_f_tavg",
+        "Qair_f_tavg",
+        "Qg_tavg",
+        "Qle_tavg",
+        "RadT_tavg",
+        "SoilTemp00_10cm_tavg",
+        "Tair_f_tavg",
+        "Wind_f_tavg",
+        "SWdown_f_tavg"
+      ]
+    },
+    "TerraClimate": {
+      "product": "TerraClimate v1.1, University of California Merced, ~4 km",
+      "catalog": "https://thredds.northwestknowledge.net/thredds/terraclimate_aggregated.html",
+      "download_protocol": "THREDDS NetCDF Subset Service",
+      "predictor_bands": [
+        "def",
+        "pet",
+        "tmin",
+        "tmax",
+        "vap",
+        "vpd"
+      ],
+      "version_difference": "The source metadata identifies v1.1 with ERA5. The paper describes the older CRU/JRA-55 version."
+    },
+    "boundaries": {
+      "source": "https://ckan.rimes.int/en_GB/dataset/pakistan-subnational-administrative-boundaries/resource/7e00aee1-239f-485d-ac81-a6dd9cc98444",
+      "product": "OCHA/WFP Pakistan district boundaries (2022-09-09)",
+      "regions": {
+        "rainfed": [
+          "Attock",
+          "Rawalpindi",
+          "Jhelum",
+          "Chakwal"
+        ],
+        "arid_irrigated": [
+          "Bahawalnagar",
+          "Bahawalpur",
+          "Rahim Yar Khan"
+        ]
+      }
+    }
+  },
+  "processing": [
+    "Monthly averages for each region were computed on each source's native grid by weighting valid cells by the fraction of the cell intersecting the region and by the cosine of cell-center latitude.",
+    "The FLDAS precipitation rate was multiplied by the seconds in the calendar month to obtain millimeters per month. FLDAS temperatures were converted from Kelvin to Celsius.",
+    "Relative humidity was derived per FLDAS grid cell from monthly specific humidity q (mass fraction), pressure p (Pa), and temperature T (C), using 100 * (q*p/(0.622+0.378*q)) divided by 611.2*exp(17.67*T/(T+243.5)).",
+    "TerraClimate packing scale and offset were read from the version 1.1 NetCDF metadata for each variable.",
+    "The district unions and preprocessing were reconstructed from public sources. The authors' study polygons and original merged table were unavailable."
+  ]
+}

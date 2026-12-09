@@ -1,0 +1,59 @@
+{
+  "phase": 2,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.10.9",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "nbconvert": "7.17.2"
+  },
+  "seed": 42,
+  "dataset_checksum": "c57ef06411b1bbcc91df8d4eba7ea7314d986fb7f2fd2a3cb7a5d52d27f51628",
+  "rows": 984,
+  "target": "soil_moisture_0_10cm_m3_m3",
+  "holdout_start": "2014-10-01",
+  "predictor_groups": {
+    "recent": [
+      "available_rainfall_mm",
+      "available_downward_longwave_radiation_w_m2",
+      "available_net_longwave_radiation_w_m2",
+      "available_surface_pressure_pa",
+      "available_relative_humidity_pct",
+      "available_soil_heat_flux_w_m2",
+      "available_latent_heat_net_flux_w_m2",
+      "available_surface_radiative_temperature_c",
+      "available_soil_temperature_0_10cm_c",
+      "available_air_temperature_c",
+      "available_wind_speed_m_s",
+      "available_downward_shortwave_radiation_w_m2",
+      "available_climate_water_deficit_mm",
+      "available_reference_evapotranspiration_mm",
+      "available_minimum_temperature_c",
+      "available_maximum_temperature_c",
+      "available_vapor_pressure_kpa",
+      "available_vapor_pressure_deficit_kpa",
+      "available_soil_moisture",
+      "season_sin",
+      "season_cos"
+    ],
+    "history": [
+      "soil_moisture_one_month_earlier",
+      "soil_moisture_two_months_earlier",
+      "rainfall_mm_3_month_total",
+      "rainfall_mm_6_month_total",
+      "climate_water_deficit_mm_3_month_total",
+      "climate_water_deficit_mm_6_month_total",
+      "reference_evapotranspiration_mm_3_month_total",
+      "reference_evapotranspiration_mm_6_month_total"
+    ]
+  },
+  "primary_availability_lag_months": 1,
+  "delayed_availability_lag_months": 2,
+  "bootstrap_block_months": 12,
+  "bootstrap_draws": 2000
+}

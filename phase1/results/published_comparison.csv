@@ -1,0 +1,5 @@
+region,representation,model,published_r2,reconstructed_r2,reconstructed_rmse
+arid_irrigated,Raw predictors,Gradient Boosting,0.845,0.9401439427,0.008461517639
+arid_irrigated,t-SNE (2D),Gradient Boosting,0.8898,0.8668859558,0.01261845404
+rainfed,Raw predictors,Random Forest,0.6768,0.8502265142,0.01629275419
+rainfed,t-SNE (3D),Gradient Boosting,0.7543,0.6325296919,0.02552044033

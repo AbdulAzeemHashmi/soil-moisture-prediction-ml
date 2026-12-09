@@ -1,0 +1,63 @@
+{
+  "phase": 1,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "openTSNE": "1.0.4",
+    "matplotlib": "3.10.9",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "nbconvert": "7.17.2"
+  },
+  "seed": 42,
+  "dataset_checksum": "c57ef06411b1bbcc91df8d4eba7ea7314d986fb7f2fd2a3cb7a5d52d27f51628",
+  "rows": 984,
+  "target": "soil_moisture_0_10cm_m3_m3",
+  "holdout_start": "2014-10-01",
+  "predictors": [
+    "rainfall_mm",
+    "downward_longwave_radiation_w_m2",
+    "net_longwave_radiation_w_m2",
+    "surface_pressure_pa",
+    "relative_humidity_pct",
+    "soil_heat_flux_w_m2",
+    "latent_heat_net_flux_w_m2",
+    "surface_radiative_temperature_c",
+    "soil_temperature_0_10cm_c",
+    "air_temperature_c",
+    "wind_speed_m_s",
+    "downward_shortwave_radiation_w_m2",
+    "climate_water_deficit_mm",
+    "reference_evapotranspiration_mm",
+    "minimum_temperature_c",
+    "maximum_temperature_c",
+    "vapor_pressure_kpa",
+    "vapor_pressure_deficit_kpa"
+  ],
+  "region_summary": [
+    {
+      "region": "arid_irrigated",
+      "months": 492,
+      "mean_m3_m3": 0.17584717718414636,
+      "std_m3_m3": 0.02788725502370792,
+      "min_m3_m3": 0.1454593312,
+      "max_m3_m3": 0.3247207454,
+      "mean_annual_rainfall_mm": 162.2935436128982
+    },
+    {
+      "region": "rainfed",
+      "months": 492,
+      "mean_m3_m3": 0.2546527409876016,
+      "std_m3_m3": 0.04319778264726332,
+      "min_m3_m3": 0.1690876782,
+      "max_m3_m3": 0.3736771513,
+      "mean_annual_rainfall_mm": 803.6168316847488
+    }
+  ],
+  "validation_windows": 5,
+  "validation_block_months": 36
+}

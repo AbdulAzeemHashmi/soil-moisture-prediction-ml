@@ -1,0 +1,1981 @@
+region,month,model,representation,actual,prediction
+arid_irrigated,2014-10-01,Climatology,Calendar month,0.1545682174,0.1623995816
+arid_irrigated,2014-11-01,Climatology,Calendar month,0.1478300477,0.1505091808
+arid_irrigated,2014-12-01,Climatology,Calendar month,0.1459795822,0.1523784114
+arid_irrigated,2015-01-01,Climatology,Calendar month,0.1493595483,0.1646587337
+arid_irrigated,2015-02-01,Climatology,Calendar month,0.1714524709,0.1723019188
+arid_irrigated,2015-03-01,Climatology,Calendar month,0.1862235438,0.1649888645
+arid_irrigated,2015-04-01,Climatology,Calendar month,0.1912842295,0.1652285396
+arid_irrigated,2015-05-01,Climatology,Calendar month,0.1657327875,0.163912139
+arid_irrigated,2015-06-01,Climatology,Calendar month,0.1828408276,0.1723537902
+arid_irrigated,2015-07-01,Climatology,Calendar month,0.2329917546,0.2068054951
+arid_irrigated,2015-08-01,Climatology,Calendar month,0.252248633,0.2182202192
+arid_irrigated,2015-09-01,Climatology,Calendar month,0.1778780546,0.1862654422
+arid_irrigated,2015-10-01,Climatology,Calendar month,0.16643239,0.1623995816
+arid_irrigated,2015-11-01,Climatology,Calendar month,0.1518997821,0.1505091808
+arid_irrigated,2015-12-01,Climatology,Calendar month,0.154416316,0.1523784114
+arid_irrigated,2016-01-01,Climatology,Calendar month,0.157913345,0.1646587337
+arid_irrigated,2016-02-01,Climatology,Calendar month,0.155801486,0.1723019188
+arid_irrigated,2016-03-01,Climatology,Calendar month,0.1771098841,0.1649888645
+arid_irrigated,2016-04-01,Climatology,Calendar month,0.2004655557,0.1652285396
+arid_irrigated,2016-05-01,Climatology,Calendar month,0.1764475675,0.163912139
+arid_irrigated,2016-06-01,Climatology,Calendar month,0.1762462078,0.1723537902
+arid_irrigated,2016-07-01,Climatology,Calendar month,0.2314259154,0.2068054951
+arid_irrigated,2016-08-01,Climatology,Calendar month,0.2704491748,0.2182202192
+arid_irrigated,2016-09-01,Climatology,Calendar month,0.1898962111,0.1862654422
+arid_irrigated,2016-10-01,Climatology,Calendar month,0.1659234268,0.1623995816
+arid_irrigated,2016-11-01,Climatology,Calendar month,0.1512382862,0.1505091808
+arid_irrigated,2016-12-01,Climatology,Calendar month,0.1479656054,0.1523784114
+arid_irrigated,2017-01-01,Climatology,Calendar month,0.1700249654,0.1646587337
+arid_irrigated,2017-02-01,Climatology,Calendar month,0.1918363642,0.1723019188
+arid_irrigated,2017-03-01,Climatology,Calendar month,0.1639586485,0.1649888645
+arid_irrigated,2017-04-01,Climatology,Calendar month,0.1565625314,0.1652285396
+arid_irrigated,2017-05-01,Climatology,Calendar month,0.2014810108,0.163912139
+arid_irrigated,2017-06-01,Climatology,Calendar month,0.2100946955,0.1723537902
+arid_irrigated,2017-07-01,Climatology,Calendar month,0.2616249478,0.2068054951
+arid_irrigated,2017-08-01,Climatology,Calendar month,0.2128448325,0.2182202192
+arid_irrigated,2017-09-01,Climatology,Calendar month,0.2160281399,0.1862654422
+arid_irrigated,2017-10-01,Climatology,Calendar month,0.1636943741,0.1623995816
+arid_irrigated,2017-11-01,Climatology,Calendar month,0.1516569534,0.1505091808
+arid_irrigated,2017-12-01,Climatology,Calendar month,0.1619328306,0.1523784114
+arid_irrigated,2018-01-01,Climatology,Calendar month,0.1738442285,0.1646587337
+arid_irrigated,2018-02-01,Climatology,Calendar month,0.164587964,0.1723019188
+arid_irrigated,2018-03-01,Climatology,Calendar month,0.161208002,0.1649888645
+arid_irrigated,2018-04-01,Climatology,Calendar month,0.1682547496,0.1652285396
+arid_irrigated,2018-05-01,Climatology,Calendar month,0.1651131606,0.163912139
+arid_irrigated,2018-06-01,Climatology,Calendar month,0.1745922481,0.1723537902
+arid_irrigated,2018-07-01,Climatology,Calendar month,0.2435811316,0.2068054951
+arid_irrigated,2018-08-01,Climatology,Calendar month,0.2178601611,0.2182202192
+arid_irrigated,2018-09-01,Climatology,Calendar month,0.1719877081,0.1862654422
+arid_irrigated,2018-10-01,Climatology,Calendar month,0.1575615659,0.1623995816
+arid_irrigated,2018-11-01,Climatology,Calendar month,0.1497430938,0.1505091808
+arid_irrigated,2018-12-01,Climatology,Calendar month,0.1577043534,0.1523784114
+arid_irrigated,2019-01-01,Climatology,Calendar month,0.1835570819,0.1646587337
+arid_irrigated,2019-02-01,Climatology,Calendar month,0.2066791814,0.1723019188
+arid_irrigated,2019-03-01,Climatology,Calendar month,0.1967483603,0.1649888645
+arid_irrigated,2019-04-01,Climatology,Calendar month,0.1831631221,0.1652285396
+arid_irrigated,2019-05-01,Climatology,Calendar month,0.1897569044,0.163912139
+arid_irrigated,2019-06-01,Climatology,Calendar month,0.1823390172,0.1723537902
+arid_irrigated,2019-07-01,Climatology,Calendar month,0.191929165,0.2068054951
+arid_irrigated,2019-08-01,Climatology,Calendar month,0.2494063458,0.2182202192
+arid_irrigated,2019-09-01,Climatology,Calendar month,0.2199260643,0.1862654422
+arid_irrigated,2019-10-01,Climatology,Calendar month,0.1857466513,0.1623995816
+arid_irrigated,2019-11-01,Climatology,Calendar month,0.1693816335,0.1505091808
+arid_irrigated,2019-12-01,Climatology,Calendar month,0.1862897701,0.1523784114
+arid_irrigated,2020-01-01,Climatology,Calendar month,0.2021637135,0.1646587337
+arid_irrigated,2020-02-01,Climatology,Calendar month,0.1789861998,0.1723019188
+arid_irrigated,2020-03-01,Climatology,Calendar month,0.1862496583,0.1649888645
+arid_irrigated,2020-04-01,Climatology,Calendar month,0.1999388362,0.1652285396
+arid_irrigated,2020-05-01,Climatology,Calendar month,0.1796575899,0.163912139
+arid_irrigated,2020-06-01,Climatology,Calendar month,0.1784258377,0.1723537902
+arid_irrigated,2020-07-01,Climatology,Calendar month,0.2138388612,0.2068054951
+arid_irrigated,2020-08-01,Climatology,Calendar month,0.2383630666,0.2182202192
+arid_irrigated,2020-09-01,Climatology,Calendar month,0.2396449163,0.1862654422
+arid_irrigated,2020-10-01,Climatology,Calendar month,0.1596893603,0.1623995816
+arid_irrigated,2020-11-01,Climatology,Calendar month,0.1527677384,0.1505091808
+arid_irrigated,2020-12-01,Climatology,Calendar month,0.1536029116,0.1523784114
+arid_irrigated,2021-01-01,Climatology,Calendar month,0.1621822038,0.1646587337
+arid_irrigated,2021-02-01,Climatology,Calendar month,0.1547984333,0.1723019188
+arid_irrigated,2021-03-01,Climatology,Calendar month,0.1595530891,0.1649888645
+arid_irrigated,2021-04-01,Climatology,Calendar month,0.1705740003,0.1652285396
+arid_irrigated,2021-05-01,Climatology,Calendar month,0.1881559616,0.163912139
+arid_irrigated,2021-06-01,Climatology,Calendar month,0.1938888855,0.1723537902
+arid_irrigated,2021-07-01,Climatology,Calendar month,0.2199542562,0.2068054951
+arid_irrigated,2021-08-01,Climatology,Calendar month,0.1934314672,0.2182202192
+arid_irrigated,2021-09-01,Climatology,Calendar month,0.2101732665,0.1862654422
+arid_irrigated,2021-10-01,Climatology,Calendar month,0.1912732923,0.1623995816
+arid_irrigated,2021-11-01,Climatology,Calendar month,0.1564256744,0.1505091808
+arid_irrigated,2021-12-01,Climatology,Calendar month,0.1569004789,0.1523784114
+arid_irrigated,2022-01-01,Climatology,Calendar month,0.2161898499,0.1646587337
+arid_irrigated,2022-02-01,Climatology,Calendar month,0.1722005708,0.1723019188
+arid_irrigated,2022-03-01,Climatology,Calendar month,0.1566958838,0.1649888645
+arid_irrigated,2022-04-01,Climatology,Calendar month,0.1539140867,0.1652285396
+arid_irrigated,2022-05-01,Climatology,Calendar month,0.1512321512,0.163912139
+arid_irrigated,2022-06-01,Climatology,Calendar month,0.1833655486,0.1723537902
+arid_irrigated,2022-07-01,Climatology,Calendar month,0.3234545509,0.2068054951
+arid_irrigated,2022-08-01,Climatology,Calendar month,0.3247207454,0.2182202192
+arid_irrigated,2022-09-01,Climatology,Calendar month,0.2013407399,0.1862654422
+arid_irrigated,2022-10-01,Climatology,Calendar month,0.1680949623,0.1623995816
+arid_irrigated,2022-11-01,Climatology,Calendar month,0.1540521011,0.1505091808
+arid_irrigated,2022-12-01,Climatology,Calendar month,0.1507382209,0.1523784114
+arid_irrigated,2014-10-01,Random Forest,Raw predictors,0.1545682174,0.1587495947
+arid_irrigated,2014-11-01,Random Forest,Raw predictors,0.1478300477,0.1502285556
+arid_irrigated,2014-12-01,Random Forest,Raw predictors,0.1459795822,0.1502282067
+arid_irrigated,2015-01-01,Random Forest,Raw predictors,0.1493595483,0.1600594811
+arid_irrigated,2015-02-01,Random Forest,Raw predictors,0.1714524709,0.1778706655
+arid_irrigated,2015-03-01,Random Forest,Raw predictors,0.1862235438,0.1863193842
+arid_irrigated,2015-04-01,Random Forest,Raw predictors,0.1912842295,0.1844325053
+arid_irrigated,2015-05-01,Random Forest,Raw predictors,0.1657327875,0.167178924
+arid_irrigated,2015-06-01,Random Forest,Raw predictors,0.1828408276,0.1762479077
+arid_irrigated,2015-07-01,Random Forest,Raw predictors,0.2329917546,0.2356766579
+arid_irrigated,2015-08-01,Random Forest,Raw predictors,0.252248633,0.2444673953
+arid_irrigated,2015-09-01,Random Forest,Raw predictors,0.1778780546,0.1903171987
+arid_irrigated,2015-10-01,Random Forest,Raw predictors,0.16643239,0.1647396472
+arid_irrigated,2015-11-01,Random Forest,Raw predictors,0.1518997821,0.1529666496
+arid_irrigated,2015-12-01,Random Forest,Raw predictors,0.154416316,0.1532557998
+arid_irrigated,2016-01-01,Random Forest,Raw predictors,0.157913345,0.161037588
+arid_irrigated,2016-02-01,Random Forest,Raw predictors,0.155801486,0.1585265307
+arid_irrigated,2016-03-01,Random Forest,Raw predictors,0.1771098841,0.1868940541
+arid_irrigated,2016-04-01,Random Forest,Raw predictors,0.2004655557,0.1887442616
+arid_irrigated,2016-05-01,Random Forest,Raw predictors,0.1764475675,0.1742219343
+arid_irrigated,2016-06-01,Random Forest,Raw predictors,0.1762462078,0.1815599588
+arid_irrigated,2016-07-01,Random Forest,Raw predictors,0.2314259154,0.2211066807
+arid_irrigated,2016-08-01,Random Forest,Raw predictors,0.2704491748,0.2571915153
+arid_irrigated,2016-09-01,Random Forest,Raw predictors,0.1898962111,0.187927545
+arid_irrigated,2016-10-01,Random Forest,Raw predictors,0.1659234268,0.1648600603
+arid_irrigated,2016-11-01,Random Forest,Raw predictors,0.1512382862,0.1511531439
+arid_irrigated,2016-12-01,Random Forest,Raw predictors,0.1479656054,0.1504630663
+arid_irrigated,2017-01-01,Random Forest,Raw predictors,0.1700249654,0.1770731131
+arid_irrigated,2017-02-01,Random Forest,Raw predictors,0.1918363642,0.175780138
+arid_irrigated,2017-03-01,Random Forest,Raw predictors,0.1639586485,0.1661354411
+arid_irrigated,2017-04-01,Random Forest,Raw predictors,0.1565625314,0.1588641654
+arid_irrigated,2017-05-01,Random Forest,Raw predictors,0.2014810108,0.1876203592
+arid_irrigated,2017-06-01,Random Forest,Raw predictors,0.2100946955,0.2003727674
+arid_irrigated,2017-07-01,Random Forest,Raw predictors,0.2616249478,0.2460892559
+arid_irrigated,2017-08-01,Random Forest,Raw predictors,0.2128448325,0.2224345363
+arid_irrigated,2017-09-01,Random Forest,Raw predictors,0.2160281399,0.2052455948
+arid_irrigated,2017-10-01,Random Forest,Raw predictors,0.1636943741,0.1647139704
+arid_irrigated,2017-11-01,Random Forest,Raw predictors,0.1516569534,0.1522641121
+arid_irrigated,2017-12-01,Random Forest,Raw predictors,0.1619328306,0.1608967747
+arid_irrigated,2018-01-01,Random Forest,Raw predictors,0.1738442285,0.1610139938
+arid_irrigated,2018-02-01,Random Forest,Raw predictors,0.164587964,0.1682121753
+arid_irrigated,2018-03-01,Random Forest,Raw predictors,0.161208002,0.161606797
+arid_irrigated,2018-04-01,Random Forest,Raw predictors,0.1682547496,0.1666738436
+arid_irrigated,2018-05-01,Random Forest,Raw predictors,0.1651131606,0.1613025762
+arid_irrigated,2018-06-01,Random Forest,Raw predictors,0.1745922481,0.1769528736
+arid_irrigated,2018-07-01,Random Forest,Raw predictors,0.2435811316,0.2340875881
+arid_irrigated,2018-08-01,Random Forest,Raw predictors,0.2178601611,0.2208640189
+arid_irrigated,2018-09-01,Random Forest,Raw predictors,0.1719877081,0.1747827021
+arid_irrigated,2018-10-01,Random Forest,Raw predictors,0.1575615659,0.1571284491
+arid_irrigated,2018-11-01,Random Forest,Raw predictors,0.1497430938,0.151910628
+arid_irrigated,2018-12-01,Random Forest,Raw predictors,0.1577043534,0.1529494981
+arid_irrigated,2019-01-01,Random Forest,Raw predictors,0.1835570819,0.1782774529
+arid_irrigated,2019-02-01,Random Forest,Raw predictors,0.2066791814,0.1929886459
+arid_irrigated,2019-03-01,Random Forest,Raw predictors,0.1967483603,0.1874630517
+arid_irrigated,2019-04-01,Random Forest,Raw predictors,0.1831631221,0.1801307954
+arid_irrigated,2019-05-01,Random Forest,Raw predictors,0.1897569044,0.1841688369
+arid_irrigated,2019-06-01,Random Forest,Raw predictors,0.1823390172,0.1794354368
+arid_irrigated,2019-07-01,Random Forest,Raw predictors,0.191929165,0.2018423891
+arid_irrigated,2019-08-01,Random Forest,Raw predictors,0.2494063458,0.2476605932
+arid_irrigated,2019-09-01,Random Forest,Raw predictors,0.2199260643,0.2204980963
+arid_irrigated,2019-10-01,Random Forest,Raw predictors,0.1857466513,0.1789201254
+arid_irrigated,2019-11-01,Random Forest,Raw predictors,0.1693816335,0.171194296
+arid_irrigated,2019-12-01,Random Forest,Raw predictors,0.1862897701,0.1674500595
+arid_irrigated,2020-01-01,Random Forest,Raw predictors,0.2021637135,0.1885724018
+arid_irrigated,2020-02-01,Random Forest,Raw predictors,0.1789861998,0.1712863698
+arid_irrigated,2020-03-01,Random Forest,Raw predictors,0.1862496583,0.1991278028
+arid_irrigated,2020-04-01,Random Forest,Raw predictors,0.1999388362,0.1850987968
+arid_irrigated,2020-05-01,Random Forest,Raw predictors,0.1796575899,0.1737796167
+arid_irrigated,2020-06-01,Random Forest,Raw predictors,0.1784258377,0.1724255249
+arid_irrigated,2020-07-01,Random Forest,Raw predictors,0.2138388612,0.2115593199
+arid_irrigated,2020-08-01,Random Forest,Raw predictors,0.2383630666,0.2483244624
+arid_irrigated,2020-09-01,Random Forest,Raw predictors,0.2396449163,0.2297664429
+arid_irrigated,2020-10-01,Random Forest,Raw predictors,0.1596893603,0.1644105852
+arid_irrigated,2020-11-01,Random Forest,Raw predictors,0.1527677384,0.1523635077
+arid_irrigated,2020-12-01,Random Forest,Raw predictors,0.1536029116,0.1566798688
+arid_irrigated,2021-01-01,Random Forest,Raw predictors,0.1621822038,0.1622433877
+arid_irrigated,2021-02-01,Random Forest,Raw predictors,0.1547984333,0.1580890863
+arid_irrigated,2021-03-01,Random Forest,Raw predictors,0.1595530891,0.1684507087
+arid_irrigated,2021-04-01,Random Forest,Raw predictors,0.1705740003,0.1665514965
+arid_irrigated,2021-05-01,Random Forest,Raw predictors,0.1881559616,0.1848161251
+arid_irrigated,2021-06-01,Random Forest,Raw predictors,0.1938888855,0.1894361454
+arid_irrigated,2021-07-01,Random Forest,Raw predictors,0.2199542562,0.2177676073
+arid_irrigated,2021-08-01,Random Forest,Raw predictors,0.1934314672,0.1942499923
+arid_irrigated,2021-09-01,Random Forest,Raw predictors,0.2101732665,0.2316940936
+arid_irrigated,2021-10-01,Random Forest,Raw predictors,0.1912732923,0.1815570531
+arid_irrigated,2021-11-01,Random Forest,Raw predictors,0.1564256744,0.1521561137
+arid_irrigated,2021-12-01,Random Forest,Raw predictors,0.1569004789,0.1541327812
+arid_irrigated,2022-01-01,Random Forest,Raw predictors,0.2161898499,0.1991336338
+arid_irrigated,2022-02-01,Random Forest,Raw predictors,0.1722005708,0.1690804588
+arid_irrigated,2022-03-01,Random Forest,Raw predictors,0.1566958838,0.1617455311
+arid_irrigated,2022-04-01,Random Forest,Raw predictors,0.1539140867,0.1557223414
+arid_irrigated,2022-05-01,Random Forest,Raw predictors,0.1512321512,0.1535597813
+arid_irrigated,2022-06-01,Random Forest,Raw predictors,0.1833655486,0.1814647939
+arid_irrigated,2022-07-01,Random Forest,Raw predictors,0.3234545509,0.2727737419
+arid_irrigated,2022-08-01,Random Forest,Raw predictors,0.3247207454,0.2668812918
+arid_irrigated,2022-09-01,Random Forest,Raw predictors,0.2013407399,0.2057756515
+arid_irrigated,2022-10-01,Random Forest,Raw predictors,0.1680949623,0.1727197538
+arid_irrigated,2022-11-01,Random Forest,Raw predictors,0.1540521011,0.1579146551
+arid_irrigated,2022-12-01,Random Forest,Raw predictors,0.1507382209,0.1549042909
+arid_irrigated,2014-10-01,Gradient Boosting,Raw predictors,0.1545682174,0.1566991788
+arid_irrigated,2014-11-01,Gradient Boosting,Raw predictors,0.1478300477,0.1495003314
+arid_irrigated,2014-12-01,Gradient Boosting,Raw predictors,0.1459795822,0.1492241935
+arid_irrigated,2015-01-01,Gradient Boosting,Raw predictors,0.1493595483,0.1571155367
+arid_irrigated,2015-02-01,Gradient Boosting,Raw predictors,0.1714524709,0.177433749
+arid_irrigated,2015-03-01,Gradient Boosting,Raw predictors,0.1862235438,0.1848918455
+arid_irrigated,2015-04-01,Gradient Boosting,Raw predictors,0.1912842295,0.1858309617
+arid_irrigated,2015-05-01,Gradient Boosting,Raw predictors,0.1657327875,0.1659986065
+arid_irrigated,2015-06-01,Gradient Boosting,Raw predictors,0.1828408276,0.1769211085
+arid_irrigated,2015-07-01,Gradient Boosting,Raw predictors,0.2329917546,0.2331297593
+arid_irrigated,2015-08-01,Gradient Boosting,Raw predictors,0.252248633,0.2549194006
+arid_irrigated,2015-09-01,Gradient Boosting,Raw predictors,0.1778780546,0.1873223994
+arid_irrigated,2015-10-01,Gradient Boosting,Raw predictors,0.16643239,0.1641793258
+arid_irrigated,2015-11-01,Gradient Boosting,Raw predictors,0.1518997821,0.1521522466
+arid_irrigated,2015-12-01,Gradient Boosting,Raw predictors,0.154416316,0.1547320661
+arid_irrigated,2016-01-01,Gradient Boosting,Raw predictors,0.157913345,0.1563822565
+arid_irrigated,2016-02-01,Gradient Boosting,Raw predictors,0.155801486,0.1592038992
+arid_irrigated,2016-03-01,Gradient Boosting,Raw predictors,0.1771098841,0.1854269324
+arid_irrigated,2016-04-01,Gradient Boosting,Raw predictors,0.2004655557,0.1926674387
+arid_irrigated,2016-05-01,Gradient Boosting,Raw predictors,0.1764475675,0.1742515113
+arid_irrigated,2016-06-01,Gradient Boosting,Raw predictors,0.1762462078,0.1840324602
+arid_irrigated,2016-07-01,Gradient Boosting,Raw predictors,0.2314259154,0.229887359
+arid_irrigated,2016-08-01,Gradient Boosting,Raw predictors,0.2704491748,0.2696864386
+arid_irrigated,2016-09-01,Gradient Boosting,Raw predictors,0.1898962111,0.1903441495
+arid_irrigated,2016-10-01,Gradient Boosting,Raw predictors,0.1659234268,0.1666023198
+arid_irrigated,2016-11-01,Gradient Boosting,Raw predictors,0.1512382862,0.1523618968
+arid_irrigated,2016-12-01,Gradient Boosting,Raw predictors,0.1479656054,0.1490250799
+arid_irrigated,2017-01-01,Gradient Boosting,Raw predictors,0.1700249654,0.1810055884
+arid_irrigated,2017-02-01,Gradient Boosting,Raw predictors,0.1918363642,0.1854186511
+arid_irrigated,2017-03-01,Gradient Boosting,Raw predictors,0.1639586485,0.1636862793
+arid_irrigated,2017-04-01,Gradient Boosting,Raw predictors,0.1565625314,0.1583729239
+arid_irrigated,2017-05-01,Gradient Boosting,Raw predictors,0.2014810108,0.1980602333
+arid_irrigated,2017-06-01,Gradient Boosting,Raw predictors,0.2100946955,0.1964717218
+arid_irrigated,2017-07-01,Gradient Boosting,Raw predictors,0.2616249478,0.2557005797
+arid_irrigated,2017-08-01,Gradient Boosting,Raw predictors,0.2128448325,0.2193881156
+arid_irrigated,2017-09-01,Gradient Boosting,Raw predictors,0.2160281399,0.2142318332
+arid_irrigated,2017-10-01,Gradient Boosting,Raw predictors,0.1636943741,0.1669404169
+arid_irrigated,2017-11-01,Gradient Boosting,Raw predictors,0.1516569534,0.1531165623
+arid_irrigated,2017-12-01,Gradient Boosting,Raw predictors,0.1619328306,0.1601161509
+arid_irrigated,2018-01-01,Gradient Boosting,Raw predictors,0.1738442285,0.1655555557
+arid_irrigated,2018-02-01,Gradient Boosting,Raw predictors,0.164587964,0.1670053605
+arid_irrigated,2018-03-01,Gradient Boosting,Raw predictors,0.161208002,0.1610777752
+arid_irrigated,2018-04-01,Gradient Boosting,Raw predictors,0.1682547496,0.1657609778
+arid_irrigated,2018-05-01,Gradient Boosting,Raw predictors,0.1651131606,0.1621829381
+arid_irrigated,2018-06-01,Gradient Boosting,Raw predictors,0.1745922481,0.1761914479
+arid_irrigated,2018-07-01,Gradient Boosting,Raw predictors,0.2435811316,0.2400351553
+arid_irrigated,2018-08-01,Gradient Boosting,Raw predictors,0.2178601611,0.2192959166
+arid_irrigated,2018-09-01,Gradient Boosting,Raw predictors,0.1719877081,0.1746956047
+arid_irrigated,2018-10-01,Gradient Boosting,Raw predictors,0.1575615659,0.1574266867
+arid_irrigated,2018-11-01,Gradient Boosting,Raw predictors,0.1497430938,0.1520292572
+arid_irrigated,2018-12-01,Gradient Boosting,Raw predictors,0.1577043534,0.1547320661
+arid_irrigated,2019-01-01,Gradient Boosting,Raw predictors,0.1835570819,0.1827671066
+arid_irrigated,2019-02-01,Gradient Boosting,Raw predictors,0.2066791814,0.1997413751
+arid_irrigated,2019-03-01,Gradient Boosting,Raw predictors,0.1967483603,0.1909930727
+arid_irrigated,2019-04-01,Gradient Boosting,Raw predictors,0.1831631221,0.1791478315
+arid_irrigated,2019-05-01,Gradient Boosting,Raw predictors,0.1897569044,0.1863730547
+arid_irrigated,2019-06-01,Gradient Boosting,Raw predictors,0.1823390172,0.1833712206
+arid_irrigated,2019-07-01,Gradient Boosting,Raw predictors,0.191929165,0.1964802326
+arid_irrigated,2019-08-01,Gradient Boosting,Raw predictors,0.2494063458,0.2556376463
+arid_irrigated,2019-09-01,Gradient Boosting,Raw predictors,0.2199260643,0.2239492195
+arid_irrigated,2019-10-01,Gradient Boosting,Raw predictors,0.1857466513,0.179304991
+arid_irrigated,2019-11-01,Gradient Boosting,Raw predictors,0.1693816335,0.1676876244
+arid_irrigated,2019-12-01,Gradient Boosting,Raw predictors,0.1862897701,0.1764171127
+arid_irrigated,2020-01-01,Gradient Boosting,Raw predictors,0.2021637135,0.1951591629
+arid_irrigated,2020-02-01,Gradient Boosting,Raw predictors,0.1789861998,0.1751029864
+arid_irrigated,2020-03-01,Gradient Boosting,Raw predictors,0.1862496583,0.1981995196
+arid_irrigated,2020-04-01,Gradient Boosting,Raw predictors,0.1999388362,0.1875800842
+arid_irrigated,2020-05-01,Gradient Boosting,Raw predictors,0.1796575899,0.176340711
+arid_irrigated,2020-06-01,Gradient Boosting,Raw predictors,0.1784258377,0.1689224904
+arid_irrigated,2020-07-01,Gradient Boosting,Raw predictors,0.2138388612,0.2134818571
+arid_irrigated,2020-08-01,Gradient Boosting,Raw predictors,0.2383630666,0.2447033613
+arid_irrigated,2020-09-01,Gradient Boosting,Raw predictors,0.2396449163,0.2330509515
+arid_irrigated,2020-10-01,Gradient Boosting,Raw predictors,0.1596893603,0.1628248614
+arid_irrigated,2020-11-01,Gradient Boosting,Raw predictors,0.1527677384,0.1527634966
+arid_irrigated,2020-12-01,Gradient Boosting,Raw predictors,0.1536029116,0.1528257416
+arid_irrigated,2021-01-01,Gradient Boosting,Raw predictors,0.1621822038,0.159981193
+arid_irrigated,2021-02-01,Gradient Boosting,Raw predictors,0.1547984333,0.1595800593
+arid_irrigated,2021-03-01,Gradient Boosting,Raw predictors,0.1595530891,0.1661048553
+arid_irrigated,2021-04-01,Gradient Boosting,Raw predictors,0.1705740003,0.1661501671
+arid_irrigated,2021-05-01,Gradient Boosting,Raw predictors,0.1881559616,0.1882312127
+arid_irrigated,2021-06-01,Gradient Boosting,Raw predictors,0.1938888855,0.1883440317
+arid_irrigated,2021-07-01,Gradient Boosting,Raw predictors,0.2199542562,0.2176406927
+arid_irrigated,2021-08-01,Gradient Boosting,Raw predictors,0.1934314672,0.2011303496
+arid_irrigated,2021-09-01,Gradient Boosting,Raw predictors,0.2101732665,0.2174564629
+arid_irrigated,2021-10-01,Gradient Boosting,Raw predictors,0.1912732923,0.1841099636
+arid_irrigated,2021-11-01,Gradient Boosting,Raw predictors,0.1564256744,0.1518822572
+arid_irrigated,2021-12-01,Gradient Boosting,Raw predictors,0.1569004789,0.1572212569
+arid_irrigated,2022-01-01,Gradient Boosting,Raw predictors,0.2161898499,0.2048255361
+arid_irrigated,2022-02-01,Gradient Boosting,Raw predictors,0.1722005708,0.1725020589
+arid_irrigated,2022-03-01,Gradient Boosting,Raw predictors,0.1566958838,0.1614202302
+arid_irrigated,2022-04-01,Gradient Boosting,Raw predictors,0.1539140867,0.1586550248
+arid_irrigated,2022-05-01,Gradient Boosting,Raw predictors,0.1512321512,0.1506068139
+arid_irrigated,2022-06-01,Gradient Boosting,Raw predictors,0.1833655486,0.1857837956
+arid_irrigated,2022-07-01,Gradient Boosting,Raw predictors,0.3234545509,0.2778345372
+arid_irrigated,2022-08-01,Gradient Boosting,Raw predictors,0.3247207454,0.2764161498
+arid_irrigated,2022-09-01,Gradient Boosting,Raw predictors,0.2013407399,0.2079506453
+arid_irrigated,2022-10-01,Gradient Boosting,Raw predictors,0.1680949623,0.1796734158
+arid_irrigated,2022-11-01,Gradient Boosting,Raw predictors,0.1540521011,0.1583818138
+arid_irrigated,2022-12-01,Gradient Boosting,Raw predictors,0.1507382209,0.1549816015
+arid_irrigated,2014-10-01,Neural network,Raw predictors,0.1545682174,0.1562602121
+arid_irrigated,2014-11-01,Neural network,Raw predictors,0.1478300477,0.1501828685
+arid_irrigated,2014-12-01,Neural network,Raw predictors,0.1459795822,0.1507663902
+arid_irrigated,2015-01-01,Neural network,Raw predictors,0.1493595483,0.1593850337
+arid_irrigated,2015-02-01,Neural network,Raw predictors,0.1714524709,0.177326179
+arid_irrigated,2015-03-01,Neural network,Raw predictors,0.1862235438,0.1881292707
+arid_irrigated,2015-04-01,Neural network,Raw predictors,0.1912842295,0.1914623224
+arid_irrigated,2015-05-01,Neural network,Raw predictors,0.1657327875,0.1681997583
+arid_irrigated,2015-06-01,Neural network,Raw predictors,0.1828408276,0.17930202
+arid_irrigated,2015-07-01,Neural network,Raw predictors,0.2329917546,0.2354317585
+arid_irrigated,2015-08-01,Neural network,Raw predictors,0.252248633,0.2568998731
+arid_irrigated,2015-09-01,Neural network,Raw predictors,0.1778780546,0.1857611414
+arid_irrigated,2015-10-01,Neural network,Raw predictors,0.16643239,0.1645377266
+arid_irrigated,2015-11-01,Neural network,Raw predictors,0.1518997821,0.1534022641
+arid_irrigated,2015-12-01,Neural network,Raw predictors,0.154416316,0.1538232847
+arid_irrigated,2016-01-01,Neural network,Raw predictors,0.157913345,0.1607993059
+arid_irrigated,2016-02-01,Neural network,Raw predictors,0.155801486,0.1625771341
+arid_irrigated,2016-03-01,Neural network,Raw predictors,0.1771098841,0.1878532674
+arid_irrigated,2016-04-01,Neural network,Raw predictors,0.2004655557,0.2043217376
+arid_irrigated,2016-05-01,Neural network,Raw predictors,0.1764475675,0.1786882729
+arid_irrigated,2016-06-01,Neural network,Raw predictors,0.1762462078,0.1815670526
+arid_irrigated,2016-07-01,Neural network,Raw predictors,0.2314259154,0.2307360812
+arid_irrigated,2016-08-01,Neural network,Raw predictors,0.2704491748,0.2741930652
+arid_irrigated,2016-09-01,Neural network,Raw predictors,0.1898962111,0.1956158921
+arid_irrigated,2016-10-01,Neural network,Raw predictors,0.1659234268,0.1663323084
+arid_irrigated,2016-11-01,Neural network,Raw predictors,0.1512382862,0.1531952671
+arid_irrigated,2016-12-01,Neural network,Raw predictors,0.1479656054,0.1512242882
+arid_irrigated,2017-01-01,Neural network,Raw predictors,0.1700249654,0.1809627308
+arid_irrigated,2017-02-01,Neural network,Raw predictors,0.1918363642,0.1846128042
+arid_irrigated,2017-03-01,Neural network,Raw predictors,0.1639586485,0.1623549389
+arid_irrigated,2017-04-01,Neural network,Raw predictors,0.1565625314,0.1609937146
+arid_irrigated,2017-05-01,Neural network,Raw predictors,0.2014810108,0.2029569025
+arid_irrigated,2017-06-01,Neural network,Raw predictors,0.2100946955,0.2040513811
+arid_irrigated,2017-07-01,Neural network,Raw predictors,0.2616249478,0.2549087536
+arid_irrigated,2017-08-01,Neural network,Raw predictors,0.2128448325,0.2216700223
+arid_irrigated,2017-09-01,Neural network,Raw predictors,0.2160281399,0.2151974778
+arid_irrigated,2017-10-01,Neural network,Raw predictors,0.1636943741,0.1679658997
+arid_irrigated,2017-11-01,Neural network,Raw predictors,0.1516569534,0.1526751245
+arid_irrigated,2017-12-01,Neural network,Raw predictors,0.1619328306,0.1619915217
+arid_irrigated,2018-01-01,Neural network,Raw predictors,0.1738442285,0.1612465687
+arid_irrigated,2018-02-01,Neural network,Raw predictors,0.164587964,0.1665179587
+arid_irrigated,2018-03-01,Neural network,Raw predictors,0.161208002,0.1606126009
+arid_irrigated,2018-04-01,Neural network,Raw predictors,0.1682547496,0.1697176128
+arid_irrigated,2018-05-01,Neural network,Raw predictors,0.1651131606,0.1657882814
+arid_irrigated,2018-06-01,Neural network,Raw predictors,0.1745922481,0.1756657733
+arid_irrigated,2018-07-01,Neural network,Raw predictors,0.2435811316,0.2406623822
+arid_irrigated,2018-08-01,Neural network,Raw predictors,0.2178601611,0.221283081
+arid_irrigated,2018-09-01,Neural network,Raw predictors,0.1719877081,0.1727331596
+arid_irrigated,2018-10-01,Neural network,Raw predictors,0.1575615659,0.157504868
+arid_irrigated,2018-11-01,Neural network,Raw predictors,0.1497430938,0.1534653076
+arid_irrigated,2018-12-01,Neural network,Raw predictors,0.1577043534,0.1532948741
+arid_irrigated,2019-01-01,Neural network,Raw predictors,0.1835570819,0.1809861729
+arid_irrigated,2019-02-01,Neural network,Raw predictors,0.2066791814,0.2120570919
+arid_irrigated,2019-03-01,Neural network,Raw predictors,0.1967483603,0.1974678751
+arid_irrigated,2019-04-01,Neural network,Raw predictors,0.1831631221,0.1842386872
+arid_irrigated,2019-05-01,Neural network,Raw predictors,0.1897569044,0.1867613186
+arid_irrigated,2019-06-01,Neural network,Raw predictors,0.1823390172,0.1812462455
+arid_irrigated,2019-07-01,Neural network,Raw predictors,0.191929165,0.1948791651
+arid_irrigated,2019-08-01,Neural network,Raw predictors,0.2494063458,0.2490546736
+arid_irrigated,2019-09-01,Neural network,Raw predictors,0.2199260643,0.2229118764
+arid_irrigated,2019-10-01,Neural network,Raw predictors,0.1857466513,0.1732331854
+arid_irrigated,2019-11-01,Neural network,Raw predictors,0.1693816335,0.1651534959
+arid_irrigated,2019-12-01,Neural network,Raw predictors,0.1862897701,0.1672280962
+arid_irrigated,2020-01-01,Neural network,Raw predictors,0.2021637135,0.1927856125
+arid_irrigated,2020-02-01,Neural network,Raw predictors,0.1789861998,0.1719667717
+arid_irrigated,2020-03-01,Neural network,Raw predictors,0.1862496583,0.2009872313
+arid_irrigated,2020-04-01,Neural network,Raw predictors,0.1999388362,0.1941490334
+arid_irrigated,2020-05-01,Neural network,Raw predictors,0.1796575899,0.1796787719
+arid_irrigated,2020-06-01,Neural network,Raw predictors,0.1784258377,0.1748679133
+arid_irrigated,2020-07-01,Neural network,Raw predictors,0.2138388612,0.2140714128
+arid_irrigated,2020-08-01,Neural network,Raw predictors,0.2383630666,0.2452202562
+arid_irrigated,2020-09-01,Neural network,Raw predictors,0.2396449163,0.232923224
+arid_irrigated,2020-10-01,Neural network,Raw predictors,0.1596893603,0.1626070657
+arid_irrigated,2020-11-01,Neural network,Raw predictors,0.1527677384,0.1528788732
+arid_irrigated,2020-12-01,Neural network,Raw predictors,0.1536029116,0.1554403065
+arid_irrigated,2021-01-01,Neural network,Raw predictors,0.1621822038,0.1602763655
+arid_irrigated,2021-02-01,Neural network,Raw predictors,0.1547984333,0.1603916042
+arid_irrigated,2021-03-01,Neural network,Raw predictors,0.1595530891,0.1661895122
+arid_irrigated,2021-04-01,Neural network,Raw predictors,0.1705740003,0.1697489344
+arid_irrigated,2021-05-01,Neural network,Raw predictors,0.1881559616,0.1870286439
+arid_irrigated,2021-06-01,Neural network,Raw predictors,0.1938888855,0.1932141449
+arid_irrigated,2021-07-01,Neural network,Raw predictors,0.2199542562,0.2174642714
+arid_irrigated,2021-08-01,Neural network,Raw predictors,0.1934314672,0.1969701931
+arid_irrigated,2021-09-01,Neural network,Raw predictors,0.2101732665,0.2143783405
+arid_irrigated,2021-10-01,Neural network,Raw predictors,0.1912732923,0.188121189
+arid_irrigated,2021-11-01,Neural network,Raw predictors,0.1564256744,0.1536358682
+arid_irrigated,2021-12-01,Neural network,Raw predictors,0.1569004789,0.1548443522
+arid_irrigated,2022-01-01,Neural network,Raw predictors,0.2161898499,0.2023337001
+arid_irrigated,2022-02-01,Neural network,Raw predictors,0.1722005708,0.1699699752
+arid_irrigated,2022-03-01,Neural network,Raw predictors,0.1566958838,0.1611786935
+arid_irrigated,2022-04-01,Neural network,Raw predictors,0.1539140867,0.1598886625
+arid_irrigated,2022-05-01,Neural network,Raw predictors,0.1512321512,0.1564360723
+arid_irrigated,2022-06-01,Neural network,Raw predictors,0.1833655486,0.1887113436
+arid_irrigated,2022-07-01,Neural network,Raw predictors,0.3234545509,0.3190538721
+arid_irrigated,2022-08-01,Neural network,Raw predictors,0.3247207454,0.3188341154
+arid_irrigated,2022-09-01,Neural network,Raw predictors,0.2013407399,0.2116911555
+arid_irrigated,2022-10-01,Neural network,Raw predictors,0.1680949623,0.1736320275
+arid_irrigated,2022-11-01,Neural network,Raw predictors,0.1540521011,0.1580070852
+arid_irrigated,2022-12-01,Neural network,Raw predictors,0.1507382209,0.153984002
+arid_irrigated,2014-10-01,Random Forest,t-SNE (2D),0.1545682174,0.160339689
+arid_irrigated,2014-11-01,Random Forest,t-SNE (2D),0.1478300477,0.1528488172
+arid_irrigated,2014-12-01,Random Forest,t-SNE (2D),0.1459795822,0.149457582
+arid_irrigated,2015-01-01,Random Forest,t-SNE (2D),0.1493595483,0.1674845143
+arid_irrigated,2015-02-01,Random Forest,t-SNE (2D),0.1714524709,0.1830900464
+arid_irrigated,2015-03-01,Random Forest,t-SNE (2D),0.1862235438,0.1759313901
+arid_irrigated,2015-04-01,Random Forest,t-SNE (2D),0.1912842295,0.1732413115
+arid_irrigated,2015-05-01,Random Forest,t-SNE (2D),0.1657327875,0.1643368545
+arid_irrigated,2015-06-01,Random Forest,t-SNE (2D),0.1828408276,0.1739097842
+arid_irrigated,2015-07-01,Random Forest,t-SNE (2D),0.2329917546,0.253480033
+arid_irrigated,2015-08-01,Random Forest,t-SNE (2D),0.252248633,0.2544623928
+arid_irrigated,2015-09-01,Random Forest,t-SNE (2D),0.1778780546,0.1875138076
+arid_irrigated,2015-10-01,Random Forest,t-SNE (2D),0.16643239,0.1602828529
+arid_irrigated,2015-11-01,Random Forest,t-SNE (2D),0.1518997821,0.1519373778
+arid_irrigated,2015-12-01,Random Forest,t-SNE (2D),0.154416316,0.1530881142
+arid_irrigated,2016-01-01,Random Forest,t-SNE (2D),0.157913345,0.163176957
+arid_irrigated,2016-02-01,Random Forest,t-SNE (2D),0.155801486,0.1606797145
+arid_irrigated,2016-03-01,Random Forest,t-SNE (2D),0.1771098841,0.1771932349
+arid_irrigated,2016-04-01,Random Forest,t-SNE (2D),0.2004655557,0.1729894845
+arid_irrigated,2016-05-01,Random Forest,t-SNE (2D),0.1764475675,0.1648846907
+arid_irrigated,2016-06-01,Random Forest,t-SNE (2D),0.1762462078,0.1729053898
+arid_irrigated,2016-07-01,Random Forest,t-SNE (2D),0.2314259154,0.2218490294
+arid_irrigated,2016-08-01,Random Forest,t-SNE (2D),0.2704491748,0.2579097531
+arid_irrigated,2016-09-01,Random Forest,t-SNE (2D),0.1898962111,0.1827104537
+arid_irrigated,2016-10-01,Random Forest,t-SNE (2D),0.1659234268,0.1631385524
+arid_irrigated,2016-11-01,Random Forest,t-SNE (2D),0.1512382862,0.1526015987
+arid_irrigated,2016-12-01,Random Forest,t-SNE (2D),0.1479656054,0.1544774031
+arid_irrigated,2017-01-01,Random Forest,t-SNE (2D),0.1700249654,0.16807277
+arid_irrigated,2017-02-01,Random Forest,t-SNE (2D),0.1918363642,0.1665265004
+arid_irrigated,2017-03-01,Random Forest,t-SNE (2D),0.1639586485,0.1620289294
+arid_irrigated,2017-04-01,Random Forest,t-SNE (2D),0.1565625314,0.1607387141
+arid_irrigated,2017-05-01,Random Forest,t-SNE (2D),0.2014810108,0.1712201351
+arid_irrigated,2017-06-01,Random Forest,t-SNE (2D),0.2100946955,0.2042612094
+arid_irrigated,2017-07-01,Random Forest,t-SNE (2D),0.2616249478,0.2539764932
+arid_irrigated,2017-08-01,Random Forest,t-SNE (2D),0.2128448325,0.2189271889
+arid_irrigated,2017-09-01,Random Forest,t-SNE (2D),0.2160281399,0.2099709835
+arid_irrigated,2017-10-01,Random Forest,t-SNE (2D),0.1636943741,0.1602066015
+arid_irrigated,2017-11-01,Random Forest,t-SNE (2D),0.1516569534,0.1530741005
+arid_irrigated,2017-12-01,Random Forest,t-SNE (2D),0.1619328306,0.1516509621
+arid_irrigated,2018-01-01,Random Forest,t-SNE (2D),0.1738442285,0.1620421501
+arid_irrigated,2018-02-01,Random Forest,t-SNE (2D),0.164587964,0.1656846425
+arid_irrigated,2018-03-01,Random Forest,t-SNE (2D),0.161208002,0.1608509925
+arid_irrigated,2018-04-01,Random Forest,t-SNE (2D),0.1682547496,0.1646043814
+arid_irrigated,2018-05-01,Random Forest,t-SNE (2D),0.1651131606,0.1643545634
+arid_irrigated,2018-06-01,Random Forest,t-SNE (2D),0.1745922481,0.1785177289
+arid_irrigated,2018-07-01,Random Forest,t-SNE (2D),0.2435811316,0.2260390671
+arid_irrigated,2018-08-01,Random Forest,t-SNE (2D),0.2178601611,0.2131270873
+arid_irrigated,2018-09-01,Random Forest,t-SNE (2D),0.1719877081,0.1670253208
+arid_irrigated,2018-10-01,Random Forest,t-SNE (2D),0.1575615659,0.163717106
+arid_irrigated,2018-11-01,Random Forest,t-SNE (2D),0.1497430938,0.1503497399
+arid_irrigated,2018-12-01,Random Forest,t-SNE (2D),0.1577043534,0.1493636926
+arid_irrigated,2019-01-01,Random Forest,t-SNE (2D),0.1835570819,0.170057693
+arid_irrigated,2019-02-01,Random Forest,t-SNE (2D),0.2066791814,0.1951464735
+arid_irrigated,2019-03-01,Random Forest,t-SNE (2D),0.1967483603,0.1779464649
+arid_irrigated,2019-04-01,Random Forest,t-SNE (2D),0.1831631221,0.1809902862
+arid_irrigated,2019-05-01,Random Forest,t-SNE (2D),0.1897569044,0.1730401685
+arid_irrigated,2019-06-01,Random Forest,t-SNE (2D),0.1823390172,0.1750607282
+arid_irrigated,2019-07-01,Random Forest,t-SNE (2D),0.191929165,0.1887860806
+arid_irrigated,2019-08-01,Random Forest,t-SNE (2D),0.2494063458,0.2391569044
+arid_irrigated,2019-09-01,Random Forest,t-SNE (2D),0.2199260643,0.2232843534
+arid_irrigated,2019-10-01,Random Forest,t-SNE (2D),0.1857466513,0.1650388512
+arid_irrigated,2019-11-01,Random Forest,t-SNE (2D),0.1693816335,0.1713086047
+arid_irrigated,2019-12-01,Random Forest,t-SNE (2D),0.1862897701,0.1538153933
+arid_irrigated,2020-01-01,Random Forest,t-SNE (2D),0.2021637135,0.1966020569
+arid_irrigated,2020-02-01,Random Forest,t-SNE (2D),0.1789861998,0.1626063968
+arid_irrigated,2020-03-01,Random Forest,t-SNE (2D),0.1862496583,0.1949959331
+arid_irrigated,2020-04-01,Random Forest,t-SNE (2D),0.1999388362,0.1749345185
+arid_irrigated,2020-05-01,Random Forest,t-SNE (2D),0.1796575899,0.1718999022
+arid_irrigated,2020-06-01,Random Forest,t-SNE (2D),0.1784258377,0.1756997901
+arid_irrigated,2020-07-01,Random Forest,t-SNE (2D),0.2138388612,0.213474295
+arid_irrigated,2020-08-01,Random Forest,t-SNE (2D),0.2383630666,0.2397958177
+arid_irrigated,2020-09-01,Random Forest,t-SNE (2D),0.2396449163,0.22939377
+arid_irrigated,2020-10-01,Random Forest,t-SNE (2D),0.1596893603,0.164588535
+arid_irrigated,2020-11-01,Random Forest,t-SNE (2D),0.1527677384,0.1529794879
+arid_irrigated,2020-12-01,Random Forest,t-SNE (2D),0.1536029116,0.15863568
+arid_irrigated,2021-01-01,Random Forest,t-SNE (2D),0.1621822038,0.1647461096
+arid_irrigated,2021-02-01,Random Forest,t-SNE (2D),0.1547984333,0.1659191912
+arid_irrigated,2021-03-01,Random Forest,t-SNE (2D),0.1595530891,0.1642932809
+arid_irrigated,2021-04-01,Random Forest,t-SNE (2D),0.1705740003,0.1705268478
+arid_irrigated,2021-05-01,Random Forest,t-SNE (2D),0.1881559616,0.1776474587
+arid_irrigated,2021-06-01,Random Forest,t-SNE (2D),0.1938888855,0.1941980901
+arid_irrigated,2021-07-01,Random Forest,t-SNE (2D),0.2199542562,0.2124520086
+arid_irrigated,2021-08-01,Random Forest,t-SNE (2D),0.1934314672,0.1911534767
+arid_irrigated,2021-09-01,Random Forest,t-SNE (2D),0.2101732665,0.2235866249
+arid_irrigated,2021-10-01,Random Forest,t-SNE (2D),0.1912732923,0.1615154354
+arid_irrigated,2021-11-01,Random Forest,t-SNE (2D),0.1564256744,0.149492039
+arid_irrigated,2021-12-01,Random Forest,t-SNE (2D),0.1569004789,0.1529918031
+arid_irrigated,2022-01-01,Random Forest,t-SNE (2D),0.2161898499,0.1986431406
+arid_irrigated,2022-02-01,Random Forest,t-SNE (2D),0.1722005708,0.1618785923
+arid_irrigated,2022-03-01,Random Forest,t-SNE (2D),0.1566958838,0.1603861394
+arid_irrigated,2022-04-01,Random Forest,t-SNE (2D),0.1539140867,0.1601157246
+arid_irrigated,2022-05-01,Random Forest,t-SNE (2D),0.1512321512,0.1557418622
+arid_irrigated,2022-06-01,Random Forest,t-SNE (2D),0.1833655486,0.1744244126
+arid_irrigated,2022-07-01,Random Forest,t-SNE (2D),0.3234545509,0.2752343522
+arid_irrigated,2022-08-01,Random Forest,t-SNE (2D),0.3247207454,0.2778636135
+arid_irrigated,2022-09-01,Random Forest,t-SNE (2D),0.2013407399,0.1950331386
+arid_irrigated,2022-10-01,Random Forest,t-SNE (2D),0.1680949623,0.1614603381
+arid_irrigated,2022-11-01,Random Forest,t-SNE (2D),0.1540521011,0.1532403706
+arid_irrigated,2022-12-01,Random Forest,t-SNE (2D),0.1507382209,0.1518618711
+arid_irrigated,2014-10-01,Gradient Boosting,t-SNE (2D),0.1545682174,0.1608494694
+arid_irrigated,2014-11-01,Gradient Boosting,t-SNE (2D),0.1478300477,0.1529808837
+arid_irrigated,2014-12-01,Gradient Boosting,t-SNE (2D),0.1459795822,0.1502670152
+arid_irrigated,2015-01-01,Gradient Boosting,t-SNE (2D),0.1493595483,0.1689867155
+arid_irrigated,2015-02-01,Gradient Boosting,t-SNE (2D),0.1714524709,0.1908089563
+arid_irrigated,2015-03-01,Gradient Boosting,t-SNE (2D),0.1862235438,0.1735182659
+arid_irrigated,2015-04-01,Gradient Boosting,t-SNE (2D),0.1912842295,0.1703007357
+arid_irrigated,2015-05-01,Gradient Boosting,t-SNE (2D),0.1657327875,0.1642476943
+arid_irrigated,2015-06-01,Gradient Boosting,t-SNE (2D),0.1828408276,0.1730237004
+arid_irrigated,2015-07-01,Gradient Boosting,t-SNE (2D),0.2329917546,0.2565869038
+arid_irrigated,2015-08-01,Gradient Boosting,t-SNE (2D),0.252248633,0.2569934283
+arid_irrigated,2015-09-01,Gradient Boosting,t-SNE (2D),0.1778780546,0.1880482624
+arid_irrigated,2015-10-01,Gradient Boosting,t-SNE (2D),0.16643239,0.159828665
+arid_irrigated,2015-11-01,Gradient Boosting,t-SNE (2D),0.1518997821,0.1529808837
+arid_irrigated,2015-12-01,Gradient Boosting,t-SNE (2D),0.154416316,0.1501817921
+arid_irrigated,2016-01-01,Gradient Boosting,t-SNE (2D),0.157913345,0.1554180772
+arid_irrigated,2016-02-01,Gradient Boosting,t-SNE (2D),0.155801486,0.1606077872
+arid_irrigated,2016-03-01,Gradient Boosting,t-SNE (2D),0.1771098841,0.1735182659
+arid_irrigated,2016-04-01,Gradient Boosting,t-SNE (2D),0.2004655557,0.1694768112
+arid_irrigated,2016-05-01,Gradient Boosting,t-SNE (2D),0.1764475675,0.1642476943
+arid_irrigated,2016-06-01,Gradient Boosting,t-SNE (2D),0.1762462078,0.1730237004
+arid_irrigated,2016-07-01,Gradient Boosting,t-SNE (2D),0.2314259154,0.2209118791
+arid_irrigated,2016-08-01,Gradient Boosting,t-SNE (2D),0.2704491748,0.2584227767
+arid_irrigated,2016-09-01,Gradient Boosting,t-SNE (2D),0.1898962111,0.1808406124
+arid_irrigated,2016-10-01,Gradient Boosting,t-SNE (2D),0.1659234268,0.1617572793
+arid_irrigated,2016-11-01,Gradient Boosting,t-SNE (2D),0.1512382862,0.1503633596
+arid_irrigated,2016-12-01,Gradient Boosting,t-SNE (2D),0.1479656054,0.1537883833
+arid_irrigated,2017-01-01,Gradient Boosting,t-SNE (2D),0.1700249654,0.1673321476
+arid_irrigated,2017-02-01,Gradient Boosting,t-SNE (2D),0.1918363642,0.169684571
+arid_irrigated,2017-03-01,Gradient Boosting,t-SNE (2D),0.1639586485,0.1644664326
+arid_irrigated,2017-04-01,Gradient Boosting,t-SNE (2D),0.1565625314,0.1615655803
+arid_irrigated,2017-05-01,Gradient Boosting,t-SNE (2D),0.2014810108,0.1698568889
+arid_irrigated,2017-06-01,Gradient Boosting,t-SNE (2D),0.2100946955,0.2091616796
+arid_irrigated,2017-07-01,Gradient Boosting,t-SNE (2D),0.2616249478,0.2552569134
+arid_irrigated,2017-08-01,Gradient Boosting,t-SNE (2D),0.2128448325,0.2162717089
+arid_irrigated,2017-09-01,Gradient Boosting,t-SNE (2D),0.2160281399,0.2080766726
+arid_irrigated,2017-10-01,Gradient Boosting,t-SNE (2D),0.1636943741,0.1612250644
+arid_irrigated,2017-11-01,Gradient Boosting,t-SNE (2D),0.1516569534,0.1529808837
+arid_irrigated,2017-12-01,Gradient Boosting,t-SNE (2D),0.1619328306,0.1501817921
+arid_irrigated,2018-01-01,Gradient Boosting,t-SNE (2D),0.1738442285,0.1615866952
+arid_irrigated,2018-02-01,Gradient Boosting,t-SNE (2D),0.164587964,0.169684571
+arid_irrigated,2018-03-01,Gradient Boosting,t-SNE (2D),0.161208002,0.1614050793
+arid_irrigated,2018-04-01,Gradient Boosting,t-SNE (2D),0.1682547496,0.1641400071
+arid_irrigated,2018-05-01,Gradient Boosting,t-SNE (2D),0.1651131606,0.1632884181
+arid_irrigated,2018-06-01,Gradient Boosting,t-SNE (2D),0.1745922481,0.1821129377
+arid_irrigated,2018-07-01,Gradient Boosting,t-SNE (2D),0.2435811316,0.2203117442
+arid_irrigated,2018-08-01,Gradient Boosting,t-SNE (2D),0.2178601611,0.2103846236
+arid_irrigated,2018-09-01,Gradient Boosting,t-SNE (2D),0.1719877081,0.1652139839
+arid_irrigated,2018-10-01,Gradient Boosting,t-SNE (2D),0.1575615659,0.1662837722
+arid_irrigated,2018-11-01,Gradient Boosting,t-SNE (2D),0.1497430938,0.1529808837
+arid_irrigated,2018-12-01,Gradient Boosting,t-SNE (2D),0.1577043534,0.1502670152
+arid_irrigated,2019-01-01,Gradient Boosting,t-SNE (2D),0.1835570819,0.169175392
+arid_irrigated,2019-02-01,Gradient Boosting,t-SNE (2D),0.2066791814,0.200725132
+arid_irrigated,2019-03-01,Gradient Boosting,t-SNE (2D),0.1967483603,0.1735182659
+arid_irrigated,2019-04-01,Gradient Boosting,t-SNE (2D),0.1831631221,0.1715586457
+arid_irrigated,2019-05-01,Gradient Boosting,t-SNE (2D),0.1897569044,0.1720131132
+arid_irrigated,2019-06-01,Gradient Boosting,t-SNE (2D),0.1823390172,0.1754583308
+arid_irrigated,2019-07-01,Gradient Boosting,t-SNE (2D),0.191929165,0.1931140335
+arid_irrigated,2019-08-01,Gradient Boosting,t-SNE (2D),0.2494063458,0.2387980982
+arid_irrigated,2019-09-01,Gradient Boosting,t-SNE (2D),0.2199260643,0.2196210995
+arid_irrigated,2019-10-01,Gradient Boosting,t-SNE (2D),0.1857466513,0.1615447576
+arid_irrigated,2019-11-01,Gradient Boosting,t-SNE (2D),0.1693816335,0.1708296668
+arid_irrigated,2019-12-01,Gradient Boosting,t-SNE (2D),0.1862897701,0.1637555584
+arid_irrigated,2020-01-01,Gradient Boosting,t-SNE (2D),0.2021637135,0.200725132
+arid_irrigated,2020-02-01,Gradient Boosting,t-SNE (2D),0.1789861998,0.1648119661
+arid_irrigated,2020-03-01,Gradient Boosting,t-SNE (2D),0.1862496583,0.1926513518
+arid_irrigated,2020-04-01,Gradient Boosting,t-SNE (2D),0.1999388362,0.1684778056
+arid_irrigated,2020-05-01,Gradient Boosting,t-SNE (2D),0.1796575899,0.1698568889
+arid_irrigated,2020-06-01,Gradient Boosting,t-SNE (2D),0.1784258377,0.1709133429
+arid_irrigated,2020-07-01,Gradient Boosting,t-SNE (2D),0.2138388612,0.21278544
+arid_irrigated,2020-08-01,Gradient Boosting,t-SNE (2D),0.2383630666,0.2384943351
+arid_irrigated,2020-09-01,Gradient Boosting,t-SNE (2D),0.2396449163,0.2270274303
+arid_irrigated,2020-10-01,Gradient Boosting,t-SNE (2D),0.1596893603,0.1626723519
+arid_irrigated,2020-11-01,Gradient Boosting,t-SNE (2D),0.1527677384,0.1542779994
+arid_irrigated,2020-12-01,Gradient Boosting,t-SNE (2D),0.1536029116,0.1520169095
+arid_irrigated,2021-01-01,Gradient Boosting,t-SNE (2D),0.1621822038,0.1626405631
+arid_irrigated,2021-02-01,Gradient Boosting,t-SNE (2D),0.1547984333,0.1656395796
+arid_irrigated,2021-03-01,Gradient Boosting,t-SNE (2D),0.1595530891,0.1645803303
+arid_irrigated,2021-04-01,Gradient Boosting,t-SNE (2D),0.1705740003,0.1691080288
+arid_irrigated,2021-05-01,Gradient Boosting,t-SNE (2D),0.1881559616,0.1732710232
+arid_irrigated,2021-06-01,Gradient Boosting,t-SNE (2D),0.1938888855,0.1936919024
+arid_irrigated,2021-07-01,Gradient Boosting,t-SNE (2D),0.2199542562,0.21278544
+arid_irrigated,2021-08-01,Gradient Boosting,t-SNE (2D),0.1934314672,0.1922198838
+arid_irrigated,2021-09-01,Gradient Boosting,t-SNE (2D),0.2101732665,0.2249674272
+arid_irrigated,2021-10-01,Gradient Boosting,t-SNE (2D),0.1912732923,0.1608494694
+arid_irrigated,2021-11-01,Gradient Boosting,t-SNE (2D),0.1564256744,0.1529808837
+arid_irrigated,2021-12-01,Gradient Boosting,t-SNE (2D),0.1569004789,0.1540207158
+arid_irrigated,2022-01-01,Gradient Boosting,t-SNE (2D),0.2161898499,0.200725132
+arid_irrigated,2022-02-01,Gradient Boosting,t-SNE (2D),0.1722005708,0.1601745993
+arid_irrigated,2022-03-01,Gradient Boosting,t-SNE (2D),0.1566958838,0.1614050793
+arid_irrigated,2022-04-01,Gradient Boosting,t-SNE (2D),0.1539140867,0.1606063041
+arid_irrigated,2022-05-01,Gradient Boosting,t-SNE (2D),0.1512321512,0.1559595734
+arid_irrigated,2022-06-01,Gradient Boosting,t-SNE (2D),0.1833655486,0.1721868811
+arid_irrigated,2022-07-01,Gradient Boosting,t-SNE (2D),0.3234545509,0.2871840941
+arid_irrigated,2022-08-01,Gradient Boosting,t-SNE (2D),0.3247207454,0.2871840941
+arid_irrigated,2022-09-01,Gradient Boosting,t-SNE (2D),0.2013407399,0.1924150483
+arid_irrigated,2022-10-01,Gradient Boosting,t-SNE (2D),0.1680949623,0.1608494694
+arid_irrigated,2022-11-01,Gradient Boosting,t-SNE (2D),0.1540521011,0.1542779994
+arid_irrigated,2022-12-01,Gradient Boosting,t-SNE (2D),0.1507382209,0.1540207158
+arid_irrigated,2014-10-01,Neural network,t-SNE (2D),0.1545682174,0.1613810632
+arid_irrigated,2014-11-01,Neural network,t-SNE (2D),0.1478300477,0.1511408907
+arid_irrigated,2014-12-01,Neural network,t-SNE (2D),0.1459795822,0.1532303923
+arid_irrigated,2015-01-01,Neural network,t-SNE (2D),0.1493595483,0.1638359565
+arid_irrigated,2015-02-01,Neural network,t-SNE (2D),0.1714524709,0.1733587288
+arid_irrigated,2015-03-01,Neural network,t-SNE (2D),0.1862235438,0.1646075475
+arid_irrigated,2015-04-01,Neural network,t-SNE (2D),0.1912842295,0.1647508752
+arid_irrigated,2015-05-01,Neural network,t-SNE (2D),0.1657327875,0.1634804367
+arid_irrigated,2015-06-01,Neural network,t-SNE (2D),0.1828408276,0.1727396418
+arid_irrigated,2015-07-01,Neural network,t-SNE (2D),0.2329917546,0.2303848281
+arid_irrigated,2015-08-01,Neural network,t-SNE (2D),0.252248633,0.23131958
+arid_irrigated,2015-09-01,Neural network,t-SNE (2D),0.1778780546,0.1949951317
+arid_irrigated,2015-10-01,Neural network,t-SNE (2D),0.16643239,0.1614226545
+arid_irrigated,2015-11-01,Neural network,t-SNE (2D),0.1518997821,0.15153964
+arid_irrigated,2015-12-01,Neural network,t-SNE (2D),0.154416316,0.1583094648
+arid_irrigated,2016-01-01,Neural network,t-SNE (2D),0.157913345,0.1607353939
+arid_irrigated,2016-02-01,Neural network,t-SNE (2D),0.155801486,0.17175455
+arid_irrigated,2016-03-01,Neural network,t-SNE (2D),0.1771098841,0.1642591322
+arid_irrigated,2016-04-01,Neural network,t-SNE (2D),0.2004655557,0.165199522
+arid_irrigated,2016-05-01,Neural network,t-SNE (2D),0.1764475675,0.1646310937
+arid_irrigated,2016-06-01,Neural network,t-SNE (2D),0.1762462078,0.1725326213
+arid_irrigated,2016-07-01,Neural network,t-SNE (2D),0.2314259154,0.2152450362
+arid_irrigated,2016-08-01,Neural network,t-SNE (2D),0.2704491748,0.2352077464
+arid_irrigated,2016-09-01,Neural network,t-SNE (2D),0.1898962111,0.1912126729
+arid_irrigated,2016-10-01,Neural network,t-SNE (2D),0.1659234268,0.1614246344
+arid_irrigated,2016-11-01,Neural network,t-SNE (2D),0.1512382862,0.1505007539
+arid_irrigated,2016-12-01,Neural network,t-SNE (2D),0.1479656054,0.1591826133
+arid_irrigated,2017-01-01,Neural network,t-SNE (2D),0.1700249654,0.1694423896
+arid_irrigated,2017-02-01,Neural network,t-SNE (2D),0.1918363642,0.1710093987
+arid_irrigated,2017-03-01,Neural network,t-SNE (2D),0.1639586485,0.1627825463
+arid_irrigated,2017-04-01,Neural network,t-SNE (2D),0.1565625314,0.1629744725
+arid_irrigated,2017-05-01,Neural network,t-SNE (2D),0.2014810108,0.1669504059
+arid_irrigated,2017-06-01,Neural network,t-SNE (2D),0.2100946955,0.2036110276
+arid_irrigated,2017-07-01,Neural network,t-SNE (2D),0.2616249478,0.2338184795
+arid_irrigated,2017-08-01,Neural network,t-SNE (2D),0.2128448325,0.2168806442
+arid_irrigated,2017-09-01,Neural network,t-SNE (2D),0.2160281399,0.2028980153
+arid_irrigated,2017-10-01,Neural network,t-SNE (2D),0.1636943741,0.1610655445
+arid_irrigated,2017-11-01,Neural network,t-SNE (2D),0.1516569534,0.1514841161
+arid_irrigated,2017-12-01,Neural network,t-SNE (2D),0.1619328306,0.1572433346
+arid_irrigated,2018-01-01,Neural network,t-SNE (2D),0.1738442285,0.154793993
+arid_irrigated,2018-02-01,Neural network,t-SNE (2D),0.164587964,0.1712289798
+arid_irrigated,2018-03-01,Neural network,t-SNE (2D),0.161208002,0.1632685028
+arid_irrigated,2018-04-01,Neural network,t-SNE (2D),0.1682547496,0.1641649079
+arid_irrigated,2018-05-01,Neural network,t-SNE (2D),0.1651131606,0.1631865411
+arid_irrigated,2018-06-01,Neural network,t-SNE (2D),0.1745922481,0.1858877185
+arid_irrigated,2018-07-01,Neural network,t-SNE (2D),0.2435811316,0.2249183133
+arid_irrigated,2018-08-01,Neural network,t-SNE (2D),0.2178601611,0.2110977098
+arid_irrigated,2018-09-01,Neural network,t-SNE (2D),0.1719877081,0.1885652651
+arid_irrigated,2018-10-01,Neural network,t-SNE (2D),0.1575615659,0.1610037858
+arid_irrigated,2018-11-01,Neural network,t-SNE (2D),0.1497430938,0.1509629338
+arid_irrigated,2018-12-01,Neural network,t-SNE (2D),0.1577043534,0.1544152784
+arid_irrigated,2019-01-01,Neural network,t-SNE (2D),0.1835570819,0.170486775
+arid_irrigated,2019-02-01,Neural network,t-SNE (2D),0.2066791814,0.1741318849
+arid_irrigated,2019-03-01,Neural network,t-SNE (2D),0.1967483603,0.1642763811
+arid_irrigated,2019-04-01,Neural network,t-SNE (2D),0.1831631221,0.1647588411
+arid_irrigated,2019-05-01,Neural network,t-SNE (2D),0.1897569044,0.1683852218
+arid_irrigated,2019-06-01,Neural network,t-SNE (2D),0.1823390172,0.1682528262
+arid_irrigated,2019-07-01,Neural network,t-SNE (2D),0.191929165,0.1985083537
+arid_irrigated,2019-08-01,Neural network,t-SNE (2D),0.2494063458,0.2290577857
+arid_irrigated,2019-09-01,Neural network,t-SNE (2D),0.2199260643,0.2177524056
+arid_irrigated,2019-10-01,Neural network,t-SNE (2D),0.1857466513,0.1610869401
+arid_irrigated,2019-11-01,Neural network,t-SNE (2D),0.1693816335,0.1706550845
+arid_irrigated,2019-12-01,Neural network,t-SNE (2D),0.1862897701,0.1634560208
+arid_irrigated,2020-01-01,Neural network,t-SNE (2D),0.2021637135,0.1734471103
+arid_irrigated,2020-02-01,Neural network,t-SNE (2D),0.1789861998,0.1722505969
+arid_irrigated,2020-03-01,Neural network,t-SNE (2D),0.1862496583,0.1736733784
+arid_irrigated,2020-04-01,Neural network,t-SNE (2D),0.1999388362,0.164552191
+arid_irrigated,2020-05-01,Neural network,t-SNE (2D),0.1796575899,0.1663644585
+arid_irrigated,2020-06-01,Neural network,t-SNE (2D),0.1784258377,0.1886918383
+arid_irrigated,2020-07-01,Neural network,t-SNE (2D),0.2138388612,0.2106901847
+arid_irrigated,2020-08-01,Neural network,t-SNE (2D),0.2383630666,0.2278719208
+arid_irrigated,2020-09-01,Neural network,t-SNE (2D),0.2396449163,0.2269182132
+arid_irrigated,2020-10-01,Neural network,t-SNE (2D),0.1596893603,0.1619099765
+arid_irrigated,2020-11-01,Neural network,t-SNE (2D),0.1527677384,0.1520107523
+arid_irrigated,2020-12-01,Neural network,t-SNE (2D),0.1536029116,0.1693015394
+arid_irrigated,2021-01-01,Neural network,t-SNE (2D),0.1621822038,0.1640391383
+arid_irrigated,2021-02-01,Neural network,t-SNE (2D),0.1547984333,0.1699163086
+arid_irrigated,2021-03-01,Neural network,t-SNE (2D),0.1595530891,0.1637562911
+arid_irrigated,2021-04-01,Neural network,t-SNE (2D),0.1705740003,0.1651846004
+arid_irrigated,2021-05-01,Neural network,t-SNE (2D),0.1881559616,0.1684578782
+arid_irrigated,2021-06-01,Neural network,t-SNE (2D),0.1938888855,0.1950997573
+arid_irrigated,2021-07-01,Neural network,t-SNE (2D),0.2199542562,0.2100587035
+arid_irrigated,2021-08-01,Neural network,t-SNE (2D),0.1934314672,0.1955965657
+arid_irrigated,2021-09-01,Neural network,t-SNE (2D),0.2101732665,0.2218416018
+arid_irrigated,2021-10-01,Neural network,t-SNE (2D),0.1912732923,0.1613453815
+arid_irrigated,2021-11-01,Neural network,t-SNE (2D),0.1564256744,0.1503542459
+arid_irrigated,2021-12-01,Neural network,t-SNE (2D),0.1569004789,0.1613264182
+arid_irrigated,2022-01-01,Neural network,t-SNE (2D),0.2161898499,0.1737508876
+arid_irrigated,2022-02-01,Neural network,t-SNE (2D),0.1722005708,0.1720810227
+arid_irrigated,2022-03-01,Neural network,t-SNE (2D),0.1566958838,0.1636769255
+arid_irrigated,2022-04-01,Neural network,t-SNE (2D),0.1539140867,0.1625375896
+arid_irrigated,2022-05-01,Neural network,t-SNE (2D),0.1512321512,0.1600126669
+arid_irrigated,2022-06-01,Neural network,t-SNE (2D),0.1833655486,0.1721547539
+arid_irrigated,2022-07-01,Neural network,t-SNE (2D),0.3234545509,0.2371534224
+arid_irrigated,2022-08-01,Neural network,t-SNE (2D),0.3247207454,0.2370089246
+arid_irrigated,2022-09-01,Neural network,t-SNE (2D),0.2013407399,0.1953741766
+arid_irrigated,2022-10-01,Neural network,t-SNE (2D),0.1680949623,0.1613501146
+arid_irrigated,2022-11-01,Neural network,t-SNE (2D),0.1540521011,0.1524677602
+arid_irrigated,2022-12-01,Neural network,t-SNE (2D),0.1507382209,0.1605027935
+arid_irrigated,2014-10-01,Random Forest,t-SNE (3D),0.1545682174,0.1639578319
+arid_irrigated,2014-11-01,Random Forest,t-SNE (3D),0.1478300477,0.1524008334
+arid_irrigated,2014-12-01,Random Forest,t-SNE (3D),0.1459795822,0.1493278514
+arid_irrigated,2015-01-01,Random Forest,t-SNE (3D),0.1493595483,0.1681663509
+arid_irrigated,2015-02-01,Random Forest,t-SNE (3D),0.1714524709,0.1849850524
+arid_irrigated,2015-03-01,Random Forest,t-SNE (3D),0.1862235438,0.1782959165
+arid_irrigated,2015-04-01,Random Forest,t-SNE (3D),0.1912842295,0.1698008934
+arid_irrigated,2015-05-01,Random Forest,t-SNE (3D),0.1657327875,0.1677688567
+arid_irrigated,2015-06-01,Random Forest,t-SNE (3D),0.1828408276,0.1713737854
+arid_irrigated,2015-07-01,Random Forest,t-SNE (3D),0.2329917546,0.2544736424
+arid_irrigated,2015-08-01,Random Forest,t-SNE (3D),0.252248633,0.2527211704
+arid_irrigated,2015-09-01,Random Forest,t-SNE (3D),0.1778780546,0.1853431842
+arid_irrigated,2015-10-01,Random Forest,t-SNE (3D),0.16643239,0.163539855
+arid_irrigated,2015-11-01,Random Forest,t-SNE (3D),0.1518997821,0.1534192637
+arid_irrigated,2015-12-01,Random Forest,t-SNE (3D),0.154416316,0.1555280225
+arid_irrigated,2016-01-01,Random Forest,t-SNE (3D),0.157913345,0.1641052361
+arid_irrigated,2016-02-01,Random Forest,t-SNE (3D),0.155801486,0.1591829792
+arid_irrigated,2016-03-01,Random Forest,t-SNE (3D),0.1771098841,0.1808468805
+arid_irrigated,2016-04-01,Random Forest,t-SNE (3D),0.2004655557,0.1725584293
+arid_irrigated,2016-05-01,Random Forest,t-SNE (3D),0.1764475675,0.1649304435
+arid_irrigated,2016-06-01,Random Forest,t-SNE (3D),0.1762462078,0.1706608348
+arid_irrigated,2016-07-01,Random Forest,t-SNE (3D),0.2314259154,0.2201766331
+arid_irrigated,2016-08-01,Random Forest,t-SNE (3D),0.2704491748,0.2517995558
+arid_irrigated,2016-09-01,Random Forest,t-SNE (3D),0.1898962111,0.1880452597
+arid_irrigated,2016-10-01,Random Forest,t-SNE (3D),0.1659234268,0.1651753045
+arid_irrigated,2016-11-01,Random Forest,t-SNE (3D),0.1512382862,0.155030488
+arid_irrigated,2016-12-01,Random Forest,t-SNE (3D),0.1479656054,0.1576391483
+arid_irrigated,2017-01-01,Random Forest,t-SNE (3D),0.1700249654,0.1708985233
+arid_irrigated,2017-02-01,Random Forest,t-SNE (3D),0.1918363642,0.1667906905
+arid_irrigated,2017-03-01,Random Forest,t-SNE (3D),0.1639586485,0.1643604535
+arid_irrigated,2017-04-01,Random Forest,t-SNE (3D),0.1565625314,0.1593331838
+arid_irrigated,2017-05-01,Random Forest,t-SNE (3D),0.2014810108,0.1676518761
+arid_irrigated,2017-06-01,Random Forest,t-SNE (3D),0.2100946955,0.2035155684
+arid_irrigated,2017-07-01,Random Forest,t-SNE (3D),0.2616249478,0.2492653884
+arid_irrigated,2017-08-01,Random Forest,t-SNE (3D),0.2128448325,0.2266652993
+arid_irrigated,2017-09-01,Random Forest,t-SNE (3D),0.2160281399,0.2098442827
+arid_irrigated,2017-10-01,Random Forest,t-SNE (3D),0.1636943741,0.1673353929
+arid_irrigated,2017-11-01,Random Forest,t-SNE (3D),0.1516569534,0.1535567295
+arid_irrigated,2017-12-01,Random Forest,t-SNE (3D),0.1619328306,0.1537618992
+arid_irrigated,2018-01-01,Random Forest,t-SNE (3D),0.1738442285,0.158453159
+arid_irrigated,2018-02-01,Random Forest,t-SNE (3D),0.164587964,0.1637405108
+arid_irrigated,2018-03-01,Random Forest,t-SNE (3D),0.161208002,0.1638503936
+arid_irrigated,2018-04-01,Random Forest,t-SNE (3D),0.1682547496,0.1645063581
+arid_irrigated,2018-05-01,Random Forest,t-SNE (3D),0.1651131606,0.1643670471
+arid_irrigated,2018-06-01,Random Forest,t-SNE (3D),0.1745922481,0.1761658534
+arid_irrigated,2018-07-01,Random Forest,t-SNE (3D),0.2435811316,0.2272601074
+arid_irrigated,2018-08-01,Random Forest,t-SNE (3D),0.2178601611,0.2175569673
+arid_irrigated,2018-09-01,Random Forest,t-SNE (3D),0.1719877081,0.1664609104
+arid_irrigated,2018-10-01,Random Forest,t-SNE (3D),0.1575615659,0.1580834018
+arid_irrigated,2018-11-01,Random Forest,t-SNE (3D),0.1497430938,0.1530960867
+arid_irrigated,2018-12-01,Random Forest,t-SNE (3D),0.1577043534,0.149901542
+arid_irrigated,2019-01-01,Random Forest,t-SNE (3D),0.1835570819,0.1806601464
+arid_irrigated,2019-02-01,Random Forest,t-SNE (3D),0.2066791814,0.1898123893
+arid_irrigated,2019-03-01,Random Forest,t-SNE (3D),0.1967483603,0.1810219799
+arid_irrigated,2019-04-01,Random Forest,t-SNE (3D),0.1831631221,0.1704213433
+arid_irrigated,2019-05-01,Random Forest,t-SNE (3D),0.1897569044,0.1773216551
+arid_irrigated,2019-06-01,Random Forest,t-SNE (3D),0.1823390172,0.1731459065
+arid_irrigated,2019-07-01,Random Forest,t-SNE (3D),0.191929165,0.1935398189
+arid_irrigated,2019-08-01,Random Forest,t-SNE (3D),0.2494063458,0.2393061949
+arid_irrigated,2019-09-01,Random Forest,t-SNE (3D),0.2199260643,0.2240168627
+arid_irrigated,2019-10-01,Random Forest,t-SNE (3D),0.1857466513,0.1640701821
+arid_irrigated,2019-11-01,Random Forest,t-SNE (3D),0.1693816335,0.1556485508
+arid_irrigated,2019-12-01,Random Forest,t-SNE (3D),0.1862897701,0.1555079561
+arid_irrigated,2020-01-01,Random Forest,t-SNE (3D),0.2021637135,0.1882310503
+arid_irrigated,2020-02-01,Random Forest,t-SNE (3D),0.1789861998,0.1657224114
+arid_irrigated,2020-03-01,Random Forest,t-SNE (3D),0.1862496583,0.1757286562
+arid_irrigated,2020-04-01,Random Forest,t-SNE (3D),0.1999388362,0.1709319556
+arid_irrigated,2020-05-01,Random Forest,t-SNE (3D),0.1796575899,0.1674819003
+arid_irrigated,2020-06-01,Random Forest,t-SNE (3D),0.1784258377,0.1760055311
+arid_irrigated,2020-07-01,Random Forest,t-SNE (3D),0.2138388612,0.2136489269
+arid_irrigated,2020-08-01,Random Forest,t-SNE (3D),0.2383630666,0.241255919
+arid_irrigated,2020-09-01,Random Forest,t-SNE (3D),0.2396449163,0.2302809837
+arid_irrigated,2020-10-01,Random Forest,t-SNE (3D),0.1596893603,0.1672730913
+arid_irrigated,2020-11-01,Random Forest,t-SNE (3D),0.1527677384,0.1526875873
+arid_irrigated,2020-12-01,Random Forest,t-SNE (3D),0.1536029116,0.1636308642
+arid_irrigated,2021-01-01,Random Forest,t-SNE (3D),0.1621822038,0.1658833336
+arid_irrigated,2021-02-01,Random Forest,t-SNE (3D),0.1547984333,0.1669940057
+arid_irrigated,2021-03-01,Random Forest,t-SNE (3D),0.1595530891,0.166155596
+arid_irrigated,2021-04-01,Random Forest,t-SNE (3D),0.1705740003,0.1700298522
+arid_irrigated,2021-05-01,Random Forest,t-SNE (3D),0.1881559616,0.1805940876
+arid_irrigated,2021-06-01,Random Forest,t-SNE (3D),0.1938888855,0.1927698522
+arid_irrigated,2021-07-01,Random Forest,t-SNE (3D),0.2199542562,0.2094322321
+arid_irrigated,2021-08-01,Random Forest,t-SNE (3D),0.1934314672,0.1895371546
+arid_irrigated,2021-09-01,Random Forest,t-SNE (3D),0.2101732665,0.2257331577
+arid_irrigated,2021-10-01,Random Forest,t-SNE (3D),0.1912732923,0.1635276036
+arid_irrigated,2021-11-01,Random Forest,t-SNE (3D),0.1564256744,0.1496313795
+arid_irrigated,2021-12-01,Random Forest,t-SNE (3D),0.1569004789,0.1539483461
+arid_irrigated,2022-01-01,Random Forest,t-SNE (3D),0.2161898499,0.1937231487
+arid_irrigated,2022-02-01,Random Forest,t-SNE (3D),0.1722005708,0.1641618217
+arid_irrigated,2022-03-01,Random Forest,t-SNE (3D),0.1566958838,0.1626793862
+arid_irrigated,2022-04-01,Random Forest,t-SNE (3D),0.1539140867,0.1574484362
+arid_irrigated,2022-05-01,Random Forest,t-SNE (3D),0.1512321512,0.1557423796
+arid_irrigated,2022-06-01,Random Forest,t-SNE (3D),0.1833655486,0.1716246029
+arid_irrigated,2022-07-01,Random Forest,t-SNE (3D),0.3234545509,0.2747376133
+arid_irrigated,2022-08-01,Random Forest,t-SNE (3D),0.3247207454,0.2735238694
+arid_irrigated,2022-09-01,Random Forest,t-SNE (3D),0.2013407399,0.1893409133
+arid_irrigated,2022-10-01,Random Forest,t-SNE (3D),0.1680949623,0.1637985641
+arid_irrigated,2022-11-01,Random Forest,t-SNE (3D),0.1540521011,0.1531356928
+arid_irrigated,2022-12-01,Random Forest,t-SNE (3D),0.1507382209,0.1538867074
+arid_irrigated,2014-10-01,Gradient Boosting,t-SNE (3D),0.1545682174,0.1644868655
+arid_irrigated,2014-11-01,Gradient Boosting,t-SNE (3D),0.1478300477,0.1525305469
+arid_irrigated,2014-12-01,Gradient Boosting,t-SNE (3D),0.1459795822,0.1491651977
+arid_irrigated,2015-01-01,Gradient Boosting,t-SNE (3D),0.1493595483,0.1669521105
+arid_irrigated,2015-02-01,Gradient Boosting,t-SNE (3D),0.1714524709,0.1887130108
+arid_irrigated,2015-03-01,Gradient Boosting,t-SNE (3D),0.1862235438,0.1804342573
+arid_irrigated,2015-04-01,Gradient Boosting,t-SNE (3D),0.1912842295,0.168136635
+arid_irrigated,2015-05-01,Gradient Boosting,t-SNE (3D),0.1657327875,0.1651003593
+arid_irrigated,2015-06-01,Gradient Boosting,t-SNE (3D),0.1828408276,0.1701813178
+arid_irrigated,2015-07-01,Gradient Boosting,t-SNE (3D),0.2329917546,0.2560915407
+arid_irrigated,2015-08-01,Gradient Boosting,t-SNE (3D),0.252248633,0.2473866709
+arid_irrigated,2015-09-01,Gradient Boosting,t-SNE (3D),0.1778780546,0.1885887651
+arid_irrigated,2015-10-01,Gradient Boosting,t-SNE (3D),0.16643239,0.164218462
+arid_irrigated,2015-11-01,Gradient Boosting,t-SNE (3D),0.1518997821,0.1544662327
+arid_irrigated,2015-12-01,Gradient Boosting,t-SNE (3D),0.154416316,0.1544089818
+arid_irrigated,2016-01-01,Gradient Boosting,t-SNE (3D),0.157913345,0.1631636516
+arid_irrigated,2016-02-01,Gradient Boosting,t-SNE (3D),0.155801486,0.1593821318
+arid_irrigated,2016-03-01,Gradient Boosting,t-SNE (3D),0.1771098841,0.1804342573
+arid_irrigated,2016-04-01,Gradient Boosting,t-SNE (3D),0.2004655557,0.1686921102
+arid_irrigated,2016-05-01,Gradient Boosting,t-SNE (3D),0.1764475675,0.1678517637
+arid_irrigated,2016-06-01,Gradient Boosting,t-SNE (3D),0.1762462078,0.1701813178
+arid_irrigated,2016-07-01,Gradient Boosting,t-SNE (3D),0.2314259154,0.2209764537
+arid_irrigated,2016-08-01,Gradient Boosting,t-SNE (3D),0.2704491748,0.2566679108
+arid_irrigated,2016-09-01,Gradient Boosting,t-SNE (3D),0.1898962111,0.1831110116
+arid_irrigated,2016-10-01,Gradient Boosting,t-SNE (3D),0.1659234268,0.165303306
+arid_irrigated,2016-11-01,Gradient Boosting,t-SNE (3D),0.1512382862,0.1585513025
+arid_irrigated,2016-12-01,Gradient Boosting,t-SNE (3D),0.1479656054,0.1530702658
+arid_irrigated,2017-01-01,Gradient Boosting,t-SNE (3D),0.1700249654,0.1696855863
+arid_irrigated,2017-02-01,Gradient Boosting,t-SNE (3D),0.1918363642,0.1669229434
+arid_irrigated,2017-03-01,Gradient Boosting,t-SNE (3D),0.1639586485,0.1650474971
+arid_irrigated,2017-04-01,Gradient Boosting,t-SNE (3D),0.1565625314,0.1604654373
+arid_irrigated,2017-05-01,Gradient Boosting,t-SNE (3D),0.2014810108,0.1638630797
+arid_irrigated,2017-06-01,Gradient Boosting,t-SNE (3D),0.2100946955,0.2050489334
+arid_irrigated,2017-07-01,Gradient Boosting,t-SNE (3D),0.2616249478,0.2547575008
+arid_irrigated,2017-08-01,Gradient Boosting,t-SNE (3D),0.2128448325,0.2163558665
+arid_irrigated,2017-09-01,Gradient Boosting,t-SNE (3D),0.2160281399,0.2118331946
+arid_irrigated,2017-10-01,Gradient Boosting,t-SNE (3D),0.1636943741,0.1704578399
+arid_irrigated,2017-11-01,Gradient Boosting,t-SNE (3D),0.1516569534,0.1544662327
+arid_irrigated,2017-12-01,Gradient Boosting,t-SNE (3D),0.1619328306,0.1511727094
+arid_irrigated,2018-01-01,Gradient Boosting,t-SNE (3D),0.1738442285,0.1575538968
+arid_irrigated,2018-02-01,Gradient Boosting,t-SNE (3D),0.164587964,0.1725361704
+arid_irrigated,2018-03-01,Gradient Boosting,t-SNE (3D),0.161208002,0.1661235684
+arid_irrigated,2018-04-01,Gradient Boosting,t-SNE (3D),0.1682547496,0.1665450057
+arid_irrigated,2018-05-01,Gradient Boosting,t-SNE (3D),0.1651131606,0.1641641115
+arid_irrigated,2018-06-01,Gradient Boosting,t-SNE (3D),0.1745922481,0.1726404765
+arid_irrigated,2018-07-01,Gradient Boosting,t-SNE (3D),0.2435811316,0.2280127226
+arid_irrigated,2018-08-01,Gradient Boosting,t-SNE (3D),0.2178601611,0.2137464127
+arid_irrigated,2018-09-01,Gradient Boosting,t-SNE (3D),0.1719877081,0.1637945882
+arid_irrigated,2018-10-01,Gradient Boosting,t-SNE (3D),0.1575615659,0.1574063702
+arid_irrigated,2018-11-01,Gradient Boosting,t-SNE (3D),0.1497430938,0.1529655187
+arid_irrigated,2018-12-01,Gradient Boosting,t-SNE (3D),0.1577043534,0.1483947959
+arid_irrigated,2019-01-01,Gradient Boosting,t-SNE (3D),0.1835570819,0.1841633912
+arid_irrigated,2019-02-01,Gradient Boosting,t-SNE (3D),0.2066791814,0.1904539368
+arid_irrigated,2019-03-01,Gradient Boosting,t-SNE (3D),0.1967483603,0.1804342573
+arid_irrigated,2019-04-01,Gradient Boosting,t-SNE (3D),0.1831631221,0.1703127433
+arid_irrigated,2019-05-01,Gradient Boosting,t-SNE (3D),0.1897569044,0.1772985958
+arid_irrigated,2019-06-01,Gradient Boosting,t-SNE (3D),0.1823390172,0.1701026067
+arid_irrigated,2019-07-01,Gradient Boosting,t-SNE (3D),0.191929165,0.1972194172
+arid_irrigated,2019-08-01,Gradient Boosting,t-SNE (3D),0.2494063458,0.2381795772
+arid_irrigated,2019-09-01,Gradient Boosting,t-SNE (3D),0.2199260643,0.2204976688
+arid_irrigated,2019-10-01,Gradient Boosting,t-SNE (3D),0.1857466513,0.1647322538
+arid_irrigated,2019-11-01,Gradient Boosting,t-SNE (3D),0.1693816335,0.1544662327
+arid_irrigated,2019-12-01,Gradient Boosting,t-SNE (3D),0.1862897701,0.1578821876
+arid_irrigated,2020-01-01,Gradient Boosting,t-SNE (3D),0.2021637135,0.1772564848
+arid_irrigated,2020-02-01,Gradient Boosting,t-SNE (3D),0.1789861998,0.1656609853
+arid_irrigated,2020-03-01,Gradient Boosting,t-SNE (3D),0.1862496583,0.1728252218
+arid_irrigated,2020-04-01,Gradient Boosting,t-SNE (3D),0.1999388362,0.1703127433
+arid_irrigated,2020-05-01,Gradient Boosting,t-SNE (3D),0.1796575899,0.1638630797
+arid_irrigated,2020-06-01,Gradient Boosting,t-SNE (3D),0.1784258377,0.1708542905
+arid_irrigated,2020-07-01,Gradient Boosting,t-SNE (3D),0.2138388612,0.2114523356
+arid_irrigated,2020-08-01,Gradient Boosting,t-SNE (3D),0.2383630666,0.2415382777
+arid_irrigated,2020-09-01,Gradient Boosting,t-SNE (3D),0.2396449163,0.228425997
+arid_irrigated,2020-10-01,Gradient Boosting,t-SNE (3D),0.1596893603,0.165175371
+arid_irrigated,2020-11-01,Gradient Boosting,t-SNE (3D),0.1527677384,0.1544662327
+arid_irrigated,2020-12-01,Gradient Boosting,t-SNE (3D),0.1536029116,0.1666928698
+arid_irrigated,2021-01-01,Gradient Boosting,t-SNE (3D),0.1621822038,0.1655236554
+arid_irrigated,2021-02-01,Gradient Boosting,t-SNE (3D),0.1547984333,0.1666678043
+arid_irrigated,2021-03-01,Gradient Boosting,t-SNE (3D),0.1595530891,0.1691396625
+arid_irrigated,2021-04-01,Gradient Boosting,t-SNE (3D),0.1705740003,0.1685089001
+arid_irrigated,2021-05-01,Gradient Boosting,t-SNE (3D),0.1881559616,0.1772985958
+arid_irrigated,2021-06-01,Gradient Boosting,t-SNE (3D),0.1938888855,0.1920841381
+arid_irrigated,2021-07-01,Gradient Boosting,t-SNE (3D),0.2199542562,0.2118093154
+arid_irrigated,2021-08-01,Gradient Boosting,t-SNE (3D),0.1934314672,0.1899424135
+arid_irrigated,2021-09-01,Gradient Boosting,t-SNE (3D),0.2101732665,0.2288826348
+arid_irrigated,2021-10-01,Gradient Boosting,t-SNE (3D),0.1912732923,0.1633282225
+arid_irrigated,2021-11-01,Gradient Boosting,t-SNE (3D),0.1564256744,0.1489933475
+arid_irrigated,2021-12-01,Gradient Boosting,t-SNE (3D),0.1569004789,0.1546467097
+arid_irrigated,2022-01-01,Gradient Boosting,t-SNE (3D),0.2161898499,0.1956993631
+arid_irrigated,2022-02-01,Gradient Boosting,t-SNE (3D),0.1722005708,0.1639573903
+arid_irrigated,2022-03-01,Gradient Boosting,t-SNE (3D),0.1566958838,0.1645330612
+arid_irrigated,2022-04-01,Gradient Boosting,t-SNE (3D),0.1539140867,0.1594292015
+arid_irrigated,2022-05-01,Gradient Boosting,t-SNE (3D),0.1512321512,0.1576834476
+arid_irrigated,2022-06-01,Gradient Boosting,t-SNE (3D),0.1833655486,0.1712329077
+arid_irrigated,2022-07-01,Gradient Boosting,t-SNE (3D),0.3234545509,0.2866866761
+arid_irrigated,2022-08-01,Gradient Boosting,t-SNE (3D),0.3247207454,0.2866866761
+arid_irrigated,2022-09-01,Gradient Boosting,t-SNE (3D),0.2013407399,0.1914035419
+arid_irrigated,2022-10-01,Gradient Boosting,t-SNE (3D),0.1680949623,0.1633282225
+arid_irrigated,2022-11-01,Gradient Boosting,t-SNE (3D),0.1540521011,0.1544662327
+arid_irrigated,2022-12-01,Gradient Boosting,t-SNE (3D),0.1507382209,0.1546467097
+arid_irrigated,2014-10-01,Neural network,t-SNE (3D),0.1545682174,0.1612088552
+arid_irrigated,2014-11-01,Neural network,t-SNE (3D),0.1478300477,0.1535592633
+arid_irrigated,2014-12-01,Neural network,t-SNE (3D),0.1459795822,0.1514565695
+arid_irrigated,2015-01-01,Neural network,t-SNE (3D),0.1493595483,0.1706420508
+arid_irrigated,2015-02-01,Neural network,t-SNE (3D),0.1714524709,0.1752604247
+arid_irrigated,2015-03-01,Neural network,t-SNE (3D),0.1862235438,0.1698218835
+arid_irrigated,2015-04-01,Neural network,t-SNE (3D),0.1912842295,0.1681077883
+arid_irrigated,2015-05-01,Neural network,t-SNE (3D),0.1657327875,0.1660718588
+arid_irrigated,2015-06-01,Neural network,t-SNE (3D),0.1828408276,0.1712830995
+arid_irrigated,2015-07-01,Neural network,t-SNE (3D),0.2329917546,0.2343862175
+arid_irrigated,2015-08-01,Neural network,t-SNE (3D),0.252248633,0.2332968322
+arid_irrigated,2015-09-01,Neural network,t-SNE (3D),0.1778780546,0.1934517823
+arid_irrigated,2015-10-01,Neural network,t-SNE (3D),0.16643239,0.1607167988
+arid_irrigated,2015-11-01,Neural network,t-SNE (3D),0.1518997821,0.150393696
+arid_irrigated,2015-12-01,Neural network,t-SNE (3D),0.154416316,0.1527388153
+arid_irrigated,2016-01-01,Neural network,t-SNE (3D),0.157913345,0.1680861586
+arid_irrigated,2016-02-01,Neural network,t-SNE (3D),0.155801486,0.1695475976
+arid_irrigated,2016-03-01,Neural network,t-SNE (3D),0.1771098841,0.1695564736
+arid_irrigated,2016-04-01,Neural network,t-SNE (3D),0.2004655557,0.1665522319
+arid_irrigated,2016-05-01,Neural network,t-SNE (3D),0.1764475675,0.1644228128
+arid_irrigated,2016-06-01,Neural network,t-SNE (3D),0.1762462078,0.1710867591
+arid_irrigated,2016-07-01,Neural network,t-SNE (3D),0.2314259154,0.2136795398
+arid_irrigated,2016-08-01,Neural network,t-SNE (3D),0.2704491748,0.2364694383
+arid_irrigated,2016-09-01,Neural network,t-SNE (3D),0.1898962111,0.1897312051
+arid_irrigated,2016-10-01,Neural network,t-SNE (3D),0.1659234268,0.1646408077
+arid_irrigated,2016-11-01,Neural network,t-SNE (3D),0.1512382862,0.1566984951
+arid_irrigated,2016-12-01,Neural network,t-SNE (3D),0.1479656054,0.1515339081
+arid_irrigated,2017-01-01,Neural network,t-SNE (3D),0.1700249654,0.1715237174
+arid_irrigated,2017-02-01,Neural network,t-SNE (3D),0.1918363642,0.1696980547
+arid_irrigated,2017-03-01,Neural network,t-SNE (3D),0.1639586485,0.1650234575
+arid_irrigated,2017-04-01,Neural network,t-SNE (3D),0.1565625314,0.1642345048
+arid_irrigated,2017-05-01,Neural network,t-SNE (3D),0.2014810108,0.1675150431
+arid_irrigated,2017-06-01,Neural network,t-SNE (3D),0.2100946955,0.2049969427
+arid_irrigated,2017-07-01,Neural network,t-SNE (3D),0.2616249478,0.2347512812
+arid_irrigated,2017-08-01,Neural network,t-SNE (3D),0.2128448325,0.2198327085
+arid_irrigated,2017-09-01,Neural network,t-SNE (3D),0.2160281399,0.2005299832
+arid_irrigated,2017-10-01,Neural network,t-SNE (3D),0.1636943741,0.1678343109
+arid_irrigated,2017-11-01,Neural network,t-SNE (3D),0.1516569534,0.1535305402
+arid_irrigated,2017-12-01,Neural network,t-SNE (3D),0.1619328306,0.1535641193
+arid_irrigated,2018-01-01,Neural network,t-SNE (3D),0.1738442285,0.1578610514
+arid_irrigated,2018-02-01,Neural network,t-SNE (3D),0.164587964,0.1703408947
+arid_irrigated,2018-03-01,Neural network,t-SNE (3D),0.161208002,0.1659084716
+arid_irrigated,2018-04-01,Neural network,t-SNE (3D),0.1682547496,0.1647311279
+arid_irrigated,2018-05-01,Neural network,t-SNE (3D),0.1651131606,0.1672188726
+arid_irrigated,2018-06-01,Neural network,t-SNE (3D),0.1745922481,0.188160565
+arid_irrigated,2018-07-01,Neural network,t-SNE (3D),0.2435811316,0.2258594663
+arid_irrigated,2018-08-01,Neural network,t-SNE (3D),0.2178601611,0.2172516025
+arid_irrigated,2018-09-01,Neural network,t-SNE (3D),0.1719877081,0.1856540168
+arid_irrigated,2018-10-01,Neural network,t-SNE (3D),0.1575615659,0.1648169591
+arid_irrigated,2018-11-01,Neural network,t-SNE (3D),0.1497430938,0.1510350584
+arid_irrigated,2018-12-01,Neural network,t-SNE (3D),0.1577043534,0.1519975942
+arid_irrigated,2019-01-01,Neural network,t-SNE (3D),0.1835570819,0.1723502523
+arid_irrigated,2019-02-01,Neural network,t-SNE (3D),0.2066791814,0.1770776483
+arid_irrigated,2019-03-01,Neural network,t-SNE (3D),0.1967483603,0.1694904099
+arid_irrigated,2019-04-01,Neural network,t-SNE (3D),0.1831631221,0.1707486179
+arid_irrigated,2019-05-01,Neural network,t-SNE (3D),0.1897569044,0.1684507321
+arid_irrigated,2019-06-01,Neural network,t-SNE (3D),0.1823390172,0.1674708796
+arid_irrigated,2019-07-01,Neural network,t-SNE (3D),0.191929165,0.1996158332
+arid_irrigated,2019-08-01,Neural network,t-SNE (3D),0.2494063458,0.2298305949
+arid_irrigated,2019-09-01,Neural network,t-SNE (3D),0.2199260643,0.2152495875
+arid_irrigated,2019-10-01,Neural network,t-SNE (3D),0.1857466513,0.1648194431
+arid_irrigated,2019-11-01,Neural network,t-SNE (3D),0.1693816335,0.1512460842
+arid_irrigated,2019-12-01,Neural network,t-SNE (3D),0.1862897701,0.1583258145
+arid_irrigated,2020-01-01,Neural network,t-SNE (3D),0.2021637135,0.1736633405
+arid_irrigated,2020-02-01,Neural network,t-SNE (3D),0.1789861998,0.1716602944
+arid_irrigated,2020-03-01,Neural network,t-SNE (3D),0.1862496583,0.1703924021
+arid_irrigated,2020-04-01,Neural network,t-SNE (3D),0.1999388362,0.1716349877
+arid_irrigated,2020-05-01,Neural network,t-SNE (3D),0.1796575899,0.1672706321
+arid_irrigated,2020-06-01,Neural network,t-SNE (3D),0.1784258377,0.1874386419
+arid_irrigated,2020-07-01,Neural network,t-SNE (3D),0.2138388612,0.209597513
+arid_irrigated,2020-08-01,Neural network,t-SNE (3D),0.2383630666,0.229053032
+arid_irrigated,2020-09-01,Neural network,t-SNE (3D),0.2396449163,0.226274893
+arid_irrigated,2020-10-01,Neural network,t-SNE (3D),0.1596893603,0.1609329799
+arid_irrigated,2020-11-01,Neural network,t-SNE (3D),0.1527677384,0.1510011488
+arid_irrigated,2020-12-01,Neural network,t-SNE (3D),0.1536029116,0.166589595
+arid_irrigated,2021-01-01,Neural network,t-SNE (3D),0.1621822038,0.1670845946
+arid_irrigated,2021-02-01,Neural network,t-SNE (3D),0.1547984333,0.1698324363
+arid_irrigated,2021-03-01,Neural network,t-SNE (3D),0.1595530891,0.1697726078
+arid_irrigated,2021-04-01,Neural network,t-SNE (3D),0.1705740003,0.1666279015
+arid_irrigated,2021-05-01,Neural network,t-SNE (3D),0.1881559616,0.1686223668
+arid_irrigated,2021-06-01,Neural network,t-SNE (3D),0.1938888855,0.1960082153
+arid_irrigated,2021-07-01,Neural network,t-SNE (3D),0.2199542562,0.2105605853
+arid_irrigated,2021-08-01,Neural network,t-SNE (3D),0.1934314672,0.1972490306
+arid_irrigated,2021-09-01,Neural network,t-SNE (3D),0.2101732665,0.2238465071
+arid_irrigated,2021-10-01,Neural network,t-SNE (3D),0.1912732923,0.1616800107
+arid_irrigated,2021-11-01,Neural network,t-SNE (3D),0.1564256744,0.1499111383
+arid_irrigated,2021-12-01,Neural network,t-SNE (3D),0.1569004789,0.1560043949
+arid_irrigated,2022-01-01,Neural network,t-SNE (3D),0.2161898499,0.1740511915
+arid_irrigated,2022-02-01,Neural network,t-SNE (3D),0.1722005708,0.1714103741
+arid_irrigated,2022-03-01,Neural network,t-SNE (3D),0.1566958838,0.1661412921
+arid_irrigated,2022-04-01,Neural network,t-SNE (3D),0.1539140867,0.1631747522
+arid_irrigated,2022-05-01,Neural network,t-SNE (3D),0.1512321512,0.1600171981
+arid_irrigated,2022-06-01,Neural network,t-SNE (3D),0.1833655486,0.1725136647
+arid_irrigated,2022-07-01,Neural network,t-SNE (3D),0.3234545509,0.240565533
+arid_irrigated,2022-08-01,Neural network,t-SNE (3D),0.3247207454,0.240400947
+arid_irrigated,2022-09-01,Neural network,t-SNE (3D),0.2013407399,0.1931026503
+arid_irrigated,2022-10-01,Neural network,t-SNE (3D),0.1680949623,0.1613134914
+arid_irrigated,2022-11-01,Neural network,t-SNE (3D),0.1540521011,0.1516952331
+arid_irrigated,2022-12-01,Neural network,t-SNE (3D),0.1507382209,0.1548734987
+rainfed,2014-10-01,Climatology,Calendar month,0.2792555599,0.2222783843
+rainfed,2014-11-01,Climatology,Calendar month,0.2493861798,0.2032594578
+rainfed,2014-12-01,Climatology,Calendar month,0.2083430383,0.2253843525
+rainfed,2015-01-01,Climatology,Calendar month,0.2758653017,0.2643463174
+rainfed,2015-02-01,Climatology,Calendar month,0.3169744048,0.2848965119
+rainfed,2015-03-01,Climatology,Calendar month,0.3441433693,0.2665938462
+rainfed,2015-04-01,Climatology,Calendar month,0.3091100436,0.2422580264
+rainfed,2015-05-01,Climatology,Calendar month,0.2576648542,0.2150723351
+rainfed,2015-06-01,Climatology,Calendar month,0.2126138513,0.2120855793
+rainfed,2015-07-01,Climatology,Calendar month,0.3012530879,0.2687830247
+rainfed,2015-08-01,Climatology,Calendar month,0.3496056991,0.3043604532
+rainfed,2015-09-01,Climatology,Calendar month,0.3184552836,0.2794138529
+rainfed,2015-10-01,Climatology,Calendar month,0.2882666849,0.2222783843
+rainfed,2015-11-01,Climatology,Calendar month,0.2563057375,0.2032594578
+rainfed,2015-12-01,Climatology,Calendar month,0.2597446253,0.2253843525
+rainfed,2016-01-01,Climatology,Calendar month,0.2914786847,0.2643463174
+rainfed,2016-02-01,Climatology,Calendar month,0.2738130618,0.2848965119
+rainfed,2016-03-01,Climatology,Calendar month,0.2920384984,0.2665938462
+rainfed,2016-04-01,Climatology,Calendar month,0.2628841744,0.2422580264
+rainfed,2016-05-01,Climatology,Calendar month,0.2351618983,0.2150723351
+rainfed,2016-06-01,Climatology,Calendar month,0.2494157128,0.2120855793
+rainfed,2016-07-01,Climatology,Calendar month,0.3163738246,0.2687830247
+rainfed,2016-08-01,Climatology,Calendar month,0.3224987206,0.3043604532
+rainfed,2016-09-01,Climatology,Calendar month,0.2872892636,0.2794138529
+rainfed,2016-10-01,Climatology,Calendar month,0.2368988702,0.2222783843
+rainfed,2016-11-01,Climatology,Calendar month,0.2079666053,0.2032594578
+rainfed,2016-12-01,Climatology,Calendar month,0.2093824103,0.2253843525
+rainfed,2017-01-01,Climatology,Calendar month,0.2654398782,0.2643463174
+rainfed,2017-02-01,Climatology,Calendar month,0.3171042451,0.2848965119
+rainfed,2017-03-01,Climatology,Calendar month,0.2652783668,0.2665938462
+rainfed,2017-04-01,Climatology,Calendar month,0.2522992762,0.2422580264
+rainfed,2017-05-01,Climatology,Calendar month,0.2889779769,0.2150723351
+rainfed,2017-06-01,Climatology,Calendar month,0.2416724846,0.2120855793
+rainfed,2017-07-01,Climatology,Calendar month,0.3099106914,0.2687830247
+rainfed,2017-08-01,Climatology,Calendar month,0.3269555018,0.3043604532
+rainfed,2017-09-01,Climatology,Calendar month,0.2892513788,0.2794138529
+rainfed,2017-10-01,Climatology,Calendar month,0.2045641906,0.2222783843
+rainfed,2017-11-01,Climatology,Calendar month,0.2189984113,0.2032594578
+rainfed,2017-12-01,Climatology,Calendar month,0.2362687251,0.2253843525
+rainfed,2018-01-01,Climatology,Calendar month,0.2421802966,0.2643463174
+rainfed,2018-02-01,Climatology,Calendar month,0.2851467024,0.2848965119
+rainfed,2018-03-01,Climatology,Calendar month,0.2685672402,0.2665938462
+rainfed,2018-04-01,Climatology,Calendar month,0.2578632164,0.2422580264
+rainfed,2018-05-01,Climatology,Calendar month,0.2439482901,0.2150723351
+rainfed,2018-06-01,Climatology,Calendar month,0.2207200464,0.2120855793
+rainfed,2018-07-01,Climatology,Calendar month,0.3016531074,0.2687830247
+rainfed,2018-08-01,Climatology,Calendar month,0.3215931092,0.3043604532
+rainfed,2018-09-01,Climatology,Calendar month,0.2671793719,0.2794138529
+rainfed,2018-10-01,Climatology,Calendar month,0.2516098441,0.2222783843
+rainfed,2018-11-01,Climatology,Calendar month,0.2150262198,0.2032594578
+rainfed,2018-12-01,Climatology,Calendar month,0.2500700135,0.2253843525
+rainfed,2019-01-01,Climatology,Calendar month,0.2899617124,0.2643463174
+rainfed,2019-02-01,Climatology,Calendar month,0.3485975039,0.2848965119
+rainfed,2019-03-01,Climatology,Calendar month,0.3181171073,0.2665938462
+rainfed,2019-04-01,Climatology,Calendar month,0.2886978826,0.2422580264
+rainfed,2019-05-01,Climatology,Calendar month,0.2394805897,0.2150723351
+rainfed,2019-06-01,Climatology,Calendar month,0.213729825,0.2120855793
+rainfed,2019-07-01,Climatology,Calendar month,0.2856198448,0.2687830247
+rainfed,2019-08-01,Climatology,Calendar month,0.3273499552,0.3043604532
+rainfed,2019-09-01,Climatology,Calendar month,0.3054457233,0.2794138529
+rainfed,2019-10-01,Climatology,Calendar month,0.2717675918,0.2222783843
+rainfed,2019-11-01,Climatology,Calendar month,0.2496513988,0.2032594578
+rainfed,2019-12-01,Climatology,Calendar month,0.2716246674,0.2253843525
+rainfed,2020-01-01,Climatology,Calendar month,0.3184069452,0.2643463174
+rainfed,2020-02-01,Climatology,Calendar month,0.2709156672,0.2848965119
+rainfed,2020-03-01,Climatology,Calendar month,0.3352780703,0.2665938462
+rainfed,2020-04-01,Climatology,Calendar month,0.3418524509,0.2422580264
+rainfed,2020-05-01,Climatology,Calendar month,0.2956925028,0.2150723351
+rainfed,2020-06-01,Climatology,Calendar month,0.2516930396,0.2120855793
+rainfed,2020-07-01,Climatology,Calendar month,0.2898986735,0.2687830247
+rainfed,2020-08-01,Climatology,Calendar month,0.3515932572,0.3043604532
+rainfed,2020-09-01,Climatology,Calendar month,0.3487038586,0.2794138529
+rainfed,2020-10-01,Climatology,Calendar month,0.2128438307,0.2222783843
+rainfed,2020-11-01,Climatology,Calendar month,0.2410592147,0.2032594578
+rainfed,2020-12-01,Climatology,Calendar month,0.290014307,0.2253843525
+rainfed,2021-01-01,Climatology,Calendar month,0.2821845108,0.2643463174
+rainfed,2021-02-01,Climatology,Calendar month,0.2799934739,0.2848965119
+rainfed,2021-03-01,Climatology,Calendar month,0.2942253638,0.2665938462
+rainfed,2021-04-01,Climatology,Calendar month,0.2626417971,0.2422580264
+rainfed,2021-05-01,Climatology,Calendar month,0.2372172587,0.2150723351
+rainfed,2021-06-01,Climatology,Calendar month,0.2211718658,0.2120855793
+rainfed,2021-07-01,Climatology,Calendar month,0.2942568438,0.2687830247
+rainfed,2021-08-01,Climatology,Calendar month,0.319605576,0.3043604532
+rainfed,2021-09-01,Climatology,Calendar month,0.335411178,0.2794138529
+rainfed,2021-10-01,Climatology,Calendar month,0.2834228721,0.2222783843
+rainfed,2021-11-01,Climatology,Calendar month,0.2051325266,0.2032594578
+rainfed,2021-12-01,Climatology,Calendar month,0.2127923155,0.2253843525
+rainfed,2022-01-01,Climatology,Calendar month,0.359028286,0.2643463174
+rainfed,2022-02-01,Climatology,Calendar month,0.3192904539,0.2848965119
+rainfed,2022-03-01,Climatology,Calendar month,0.2913185665,0.2665938462
+rainfed,2022-04-01,Climatology,Calendar month,0.2065121226,0.2422580264
+rainfed,2022-05-01,Climatology,Calendar month,0.200380365,0.2150723351
+rainfed,2022-06-01,Climatology,Calendar month,0.2206414327,0.2120855793
+rainfed,2022-07-01,Climatology,Calendar month,0.3290080121,0.2687830247
+rainfed,2022-08-01,Climatology,Calendar month,0.3489103452,0.3043604532
+rainfed,2022-09-01,Climatology,Calendar month,0.3340641385,0.2794138529
+rainfed,2022-10-01,Climatology,Calendar month,0.2594611444,0.2222783843
+rainfed,2022-11-01,Climatology,Calendar month,0.2768966518,0.2032594578
+rainfed,2022-12-01,Climatology,Calendar month,0.2258793362,0.2253843525
+rainfed,2014-10-01,Random Forest,Raw predictors,0.2792555599,0.2626874784
+rainfed,2014-11-01,Random Forest,Raw predictors,0.2493861798,0.2305548054
+rainfed,2014-12-01,Random Forest,Raw predictors,0.2083430383,0.2069662155
+rainfed,2015-01-01,Random Forest,Raw predictors,0.2758653017,0.2618743358
+rainfed,2015-02-01,Random Forest,Raw predictors,0.3169744048,0.3084069158
+rainfed,2015-03-01,Random Forest,Raw predictors,0.3441433693,0.3201421195
+rainfed,2015-04-01,Random Forest,Raw predictors,0.3091100436,0.2846267956
+rainfed,2015-05-01,Random Forest,Raw predictors,0.2576648542,0.2345649148
+rainfed,2015-06-01,Random Forest,Raw predictors,0.2126138513,0.2173631304
+rainfed,2015-07-01,Random Forest,Raw predictors,0.3012530879,0.2974958475
+rainfed,2015-08-01,Random Forest,Raw predictors,0.3496056991,0.3282560221
+rainfed,2015-09-01,Random Forest,Raw predictors,0.3184552836,0.289028615
+rainfed,2015-10-01,Random Forest,Raw predictors,0.2882666849,0.2542779337
+rainfed,2015-11-01,Random Forest,Raw predictors,0.2563057375,0.2468125638
+rainfed,2015-12-01,Random Forest,Raw predictors,0.2597446253,0.246472287
+rainfed,2016-01-01,Random Forest,Raw predictors,0.2914786847,0.2784347694
+rainfed,2016-02-01,Random Forest,Raw predictors,0.2738130618,0.2508753629
+rainfed,2016-03-01,Random Forest,Raw predictors,0.2920384984,0.3047700295
+rainfed,2016-04-01,Random Forest,Raw predictors,0.2628841744,0.2565358615
+rainfed,2016-05-01,Random Forest,Raw predictors,0.2351618983,0.2297845137
+rainfed,2016-06-01,Random Forest,Raw predictors,0.2494157128,0.232522345
+rainfed,2016-07-01,Random Forest,Raw predictors,0.3163738246,0.3061821797
+rainfed,2016-08-01,Random Forest,Raw predictors,0.3224987206,0.3175974546
+rainfed,2016-09-01,Random Forest,Raw predictors,0.2872892636,0.2917343611
+rainfed,2016-10-01,Random Forest,Raw predictors,0.2368988702,0.2292152459
+rainfed,2016-11-01,Random Forest,Raw predictors,0.2079666053,0.2018793863
+rainfed,2016-12-01,Random Forest,Raw predictors,0.2093824103,0.1985337558
+rainfed,2017-01-01,Random Forest,Raw predictors,0.2654398782,0.2948411897
+rainfed,2017-02-01,Random Forest,Raw predictors,0.3171042451,0.2834288398
+rainfed,2017-03-01,Random Forest,Raw predictors,0.2652783668,0.2625556732
+rainfed,2017-04-01,Random Forest,Raw predictors,0.2522992762,0.2447582565
+rainfed,2017-05-01,Random Forest,Raw predictors,0.2889779769,0.2404787024
+rainfed,2017-06-01,Random Forest,Raw predictors,0.2416724846,0.2319029971
+rainfed,2017-07-01,Random Forest,Raw predictors,0.3099106914,0.3035509997
+rainfed,2017-08-01,Random Forest,Raw predictors,0.3269555018,0.3137408967
+rainfed,2017-09-01,Random Forest,Raw predictors,0.2892513788,0.2872416369
+rainfed,2017-10-01,Random Forest,Raw predictors,0.2045641906,0.2143491551
+rainfed,2017-11-01,Random Forest,Raw predictors,0.2189984113,0.2177882018
+rainfed,2017-12-01,Random Forest,Raw predictors,0.2362687251,0.2209835815
+rainfed,2018-01-01,Random Forest,Raw predictors,0.2421802966,0.2227024878
+rainfed,2018-02-01,Random Forest,Raw predictors,0.2851467024,0.2731359837
+rainfed,2018-03-01,Random Forest,Raw predictors,0.2685672402,0.2609330739
+rainfed,2018-04-01,Random Forest,Raw predictors,0.2578632164,0.2499182365
+rainfed,2018-05-01,Random Forest,Raw predictors,0.2439482901,0.2291215076
+rainfed,2018-06-01,Random Forest,Raw predictors,0.2207200464,0.2203701062
+rainfed,2018-07-01,Random Forest,Raw predictors,0.3016531074,0.3028621858
+rainfed,2018-08-01,Random Forest,Raw predictors,0.3215931092,0.3166382428
+rainfed,2018-09-01,Random Forest,Raw predictors,0.2671793719,0.2836696803
+rainfed,2018-10-01,Random Forest,Raw predictors,0.2516098441,0.2398026883
+rainfed,2018-11-01,Random Forest,Raw predictors,0.2150262198,0.2266208249
+rainfed,2018-12-01,Random Forest,Raw predictors,0.2500700135,0.235019384
+rainfed,2019-01-01,Random Forest,Raw predictors,0.2899617124,0.2969236965
+rainfed,2019-02-01,Random Forest,Raw predictors,0.3485975039,0.3170559207
+rainfed,2019-03-01,Random Forest,Raw predictors,0.3181171073,0.3016589541
+rainfed,2019-04-01,Random Forest,Raw predictors,0.2886978826,0.2763820805
+rainfed,2019-05-01,Random Forest,Raw predictors,0.2394805897,0.2327539561
+rainfed,2019-06-01,Random Forest,Raw predictors,0.213729825,0.2145908511
+rainfed,2019-07-01,Random Forest,Raw predictors,0.2856198448,0.2923380402
+rainfed,2019-08-01,Random Forest,Raw predictors,0.3273499552,0.3281647339
+rainfed,2019-09-01,Random Forest,Raw predictors,0.3054457233,0.3127240342
+rainfed,2019-10-01,Random Forest,Raw predictors,0.2717675918,0.2621166254
+rainfed,2019-11-01,Random Forest,Raw predictors,0.2496513988,0.2681527602
+rainfed,2019-12-01,Random Forest,Raw predictors,0.2716246674,0.2486470579
+rainfed,2020-01-01,Random Forest,Raw predictors,0.3184069452,0.3032362267
+rainfed,2020-02-01,Random Forest,Raw predictors,0.2709156672,0.2737359705
+rainfed,2020-03-01,Random Forest,Raw predictors,0.3352780703,0.3222981353
+rainfed,2020-04-01,Random Forest,Raw predictors,0.3418524509,0.3182424262
+rainfed,2020-05-01,Random Forest,Raw predictors,0.2956925028,0.2738113867
+rainfed,2020-06-01,Random Forest,Raw predictors,0.2516930396,0.2613460401
+rainfed,2020-07-01,Random Forest,Raw predictors,0.2898986735,0.2909453334
+rainfed,2020-08-01,Random Forest,Raw predictors,0.3515932572,0.3414065364
+rainfed,2020-09-01,Random Forest,Raw predictors,0.3487038586,0.3244834007
+rainfed,2020-10-01,Random Forest,Raw predictors,0.2128438307,0.2239275197
+rainfed,2020-11-01,Random Forest,Raw predictors,0.2410592147,0.2569832567
+rainfed,2020-12-01,Random Forest,Raw predictors,0.290014307,0.2811420142
+rainfed,2021-01-01,Random Forest,Raw predictors,0.2821845108,0.264623422
+rainfed,2021-02-01,Random Forest,Raw predictors,0.2799934739,0.2668723551
+rainfed,2021-03-01,Random Forest,Raw predictors,0.2942253638,0.2919392187
+rainfed,2021-04-01,Random Forest,Raw predictors,0.2626417971,0.2575026416
+rainfed,2021-05-01,Random Forest,Raw predictors,0.2372172587,0.2320797769
+rainfed,2021-06-01,Random Forest,Raw predictors,0.2211718658,0.2243701702
+rainfed,2021-07-01,Random Forest,Raw predictors,0.2942568438,0.2925532128
+rainfed,2021-08-01,Random Forest,Raw predictors,0.319605576,0.3111711026
+rainfed,2021-09-01,Random Forest,Raw predictors,0.335411178,0.3244627046
+rainfed,2021-10-01,Random Forest,Raw predictors,0.2834228721,0.2667277319
+rainfed,2021-11-01,Random Forest,Raw predictors,0.2051325266,0.2222064726
+rainfed,2021-12-01,Random Forest,Raw predictors,0.2127923155,0.2419912207
+rainfed,2022-01-01,Random Forest,Raw predictors,0.359028286,0.3111905357
+rainfed,2022-02-01,Random Forest,Raw predictors,0.3192904539,0.2806245525
+rainfed,2022-03-01,Random Forest,Raw predictors,0.2913185665,0.2724197049
+rainfed,2022-04-01,Random Forest,Raw predictors,0.2065121226,0.2179603548
+rainfed,2022-05-01,Random Forest,Raw predictors,0.200380365,0.2122980427
+rainfed,2022-06-01,Random Forest,Raw predictors,0.2206414327,0.2149037307
+rainfed,2022-07-01,Random Forest,Raw predictors,0.3290080121,0.3332708518
+rainfed,2022-08-01,Random Forest,Raw predictors,0.3489103452,0.3378467998
+rainfed,2022-09-01,Random Forest,Raw predictors,0.3340641385,0.3257333056
+rainfed,2022-10-01,Random Forest,Raw predictors,0.2594611444,0.251702863
+rainfed,2022-11-01,Random Forest,Raw predictors,0.2768966518,0.2578372445
+rainfed,2022-12-01,Random Forest,Raw predictors,0.2258793362,0.2353846638
+rainfed,2014-10-01,Gradient Boosting,Raw predictors,0.2792555599,0.2718811001
+rainfed,2014-11-01,Gradient Boosting,Raw predictors,0.2493861798,0.2263752169
+rainfed,2014-12-01,Gradient Boosting,Raw predictors,0.2083430383,0.203468683
+rainfed,2015-01-01,Gradient Boosting,Raw predictors,0.2758653017,0.2647072246
+rainfed,2015-02-01,Gradient Boosting,Raw predictors,0.3169744048,0.3162467832
+rainfed,2015-03-01,Gradient Boosting,Raw predictors,0.3441433693,0.3293630698
+rainfed,2015-04-01,Gradient Boosting,Raw predictors,0.3091100436,0.2963710518
+rainfed,2015-05-01,Gradient Boosting,Raw predictors,0.2576648542,0.2372251626
+rainfed,2015-06-01,Gradient Boosting,Raw predictors,0.2126138513,0.2142300901
+rainfed,2015-07-01,Gradient Boosting,Raw predictors,0.3012530879,0.2952621266
+rainfed,2015-08-01,Gradient Boosting,Raw predictors,0.3496056991,0.3366097494
+rainfed,2015-09-01,Gradient Boosting,Raw predictors,0.3184552836,0.3016314329
+rainfed,2015-10-01,Gradient Boosting,Raw predictors,0.2882666849,0.2624610975
+rainfed,2015-11-01,Gradient Boosting,Raw predictors,0.2563057375,0.2481431788
+rainfed,2015-12-01,Gradient Boosting,Raw predictors,0.2597446253,0.2548337638
+rainfed,2016-01-01,Gradient Boosting,Raw predictors,0.2914786847,0.2855500847
+rainfed,2016-02-01,Gradient Boosting,Raw predictors,0.2738130618,0.254865831
+rainfed,2016-03-01,Gradient Boosting,Raw predictors,0.2920384984,0.3072727803
+rainfed,2016-04-01,Gradient Boosting,Raw predictors,0.2628841744,0.260150687
+rainfed,2016-05-01,Gradient Boosting,Raw predictors,0.2351618983,0.2326191207
+rainfed,2016-06-01,Gradient Boosting,Raw predictors,0.2494157128,0.2410411651
+rainfed,2016-07-01,Gradient Boosting,Raw predictors,0.3163738246,0.3027757243
+rainfed,2016-08-01,Gradient Boosting,Raw predictors,0.3224987206,0.3211945628
+rainfed,2016-09-01,Gradient Boosting,Raw predictors,0.2872892636,0.2954084873
+rainfed,2016-10-01,Gradient Boosting,Raw predictors,0.2368988702,0.2200737038
+rainfed,2016-11-01,Gradient Boosting,Raw predictors,0.2079666053,0.2021838829
+rainfed,2016-12-01,Gradient Boosting,Raw predictors,0.2093824103,0.1957267771
+rainfed,2017-01-01,Gradient Boosting,Raw predictors,0.2654398782,0.2984430192
+rainfed,2017-02-01,Gradient Boosting,Raw predictors,0.3171042451,0.3059612773
+rainfed,2017-03-01,Gradient Boosting,Raw predictors,0.2652783668,0.2619159367
+rainfed,2017-04-01,Gradient Boosting,Raw predictors,0.2522992762,0.2588024414
+rainfed,2017-05-01,Gradient Boosting,Raw predictors,0.2889779769,0.24425048
+rainfed,2017-06-01,Gradient Boosting,Raw predictors,0.2416724846,0.2399468647
+rainfed,2017-07-01,Gradient Boosting,Raw predictors,0.3099106914,0.3028821917
+rainfed,2017-08-01,Gradient Boosting,Raw predictors,0.3269555018,0.3275945069
+rainfed,2017-09-01,Gradient Boosting,Raw predictors,0.2892513788,0.2921492404
+rainfed,2017-10-01,Gradient Boosting,Raw predictors,0.2045641906,0.207346537
+rainfed,2017-11-01,Gradient Boosting,Raw predictors,0.2189984113,0.2295071959
+rainfed,2017-12-01,Gradient Boosting,Raw predictors,0.2362687251,0.2237664838
+rainfed,2018-01-01,Gradient Boosting,Raw predictors,0.2421802966,0.220216239
+rainfed,2018-02-01,Gradient Boosting,Raw predictors,0.2851467024,0.2762497688
+rainfed,2018-03-01,Gradient Boosting,Raw predictors,0.2685672402,0.2634596856
+rainfed,2018-04-01,Gradient Boosting,Raw predictors,0.2578632164,0.2449840266
+rainfed,2018-05-01,Gradient Boosting,Raw predictors,0.2439482901,0.2324240432
+rainfed,2018-06-01,Gradient Boosting,Raw predictors,0.2207200464,0.2251502626
+rainfed,2018-07-01,Gradient Boosting,Raw predictors,0.3016531074,0.3016890584
+rainfed,2018-08-01,Gradient Boosting,Raw predictors,0.3215931092,0.3303578685
+rainfed,2018-09-01,Gradient Boosting,Raw predictors,0.2671793719,0.2832451059
+rainfed,2018-10-01,Gradient Boosting,Raw predictors,0.2516098441,0.2390816627
+rainfed,2018-11-01,Gradient Boosting,Raw predictors,0.2150262198,0.2252983554
+rainfed,2018-12-01,Gradient Boosting,Raw predictors,0.2500700135,0.2449546865
+rainfed,2019-01-01,Gradient Boosting,Raw predictors,0.2899617124,0.3026634406
+rainfed,2019-02-01,Gradient Boosting,Raw predictors,0.3485975039,0.3262003552
+rainfed,2019-03-01,Gradient Boosting,Raw predictors,0.3181171073,0.3205912458
+rainfed,2019-04-01,Gradient Boosting,Raw predictors,0.2886978826,0.290062986
+rainfed,2019-05-01,Gradient Boosting,Raw predictors,0.2394805897,0.235886595
+rainfed,2019-06-01,Gradient Boosting,Raw predictors,0.213729825,0.2101262296
+rainfed,2019-07-01,Gradient Boosting,Raw predictors,0.2856198448,0.2950522766
+rainfed,2019-08-01,Gradient Boosting,Raw predictors,0.3273499552,0.3418914449
+rainfed,2019-09-01,Gradient Boosting,Raw predictors,0.3054457233,0.3066180784
+rainfed,2019-10-01,Gradient Boosting,Raw predictors,0.2717675918,0.2651869665
+rainfed,2019-11-01,Gradient Boosting,Raw predictors,0.2496513988,0.2748637238
+rainfed,2019-12-01,Gradient Boosting,Raw predictors,0.2716246674,0.2551617623
+rainfed,2020-01-01,Gradient Boosting,Raw predictors,0.3184069452,0.3045067013
+rainfed,2020-02-01,Gradient Boosting,Raw predictors,0.2709156672,0.277682138
+rainfed,2020-03-01,Gradient Boosting,Raw predictors,0.3352780703,0.3427125122
+rainfed,2020-04-01,Gradient Boosting,Raw predictors,0.3418524509,0.320136674
+rainfed,2020-05-01,Gradient Boosting,Raw predictors,0.2956925028,0.2806337682
+rainfed,2020-06-01,Gradient Boosting,Raw predictors,0.2516930396,0.2712714078
+rainfed,2020-07-01,Gradient Boosting,Raw predictors,0.2898986735,0.2978310564
+rainfed,2020-08-01,Gradient Boosting,Raw predictors,0.3515932572,0.3464507962
+rainfed,2020-09-01,Gradient Boosting,Raw predictors,0.3487038586,0.3348743787
+rainfed,2020-10-01,Gradient Boosting,Raw predictors,0.2128438307,0.2201947457
+rainfed,2020-11-01,Gradient Boosting,Raw predictors,0.2410592147,0.264255755
+rainfed,2020-12-01,Gradient Boosting,Raw predictors,0.290014307,0.2772802464
+rainfed,2021-01-01,Gradient Boosting,Raw predictors,0.2821845108,0.263894384
+rainfed,2021-02-01,Gradient Boosting,Raw predictors,0.2799934739,0.2724050312
+rainfed,2021-03-01,Gradient Boosting,Raw predictors,0.2942253638,0.2955357197
+rainfed,2021-04-01,Gradient Boosting,Raw predictors,0.2626417971,0.2625742393
+rainfed,2021-05-01,Gradient Boosting,Raw predictors,0.2372172587,0.235886595
+rainfed,2021-06-01,Gradient Boosting,Raw predictors,0.2211718658,0.2256157013
+rainfed,2021-07-01,Gradient Boosting,Raw predictors,0.2942568438,0.2926922679
+rainfed,2021-08-01,Gradient Boosting,Raw predictors,0.319605576,0.316463074
+rainfed,2021-09-01,Gradient Boosting,Raw predictors,0.335411178,0.3361262029
+rainfed,2021-10-01,Gradient Boosting,Raw predictors,0.2834228721,0.2641380931
+rainfed,2021-11-01,Gradient Boosting,Raw predictors,0.2051325266,0.2183695827
+rainfed,2021-12-01,Gradient Boosting,Raw predictors,0.2127923155,0.2295098251
+rainfed,2022-01-01,Gradient Boosting,Raw predictors,0.359028286,0.3140051303
+rainfed,2022-02-01,Gradient Boosting,Raw predictors,0.3192904539,0.2870849348
+rainfed,2022-03-01,Gradient Boosting,Raw predictors,0.2913185665,0.278506144
+rainfed,2022-04-01,Gradient Boosting,Raw predictors,0.2065121226,0.225198745
+rainfed,2022-05-01,Gradient Boosting,Raw predictors,0.200380365,0.2093381639
+rainfed,2022-06-01,Gradient Boosting,Raw predictors,0.2206414327,0.2136381249
+rainfed,2022-07-01,Gradient Boosting,Raw predictors,0.3290080121,0.3205561284
+rainfed,2022-08-01,Gradient Boosting,Raw predictors,0.3489103452,0.3406230536
+rainfed,2022-09-01,Gradient Boosting,Raw predictors,0.3340641385,0.335219965
+rainfed,2022-10-01,Gradient Boosting,Raw predictors,0.2594611444,0.2484212313
+rainfed,2022-11-01,Gradient Boosting,Raw predictors,0.2768966518,0.2685277043
+rainfed,2022-12-01,Gradient Boosting,Raw predictors,0.2258793362,0.2216293674
+rainfed,2014-10-01,Neural network,Raw predictors,0.2792555599,0.2740891696
+rainfed,2014-11-01,Neural network,Raw predictors,0.2493861798,0.2390015085
+rainfed,2014-12-01,Neural network,Raw predictors,0.2083430383,0.2156942896
+rainfed,2015-01-01,Neural network,Raw predictors,0.2758653017,0.2720752961
+rainfed,2015-02-01,Neural network,Raw predictors,0.3169744048,0.3135957007
+rainfed,2015-03-01,Neural network,Raw predictors,0.3441433693,0.3390834434
+rainfed,2015-04-01,Neural network,Raw predictors,0.3091100436,0.2997781673
+rainfed,2015-05-01,Neural network,Raw predictors,0.2576648542,0.2524975048
+rainfed,2015-06-01,Neural network,Raw predictors,0.2126138513,0.2198377339
+rainfed,2015-07-01,Neural network,Raw predictors,0.3012530879,0.2923169987
+rainfed,2015-08-01,Neural network,Raw predictors,0.3496056991,0.3432060683
+rainfed,2015-09-01,Neural network,Raw predictors,0.3184552836,0.3120542627
+rainfed,2015-10-01,Neural network,Raw predictors,0.2882666849,0.2770857527
+rainfed,2015-11-01,Neural network,Raw predictors,0.2563057375,0.2519526147
+rainfed,2015-12-01,Neural network,Raw predictors,0.2597446253,0.2519020903
+rainfed,2016-01-01,Neural network,Raw predictors,0.2914786847,0.2847440881
+rainfed,2016-02-01,Neural network,Raw predictors,0.2738130618,0.2752546824
+rainfed,2016-03-01,Neural network,Raw predictors,0.2920384984,0.2982817933
+rainfed,2016-04-01,Neural network,Raw predictors,0.2628841744,0.2541466616
+rainfed,2016-05-01,Neural network,Raw predictors,0.2351618983,0.2458559909
+rainfed,2016-06-01,Neural network,Raw predictors,0.2494157128,0.2502386117
+rainfed,2016-07-01,Neural network,Raw predictors,0.3163738246,0.3070120475
+rainfed,2016-08-01,Neural network,Raw predictors,0.3224987206,0.3275575205
+rainfed,2016-09-01,Neural network,Raw predictors,0.2872892636,0.2876108478
+rainfed,2016-10-01,Neural network,Raw predictors,0.2368988702,0.2324465144
+rainfed,2016-11-01,Neural network,Raw predictors,0.2079666053,0.2082362318
+rainfed,2016-12-01,Neural network,Raw predictors,0.2093824103,0.1994874191
+rainfed,2017-01-01,Neural network,Raw predictors,0.2654398782,0.2906643732
+rainfed,2017-02-01,Neural network,Raw predictors,0.3171042451,0.3095612924
+rainfed,2017-03-01,Neural network,Raw predictors,0.2652783668,0.2783850006
+rainfed,2017-04-01,Neural network,Raw predictors,0.2522992762,0.2566078805
+rainfed,2017-05-01,Neural network,Raw predictors,0.2889779769,0.2855509524
+rainfed,2017-06-01,Neural network,Raw predictors,0.2416724846,0.2367338814
+rainfed,2017-07-01,Neural network,Raw predictors,0.3099106914,0.3010808902
+rainfed,2017-08-01,Neural network,Raw predictors,0.3269555018,0.3243903642
+rainfed,2017-09-01,Neural network,Raw predictors,0.2892513788,0.2886600525
+rainfed,2017-10-01,Neural network,Raw predictors,0.2045641906,0.2141199969
+rainfed,2017-11-01,Neural network,Raw predictors,0.2189984113,0.2198600566
+rainfed,2017-12-01,Neural network,Raw predictors,0.2362687251,0.2319320819
+rainfed,2018-01-01,Neural network,Raw predictors,0.2421802966,0.2285021911
+rainfed,2018-02-01,Neural network,Raw predictors,0.2851467024,0.2897431139
+rainfed,2018-03-01,Neural network,Raw predictors,0.2685672402,0.2590888208
+rainfed,2018-04-01,Neural network,Raw predictors,0.2578632164,0.2555624369
+rainfed,2018-05-01,Neural network,Raw predictors,0.2439482901,0.242916806
+rainfed,2018-06-01,Neural network,Raw predictors,0.2207200464,0.2162581358
+rainfed,2018-07-01,Neural network,Raw predictors,0.3016531074,0.3060916979
+rainfed,2018-08-01,Neural network,Raw predictors,0.3215931092,0.3266711545
+rainfed,2018-09-01,Neural network,Raw predictors,0.2671793719,0.2767499056
+rainfed,2018-10-01,Neural network,Raw predictors,0.2516098441,0.2539109358
+rainfed,2018-11-01,Neural network,Raw predictors,0.2150262198,0.2164633122
+rainfed,2018-12-01,Neural network,Raw predictors,0.2500700135,0.2390715251
+rainfed,2019-01-01,Neural network,Raw predictors,0.2899617124,0.2982757072
+rainfed,2019-02-01,Neural network,Raw predictors,0.3485975039,0.3384871798
+rainfed,2019-03-01,Neural network,Raw predictors,0.3181171073,0.3173123881
+rainfed,2019-04-01,Neural network,Raw predictors,0.2886978826,0.2820222152
+rainfed,2019-05-01,Neural network,Raw predictors,0.2394805897,0.2395533278
+rainfed,2019-06-01,Neural network,Raw predictors,0.213729825,0.2209515212
+rainfed,2019-07-01,Neural network,Raw predictors,0.2856198448,0.2854811808
+rainfed,2019-08-01,Neural network,Raw predictors,0.3273499552,0.3348023102
+rainfed,2019-09-01,Neural network,Raw predictors,0.3054457233,0.3068611685
+rainfed,2019-10-01,Neural network,Raw predictors,0.2717675918,0.269824867
+rainfed,2019-11-01,Neural network,Raw predictors,0.2496513988,0.2584819976
+rainfed,2019-12-01,Neural network,Raw predictors,0.2716246674,0.2572710366
+rainfed,2020-01-01,Neural network,Raw predictors,0.3184069452,0.313827465
+rainfed,2020-02-01,Neural network,Raw predictors,0.2709156672,0.2795262028
+rainfed,2020-03-01,Neural network,Raw predictors,0.3352780703,0.3354214268
+rainfed,2020-04-01,Neural network,Raw predictors,0.3418524509,0.3396554953
+rainfed,2020-05-01,Neural network,Raw predictors,0.2956925028,0.28080951
+rainfed,2020-06-01,Neural network,Raw predictors,0.2516930396,0.2542411459
+rainfed,2020-07-01,Neural network,Raw predictors,0.2898986735,0.2856165697
+rainfed,2020-08-01,Neural network,Raw predictors,0.3515932572,0.3511585949
+rainfed,2020-09-01,Neural network,Raw predictors,0.3487038586,0.3368582696
+rainfed,2020-10-01,Neural network,Raw predictors,0.2128438307,0.2220579175
+rainfed,2020-11-01,Neural network,Raw predictors,0.2410592147,0.2582193088
+rainfed,2020-12-01,Neural network,Raw predictors,0.290014307,0.2874428197
+rainfed,2021-01-01,Neural network,Raw predictors,0.2821845108,0.2772712068
+rainfed,2021-02-01,Neural network,Raw predictors,0.2799934739,0.2788297927
+rainfed,2021-03-01,Neural network,Raw predictors,0.2942253638,0.3040814415
+rainfed,2021-04-01,Neural network,Raw predictors,0.2626417971,0.2586195126
+rainfed,2021-05-01,Neural network,Raw predictors,0.2372172587,0.238270917
+rainfed,2021-06-01,Neural network,Raw predictors,0.2211718658,0.2192162349
+rainfed,2021-07-01,Neural network,Raw predictors,0.2942568438,0.2952503917
+rainfed,2021-08-01,Neural network,Raw predictors,0.319605576,0.3330330675
+rainfed,2021-09-01,Neural network,Raw predictors,0.335411178,0.3406766416
+rainfed,2021-10-01,Neural network,Raw predictors,0.2834228721,0.2825707016
+rainfed,2021-11-01,Neural network,Raw predictors,0.2051325266,0.2170200415
+rainfed,2021-12-01,Neural network,Raw predictors,0.2127923155,0.2430596713
+rainfed,2022-01-01,Neural network,Raw predictors,0.359028286,0.338610164
+rainfed,2022-02-01,Neural network,Raw predictors,0.3192904539,0.311984762
+rainfed,2022-03-01,Neural network,Raw predictors,0.2913185665,0.2838118218
+rainfed,2022-04-01,Neural network,Raw predictors,0.2065121226,0.2314129739
+rainfed,2022-05-01,Neural network,Raw predictors,0.200380365,0.2122451265
+rainfed,2022-06-01,Neural network,Raw predictors,0.2206414327,0.2169367912
+rainfed,2022-07-01,Neural network,Raw predictors,0.3290080121,0.3174352959
+rainfed,2022-08-01,Neural network,Raw predictors,0.3489103452,0.351373322
+rainfed,2022-09-01,Neural network,Raw predictors,0.3340641385,0.3336956791
+rainfed,2022-10-01,Neural network,Raw predictors,0.2594611444,0.2587991904
+rainfed,2022-11-01,Neural network,Raw predictors,0.2768966518,0.2791165699
+rainfed,2022-12-01,Neural network,Raw predictors,0.2258793362,0.2396330735
+rainfed,2014-10-01,Random Forest,t-SNE (2D),0.2792555599,0.2356541304
+rainfed,2014-11-01,Random Forest,t-SNE (2D),0.2493861798,0.2278119841
+rainfed,2014-12-01,Random Forest,t-SNE (2D),0.2083430383,0.2048775827
+rainfed,2015-01-01,Random Forest,t-SNE (2D),0.2758653017,0.2507996522
+rainfed,2015-02-01,Random Forest,t-SNE (2D),0.3169744048,0.2963945043
+rainfed,2015-03-01,Random Forest,t-SNE (2D),0.3441433693,0.3208197869
+rainfed,2015-04-01,Random Forest,t-SNE (2D),0.3091100436,0.2672311819
+rainfed,2015-05-01,Random Forest,t-SNE (2D),0.2576648542,0.2365428404
+rainfed,2015-06-01,Random Forest,t-SNE (2D),0.2126138513,0.2165889595
+rainfed,2015-07-01,Random Forest,t-SNE (2D),0.3012530879,0.3013824155
+rainfed,2015-08-01,Random Forest,t-SNE (2D),0.3496056991,0.318031235
+rainfed,2015-09-01,Random Forest,t-SNE (2D),0.3184552836,0.2938381257
+rainfed,2015-10-01,Random Forest,t-SNE (2D),0.2882666849,0.2357024209
+rainfed,2015-11-01,Random Forest,t-SNE (2D),0.2563057375,0.2272716375
+rainfed,2015-12-01,Random Forest,t-SNE (2D),0.2597446253,0.2354125532
+rainfed,2016-01-01,Random Forest,t-SNE (2D),0.2914786847,0.2603613855
+rainfed,2016-02-01,Random Forest,t-SNE (2D),0.2738130618,0.2654135807
+rainfed,2016-03-01,Random Forest,t-SNE (2D),0.2920384984,0.2977430334
+rainfed,2016-04-01,Random Forest,t-SNE (2D),0.2628841744,0.2527574387
+rainfed,2016-05-01,Random Forest,t-SNE (2D),0.2351618983,0.2123549014
+rainfed,2016-06-01,Random Forest,t-SNE (2D),0.2494157128,0.2219048731
+rainfed,2016-07-01,Random Forest,t-SNE (2D),0.3163738246,0.2899778293
+rainfed,2016-08-01,Random Forest,t-SNE (2D),0.3224987206,0.2914590889
+rainfed,2016-09-01,Random Forest,t-SNE (2D),0.2872892636,0.2917054203
+rainfed,2016-10-01,Random Forest,t-SNE (2D),0.2368988702,0.2158919993
+rainfed,2016-11-01,Random Forest,t-SNE (2D),0.2079666053,0.2048380488
+rainfed,2016-12-01,Random Forest,t-SNE (2D),0.2093824103,0.2045888833
+rainfed,2017-01-01,Random Forest,t-SNE (2D),0.2654398782,0.2926040238
+rainfed,2017-02-01,Random Forest,t-SNE (2D),0.3171042451,0.290144215
+rainfed,2017-03-01,Random Forest,t-SNE (2D),0.2652783668,0.2657225867
+rainfed,2017-04-01,Random Forest,t-SNE (2D),0.2522992762,0.2365648023
+rainfed,2017-05-01,Random Forest,t-SNE (2D),0.2889779769,0.2276146197
+rainfed,2017-06-01,Random Forest,t-SNE (2D),0.2416724846,0.2227405835
+rainfed,2017-07-01,Random Forest,t-SNE (2D),0.3099106914,0.2964610879
+rainfed,2017-08-01,Random Forest,t-SNE (2D),0.3269555018,0.3219056116
+rainfed,2017-09-01,Random Forest,t-SNE (2D),0.2892513788,0.2930916587
+rainfed,2017-10-01,Random Forest,t-SNE (2D),0.2045641906,0.215587505
+rainfed,2017-11-01,Random Forest,t-SNE (2D),0.2189984113,0.2147552271
+rainfed,2017-12-01,Random Forest,t-SNE (2D),0.2362687251,0.2066818199
+rainfed,2018-01-01,Random Forest,t-SNE (2D),0.2421802966,0.2332944818
+rainfed,2018-02-01,Random Forest,t-SNE (2D),0.2851467024,0.2592977406
+rainfed,2018-03-01,Random Forest,t-SNE (2D),0.2685672402,0.2532250318
+rainfed,2018-04-01,Random Forest,t-SNE (2D),0.2578632164,0.2623913358
+rainfed,2018-05-01,Random Forest,t-SNE (2D),0.2439482901,0.2207728706
+rainfed,2018-06-01,Random Forest,t-SNE (2D),0.2207200464,0.2229797514
+rainfed,2018-07-01,Random Forest,t-SNE (2D),0.3016531074,0.3031476322
+rainfed,2018-08-01,Random Forest,t-SNE (2D),0.3215931092,0.3024959199
+rainfed,2018-09-01,Random Forest,t-SNE (2D),0.2671793719,0.2917883973
+rainfed,2018-10-01,Random Forest,t-SNE (2D),0.2516098441,0.2380227313
+rainfed,2018-11-01,Random Forest,t-SNE (2D),0.2150262198,0.2206964188
+rainfed,2018-12-01,Random Forest,t-SNE (2D),0.2500700135,0.2106831201
+rainfed,2019-01-01,Random Forest,t-SNE (2D),0.2899617124,0.2940847609
+rainfed,2019-02-01,Random Forest,t-SNE (2D),0.3485975039,0.3167593903
+rainfed,2019-03-01,Random Forest,t-SNE (2D),0.3181171073,0.3095941798
+rainfed,2019-04-01,Random Forest,t-SNE (2D),0.2886978826,0.2639911708
+rainfed,2019-05-01,Random Forest,t-SNE (2D),0.2394805897,0.2300501063
+rainfed,2019-06-01,Random Forest,t-SNE (2D),0.213729825,0.2090453936
+rainfed,2019-07-01,Random Forest,t-SNE (2D),0.2856198448,0.2951331231
+rainfed,2019-08-01,Random Forest,t-SNE (2D),0.3273499552,0.3173296056
+rainfed,2019-09-01,Random Forest,t-SNE (2D),0.3054457233,0.3052779112
+rainfed,2019-10-01,Random Forest,t-SNE (2D),0.2717675918,0.2354137646
+rainfed,2019-11-01,Random Forest,t-SNE (2D),0.2496513988,0.2426267101
+rainfed,2019-12-01,Random Forest,t-SNE (2D),0.2716246674,0.2262924606
+rainfed,2020-01-01,Random Forest,t-SNE (2D),0.3184069452,0.2988155246
+rainfed,2020-02-01,Random Forest,t-SNE (2D),0.2709156672,0.2828497149
+rainfed,2020-03-01,Random Forest,t-SNE (2D),0.3352780703,0.2967706341
+rainfed,2020-04-01,Random Forest,t-SNE (2D),0.3418524509,0.2546133019
+rainfed,2020-05-01,Random Forest,t-SNE (2D),0.2956925028,0.240703461
+rainfed,2020-06-01,Random Forest,t-SNE (2D),0.2516930396,0.2454915008
+rainfed,2020-07-01,Random Forest,t-SNE (2D),0.2898986735,0.2995922661
+rainfed,2020-08-01,Random Forest,t-SNE (2D),0.3515932572,0.3589725948
+rainfed,2020-09-01,Random Forest,t-SNE (2D),0.3487038586,0.3031994976
+rainfed,2020-10-01,Random Forest,t-SNE (2D),0.2128438307,0.2244104507
+rainfed,2020-11-01,Random Forest,t-SNE (2D),0.2410592147,0.249262346
+rainfed,2020-12-01,Random Forest,t-SNE (2D),0.290014307,0.2670779804
+rainfed,2021-01-01,Random Forest,t-SNE (2D),0.2821845108,0.2721923535
+rainfed,2021-02-01,Random Forest,t-SNE (2D),0.2799934739,0.2847005729
+rainfed,2021-03-01,Random Forest,t-SNE (2D),0.2942253638,0.286542772
+rainfed,2021-04-01,Random Forest,t-SNE (2D),0.2626417971,0.2604028414
+rainfed,2021-05-01,Random Forest,t-SNE (2D),0.2372172587,0.2300501063
+rainfed,2021-06-01,Random Forest,t-SNE (2D),0.2211718658,0.2296561668
+rainfed,2021-07-01,Random Forest,t-SNE (2D),0.2942568438,0.2963604877
+rainfed,2021-08-01,Random Forest,t-SNE (2D),0.319605576,0.2850994629
+rainfed,2021-09-01,Random Forest,t-SNE (2D),0.335411178,0.3272771277
+rainfed,2021-10-01,Random Forest,t-SNE (2D),0.2834228721,0.2387613757
+rainfed,2021-11-01,Random Forest,t-SNE (2D),0.2051325266,0.2297882501
+rainfed,2021-12-01,Random Forest,t-SNE (2D),0.2127923155,0.2468118249
+rainfed,2022-01-01,Random Forest,t-SNE (2D),0.359028286,0.2968159469
+rainfed,2022-02-01,Random Forest,t-SNE (2D),0.3192904539,0.2905027811
+rainfed,2022-03-01,Random Forest,t-SNE (2D),0.2913185665,0.2599264786
+rainfed,2022-04-01,Random Forest,t-SNE (2D),0.2065121226,0.2127483802
+rainfed,2022-05-01,Random Forest,t-SNE (2D),0.200380365,0.2157023128
+rainfed,2022-06-01,Random Forest,t-SNE (2D),0.2206414327,0.2104385397
+rainfed,2022-07-01,Random Forest,t-SNE (2D),0.3290080121,0.3334327082
+rainfed,2022-08-01,Random Forest,t-SNE (2D),0.3489103452,0.3290657728
+rainfed,2022-09-01,Random Forest,t-SNE (2D),0.3340641385,0.3111420743
+rainfed,2022-10-01,Random Forest,t-SNE (2D),0.2594611444,0.2440061441
+rainfed,2022-11-01,Random Forest,t-SNE (2D),0.2768966518,0.2257202529
+rainfed,2022-12-01,Random Forest,t-SNE (2D),0.2258793362,0.2289494367
+rainfed,2014-10-01,Gradient Boosting,t-SNE (2D),0.2792555599,0.2332663613
+rainfed,2014-11-01,Gradient Boosting,t-SNE (2D),0.2493861798,0.2209537848
+rainfed,2014-12-01,Gradient Boosting,t-SNE (2D),0.2083430383,0.2064195677
+rainfed,2015-01-01,Gradient Boosting,t-SNE (2D),0.2758653017,0.2542145491
+rainfed,2015-02-01,Gradient Boosting,t-SNE (2D),0.3169744048,0.3028859091
+rainfed,2015-03-01,Gradient Boosting,t-SNE (2D),0.3441433693,0.3011820701
+rainfed,2015-04-01,Gradient Boosting,t-SNE (2D),0.3091100436,0.2591107673
+rainfed,2015-05-01,Gradient Boosting,t-SNE (2D),0.2576648542,0.2294236692
+rainfed,2015-06-01,Gradient Boosting,t-SNE (2D),0.2126138513,0.2146162989
+rainfed,2015-07-01,Gradient Boosting,t-SNE (2D),0.3012530879,0.2983065489
+rainfed,2015-08-01,Gradient Boosting,t-SNE (2D),0.3496056991,0.3334905649
+rainfed,2015-09-01,Gradient Boosting,t-SNE (2D),0.3184552836,0.2870842845
+rainfed,2015-10-01,Gradient Boosting,t-SNE (2D),0.2882666849,0.2361853279
+rainfed,2015-11-01,Gradient Boosting,t-SNE (2D),0.2563057375,0.2209537848
+rainfed,2015-12-01,Gradient Boosting,t-SNE (2D),0.2597446253,0.2265721803
+rainfed,2016-01-01,Gradient Boosting,t-SNE (2D),0.2914786847,0.2631891715
+rainfed,2016-02-01,Gradient Boosting,t-SNE (2D),0.2738130618,0.26108673
+rainfed,2016-03-01,Gradient Boosting,t-SNE (2D),0.2920384984,0.298837519
+rainfed,2016-04-01,Gradient Boosting,t-SNE (2D),0.2628841744,0.247459734
+rainfed,2016-05-01,Gradient Boosting,t-SNE (2D),0.2351618983,0.2045232154
+rainfed,2016-06-01,Gradient Boosting,t-SNE (2D),0.2494157128,0.2245381486
+rainfed,2016-07-01,Gradient Boosting,t-SNE (2D),0.3163738246,0.3016239484
+rainfed,2016-08-01,Gradient Boosting,t-SNE (2D),0.3224987206,0.299295049
+rainfed,2016-09-01,Gradient Boosting,t-SNE (2D),0.2872892636,0.2760912574
+rainfed,2016-10-01,Gradient Boosting,t-SNE (2D),0.2368988702,0.2086689185
+rainfed,2016-11-01,Gradient Boosting,t-SNE (2D),0.2079666053,0.1978957273
+rainfed,2016-12-01,Gradient Boosting,t-SNE (2D),0.2093824103,0.1954652981
+rainfed,2017-01-01,Gradient Boosting,t-SNE (2D),0.2654398782,0.2833673268
+rainfed,2017-02-01,Gradient Boosting,t-SNE (2D),0.3171042451,0.2933428862
+rainfed,2017-03-01,Gradient Boosting,t-SNE (2D),0.2652783668,0.2509002448
+rainfed,2017-04-01,Gradient Boosting,t-SNE (2D),0.2522992762,0.2311327756
+rainfed,2017-05-01,Gradient Boosting,t-SNE (2D),0.2889779769,0.227370291
+rainfed,2017-06-01,Gradient Boosting,t-SNE (2D),0.2416724846,0.2245381486
+rainfed,2017-07-01,Gradient Boosting,t-SNE (2D),0.3099106914,0.2979200805
+rainfed,2017-08-01,Gradient Boosting,t-SNE (2D),0.3269555018,0.3223949105
+rainfed,2017-09-01,Gradient Boosting,t-SNE (2D),0.2892513788,0.2870842845
+rainfed,2017-10-01,Gradient Boosting,t-SNE (2D),0.2045641906,0.2086689185
+rainfed,2017-11-01,Gradient Boosting,t-SNE (2D),0.2189984113,0.2109764196
+rainfed,2017-12-01,Gradient Boosting,t-SNE (2D),0.2362687251,0.207588371
+rainfed,2018-01-01,Gradient Boosting,t-SNE (2D),0.2421802966,0.2329672747
+rainfed,2018-02-01,Gradient Boosting,t-SNE (2D),0.2851467024,0.2564498575
+rainfed,2018-03-01,Gradient Boosting,t-SNE (2D),0.2685672402,0.2487914149
+rainfed,2018-04-01,Gradient Boosting,t-SNE (2D),0.2578632164,0.2585818076
+rainfed,2018-05-01,Gradient Boosting,t-SNE (2D),0.2439482901,0.2160324163
+rainfed,2018-06-01,Gradient Boosting,t-SNE (2D),0.2207200464,0.2245381486
+rainfed,2018-07-01,Gradient Boosting,t-SNE (2D),0.3016531074,0.2981549769
+rainfed,2018-08-01,Gradient Boosting,t-SNE (2D),0.3215931092,0.2979200805
+rainfed,2018-09-01,Gradient Boosting,t-SNE (2D),0.2671793719,0.2760912574
+rainfed,2018-10-01,Gradient Boosting,t-SNE (2D),0.2516098441,0.2390644703
+rainfed,2018-11-01,Gradient Boosting,t-SNE (2D),0.2150262198,0.2209537848
+rainfed,2018-12-01,Gradient Boosting,t-SNE (2D),0.2500700135,0.208092169
+rainfed,2019-01-01,Gradient Boosting,t-SNE (2D),0.2899617124,0.2854837471
+rainfed,2019-02-01,Gradient Boosting,t-SNE (2D),0.3485975039,0.3144252096
+rainfed,2019-03-01,Gradient Boosting,t-SNE (2D),0.3181171073,0.3114322116
+rainfed,2019-04-01,Gradient Boosting,t-SNE (2D),0.2886978826,0.2572418652
+rainfed,2019-05-01,Gradient Boosting,t-SNE (2D),0.2394805897,0.2260825289
+rainfed,2019-06-01,Gradient Boosting,t-SNE (2D),0.213729825,0.2060470557
+rainfed,2019-07-01,Gradient Boosting,t-SNE (2D),0.2856198448,0.2981549769
+rainfed,2019-08-01,Gradient Boosting,t-SNE (2D),0.3273499552,0.3072056788
+rainfed,2019-09-01,Gradient Boosting,t-SNE (2D),0.3054457233,0.3056196191
+rainfed,2019-10-01,Gradient Boosting,t-SNE (2D),0.2717675918,0.233485233
+rainfed,2019-11-01,Gradient Boosting,t-SNE (2D),0.2496513988,0.2357897609
+rainfed,2019-12-01,Gradient Boosting,t-SNE (2D),0.2716246674,0.2278896676
+rainfed,2020-01-01,Gradient Boosting,t-SNE (2D),0.3184069452,0.3058859746
+rainfed,2020-02-01,Gradient Boosting,t-SNE (2D),0.2709156672,0.2746295737
+rainfed,2020-03-01,Gradient Boosting,t-SNE (2D),0.3352780703,0.3127072482
+rainfed,2020-04-01,Gradient Boosting,t-SNE (2D),0.3418524509,0.2507562132
+rainfed,2020-05-01,Gradient Boosting,t-SNE (2D),0.2956925028,0.2405594413
+rainfed,2020-06-01,Gradient Boosting,t-SNE (2D),0.2516930396,0.2505972161
+rainfed,2020-07-01,Gradient Boosting,t-SNE (2D),0.2898986735,0.2979200805
+rainfed,2020-08-01,Gradient Boosting,t-SNE (2D),0.3515932572,0.3642041392
+rainfed,2020-09-01,Gradient Boosting,t-SNE (2D),0.3487038586,0.3112287198
+rainfed,2020-10-01,Gradient Boosting,t-SNE (2D),0.2128438307,0.2254329587
+rainfed,2020-11-01,Gradient Boosting,t-SNE (2D),0.2410592147,0.2494917734
+rainfed,2020-12-01,Gradient Boosting,t-SNE (2D),0.290014307,0.250178723
+rainfed,2021-01-01,Gradient Boosting,t-SNE (2D),0.2821845108,0.2747927561
+rainfed,2021-02-01,Gradient Boosting,t-SNE (2D),0.2799934739,0.2781821048
+rainfed,2021-03-01,Gradient Boosting,t-SNE (2D),0.2942253638,0.2866647658
+rainfed,2021-04-01,Gradient Boosting,t-SNE (2D),0.2626417971,0.249369632
+rainfed,2021-05-01,Gradient Boosting,t-SNE (2D),0.2372172587,0.2260825289
+rainfed,2021-06-01,Gradient Boosting,t-SNE (2D),0.2211718658,0.2289260737
+rainfed,2021-07-01,Gradient Boosting,t-SNE (2D),0.2942568438,0.2983065489
+rainfed,2021-08-01,Gradient Boosting,t-SNE (2D),0.319605576,0.3016239484
+rainfed,2021-09-01,Gradient Boosting,t-SNE (2D),0.335411178,0.3385751176
+rainfed,2021-10-01,Gradient Boosting,t-SNE (2D),0.2834228721,0.2390644703
+rainfed,2021-11-01,Gradient Boosting,t-SNE (2D),0.2051325266,0.224245287
+rainfed,2021-12-01,Gradient Boosting,t-SNE (2D),0.2127923155,0.2319774706
+rainfed,2022-01-01,Gradient Boosting,t-SNE (2D),0.359028286,0.3063386596
+rainfed,2022-02-01,Gradient Boosting,t-SNE (2D),0.3192904539,0.2933428862
+rainfed,2022-03-01,Gradient Boosting,t-SNE (2D),0.2913185665,0.2587777586
+rainfed,2022-04-01,Gradient Boosting,t-SNE (2D),0.2065121226,0.2094912017
+rainfed,2022-05-01,Gradient Boosting,t-SNE (2D),0.200380365,0.2140276898
+rainfed,2022-06-01,Gradient Boosting,t-SNE (2D),0.2206414327,0.2118758376
+rainfed,2022-07-01,Gradient Boosting,t-SNE (2D),0.3290080121,0.3581218762
+rainfed,2022-08-01,Gradient Boosting,t-SNE (2D),0.3489103452,0.3428881834
+rainfed,2022-09-01,Gradient Boosting,t-SNE (2D),0.3340641385,0.3317143134
+rainfed,2022-10-01,Gradient Boosting,t-SNE (2D),0.2594611444,0.2393561055
+rainfed,2022-11-01,Gradient Boosting,t-SNE (2D),0.2768966518,0.224245287
+rainfed,2022-12-01,Gradient Boosting,t-SNE (2D),0.2258793362,0.2252317951
+rainfed,2014-10-01,Neural network,t-SNE (2D),0.2792555599,0.2319268279
+rainfed,2014-11-01,Neural network,t-SNE (2D),0.2493861798,0.2000045601
+rainfed,2014-12-01,Neural network,t-SNE (2D),0.2083430383,0.2124941822
+rainfed,2015-01-01,Neural network,t-SNE (2D),0.2758653017,0.2397799719
+rainfed,2015-02-01,Neural network,t-SNE (2D),0.3169744048,0.3001517311
+rainfed,2015-03-01,Neural network,t-SNE (2D),0.3441433693,0.2917510326
+rainfed,2015-04-01,Neural network,t-SNE (2D),0.3091100436,0.2554013013
+rainfed,2015-05-01,Neural network,t-SNE (2D),0.2576648542,0.2220766964
+rainfed,2015-06-01,Neural network,t-SNE (2D),0.2126138513,0.2179993959
+rainfed,2015-07-01,Neural network,t-SNE (2D),0.3012530879,0.3016982064
+rainfed,2015-08-01,Neural network,t-SNE (2D),0.3496056991,0.3144048633
+rainfed,2015-09-01,Neural network,t-SNE (2D),0.3184552836,0.2915874708
+rainfed,2015-10-01,Neural network,t-SNE (2D),0.2882666849,0.2319763213
+rainfed,2015-11-01,Neural network,t-SNE (2D),0.2563057375,0.2008856535
+rainfed,2015-12-01,Neural network,t-SNE (2D),0.2597446253,0.2457195758
+rainfed,2016-01-01,Neural network,t-SNE (2D),0.2914786847,0.2493515774
+rainfed,2016-02-01,Neural network,t-SNE (2D),0.2738130618,0.2641057401
+rainfed,2016-03-01,Neural network,t-SNE (2D),0.2920384984,0.2905754038
+rainfed,2016-04-01,Neural network,t-SNE (2D),0.2628841744,0.2488125252
+rainfed,2016-05-01,Neural network,t-SNE (2D),0.2351618983,0.2040666606
+rainfed,2016-06-01,Neural network,t-SNE (2D),0.2494157128,0.215177176
+rainfed,2016-07-01,Neural network,t-SNE (2D),0.3163738246,0.3070823762
+rainfed,2016-08-01,Neural network,t-SNE (2D),0.3224987206,0.307668169
+rainfed,2016-09-01,Neural network,t-SNE (2D),0.2872892636,0.2916051897
+rainfed,2016-10-01,Neural network,t-SNE (2D),0.2368988702,0.2297149901
+rainfed,2016-11-01,Neural network,t-SNE (2D),0.2079666053,0.201290954
+rainfed,2016-12-01,Neural network,t-SNE (2D),0.2093824103,0.1971790453
+rainfed,2017-01-01,Neural network,t-SNE (2D),0.2654398782,0.2989446415
+rainfed,2017-02-01,Neural network,t-SNE (2D),0.3171042451,0.2933468276
+rainfed,2017-03-01,Neural network,t-SNE (2D),0.2652783668,0.2709925777
+rainfed,2017-04-01,Neural network,t-SNE (2D),0.2522992762,0.2420263071
+rainfed,2017-05-01,Neural network,t-SNE (2D),0.2889779769,0.2064280805
+rainfed,2017-06-01,Neural network,t-SNE (2D),0.2416724846,0.2141849999
+rainfed,2017-07-01,Neural network,t-SNE (2D),0.3099106914,0.3012755439
+rainfed,2017-08-01,Neural network,t-SNE (2D),0.3269555018,0.317561823
+rainfed,2017-09-01,Neural network,t-SNE (2D),0.2892513788,0.291743563
+rainfed,2017-10-01,Neural network,t-SNE (2D),0.2045641906,0.2293213629
+rainfed,2017-11-01,Neural network,t-SNE (2D),0.2189984113,0.2031488827
+rainfed,2017-12-01,Neural network,t-SNE (2D),0.2362687251,0.2130971778
+rainfed,2018-01-01,Neural network,t-SNE (2D),0.2421802966,0.2258933011
+rainfed,2018-02-01,Neural network,t-SNE (2D),0.2851467024,0.2755665061
+rainfed,2018-03-01,Neural network,t-SNE (2D),0.2685672402,0.2631571776
+rainfed,2018-04-01,Neural network,t-SNE (2D),0.2578632164,0.2472786104
+rainfed,2018-05-01,Neural network,t-SNE (2D),0.2439482901,0.2038849158
+rainfed,2018-06-01,Neural network,t-SNE (2D),0.2207200464,0.2134593279
+rainfed,2018-07-01,Neural network,t-SNE (2D),0.3016531074,0.2945475476
+rainfed,2018-08-01,Neural network,t-SNE (2D),0.3215931092,0.3014128887
+rainfed,2018-09-01,Neural network,t-SNE (2D),0.2671793719,0.286340522
+rainfed,2018-10-01,Neural network,t-SNE (2D),0.2516098441,0.2291352046
+rainfed,2018-11-01,Neural network,t-SNE (2D),0.2150262198,0.1995021054
+rainfed,2018-12-01,Neural network,t-SNE (2D),0.2500700135,0.2191915438
+rainfed,2019-01-01,Neural network,t-SNE (2D),0.2899617124,0.2970571501
+rainfed,2019-02-01,Neural network,t-SNE (2D),0.3485975039,0.3038557296
+rainfed,2019-03-01,Neural network,t-SNE (2D),0.3181171073,0.2916966956
+rainfed,2019-04-01,Neural network,t-SNE (2D),0.2886978826,0.249998142
+rainfed,2019-05-01,Neural network,t-SNE (2D),0.2394805897,0.2188306733
+rainfed,2019-06-01,Neural network,t-SNE (2D),0.213729825,0.2002817495
+rainfed,2019-07-01,Neural network,t-SNE (2D),0.2856198448,0.294665001
+rainfed,2019-08-01,Neural network,t-SNE (2D),0.3273499552,0.3119700482
+rainfed,2019-09-01,Neural network,t-SNE (2D),0.3054457233,0.2951079079
+rainfed,2019-10-01,Neural network,t-SNE (2D),0.2717675918,0.2357972803
+rainfed,2019-11-01,Neural network,t-SNE (2D),0.2496513988,0.2028740664
+rainfed,2019-12-01,Neural network,t-SNE (2D),0.2716246674,0.2237750822
+rainfed,2020-01-01,Neural network,t-SNE (2D),0.3184069452,0.2998676602
+rainfed,2020-02-01,Neural network,t-SNE (2D),0.2709156672,0.2824035867
+rainfed,2020-03-01,Neural network,t-SNE (2D),0.3352780703,0.3010255115
+rainfed,2020-04-01,Neural network,t-SNE (2D),0.3418524509,0.2654745911
+rainfed,2020-05-01,Neural network,t-SNE (2D),0.2956925028,0.2321170946
+rainfed,2020-06-01,Neural network,t-SNE (2D),0.2516930396,0.2373284159
+rainfed,2020-07-01,Neural network,t-SNE (2D),0.2898986735,0.3027488644
+rainfed,2020-08-01,Neural network,t-SNE (2D),0.3515932572,0.325402529
+rainfed,2020-09-01,Neural network,t-SNE (2D),0.3487038586,0.3004250863
+rainfed,2020-10-01,Neural network,t-SNE (2D),0.2128438307,0.2286085429
+rainfed,2020-11-01,Neural network,t-SNE (2D),0.2410592147,0.2528605866
+rainfed,2020-12-01,Neural network,t-SNE (2D),0.290014307,0.2770387714
+rainfed,2021-01-01,Neural network,t-SNE (2D),0.2821845108,0.2664800999
+rainfed,2021-02-01,Neural network,t-SNE (2D),0.2799934739,0.2774748371
+rainfed,2021-03-01,Neural network,t-SNE (2D),0.2942253638,0.2817560161
+rainfed,2021-04-01,Neural network,t-SNE (2D),0.2626417971,0.2496572003
+rainfed,2021-05-01,Neural network,t-SNE (2D),0.2372172587,0.2186591686
+rainfed,2021-06-01,Neural network,t-SNE (2D),0.2211718658,0.2096507039
+rainfed,2021-07-01,Neural network,t-SNE (2D),0.2942568438,0.3037571335
+rainfed,2021-08-01,Neural network,t-SNE (2D),0.319605576,0.3077291035
+rainfed,2021-09-01,Neural network,t-SNE (2D),0.335411178,0.3202312367
+rainfed,2021-10-01,Neural network,t-SNE (2D),0.2834228721,0.2309211923
+rainfed,2021-11-01,Neural network,t-SNE (2D),0.2051325266,0.2013621436
+rainfed,2021-12-01,Neural network,t-SNE (2D),0.2127923155,0.2338252669
+rainfed,2022-01-01,Neural network,t-SNE (2D),0.359028286,0.3010638245
+rainfed,2022-02-01,Neural network,t-SNE (2D),0.3192904539,0.2931570228
+rainfed,2022-03-01,Neural network,t-SNE (2D),0.2913185665,0.250434473
+rainfed,2022-04-01,Neural network,t-SNE (2D),0.2065121226,0.2183040802
+rainfed,2022-05-01,Neural network,t-SNE (2D),0.200380365,0.2033754955
+rainfed,2022-06-01,Neural network,t-SNE (2D),0.2206414327,0.2055702783
+rainfed,2022-07-01,Neural network,t-SNE (2D),0.3290080121,0.3234250494
+rainfed,2022-08-01,Neural network,t-SNE (2D),0.3489103452,0.3186106932
+rainfed,2022-09-01,Neural network,t-SNE (2D),0.3340641385,0.2993828908
+rainfed,2022-10-01,Neural network,t-SNE (2D),0.2594611444,0.2341671081
+rainfed,2022-11-01,Neural network,t-SNE (2D),0.2768966518,0.202157246
+rainfed,2022-12-01,Neural network,t-SNE (2D),0.2258793362,0.2432621525
+rainfed,2014-10-01,Random Forest,t-SNE (3D),0.2792555599,0.2411025645
+rainfed,2014-11-01,Random Forest,t-SNE (3D),0.2493861798,0.2247265732
+rainfed,2014-12-01,Random Forest,t-SNE (3D),0.2083430383,0.2090307791
+rainfed,2015-01-01,Random Forest,t-SNE (3D),0.2758653017,0.2557155843
+rainfed,2015-02-01,Random Forest,t-SNE (3D),0.3169744048,0.2986843213
+rainfed,2015-03-01,Random Forest,t-SNE (3D),0.3441433693,0.3150629368
+rainfed,2015-04-01,Random Forest,t-SNE (3D),0.3091100436,0.2879823674
+rainfed,2015-05-01,Random Forest,t-SNE (3D),0.2576648542,0.2341806682
+rainfed,2015-06-01,Random Forest,t-SNE (3D),0.2126138513,0.2192928631
+rainfed,2015-07-01,Random Forest,t-SNE (3D),0.3012530879,0.2986948631
+rainfed,2015-08-01,Random Forest,t-SNE (3D),0.3496056991,0.3216740612
+rainfed,2015-09-01,Random Forest,t-SNE (3D),0.3184552836,0.2914997088
+rainfed,2015-10-01,Random Forest,t-SNE (3D),0.2882666849,0.2395986781
+rainfed,2015-11-01,Random Forest,t-SNE (3D),0.2563057375,0.2225600007
+rainfed,2015-12-01,Random Forest,t-SNE (3D),0.2597446253,0.2351799647
+rainfed,2016-01-01,Random Forest,t-SNE (3D),0.2914786847,0.2688895177
+rainfed,2016-02-01,Random Forest,t-SNE (3D),0.2738130618,0.25664704
+rainfed,2016-03-01,Random Forest,t-SNE (3D),0.2920384984,0.2997006071
+rainfed,2016-04-01,Random Forest,t-SNE (3D),0.2628841744,0.2518953788
+rainfed,2016-05-01,Random Forest,t-SNE (3D),0.2351618983,0.2212900772
+rainfed,2016-06-01,Random Forest,t-SNE (3D),0.2494157128,0.2198435279
+rainfed,2016-07-01,Random Forest,t-SNE (3D),0.3163738246,0.3069053509
+rainfed,2016-08-01,Random Forest,t-SNE (3D),0.3224987206,0.2951896969
+rainfed,2016-09-01,Random Forest,t-SNE (3D),0.2872892636,0.2914262684
+rainfed,2016-10-01,Random Forest,t-SNE (3D),0.2368988702,0.2211414484
+rainfed,2016-11-01,Random Forest,t-SNE (3D),0.2079666053,0.2082711003
+rainfed,2016-12-01,Random Forest,t-SNE (3D),0.2093824103,0.2155264963
+rainfed,2017-01-01,Random Forest,t-SNE (3D),0.2654398782,0.2971422046
+rainfed,2017-02-01,Random Forest,t-SNE (3D),0.3171042451,0.270400091
+rainfed,2017-03-01,Random Forest,t-SNE (3D),0.2652783668,0.263879737
+rainfed,2017-04-01,Random Forest,t-SNE (3D),0.2522992762,0.2440585349
+rainfed,2017-05-01,Random Forest,t-SNE (3D),0.2889779769,0.2253352368
+rainfed,2017-06-01,Random Forest,t-SNE (3D),0.2416724846,0.2222984111
+rainfed,2017-07-01,Random Forest,t-SNE (3D),0.3099106914,0.2978060175
+rainfed,2017-08-01,Random Forest,t-SNE (3D),0.3269555018,0.3282226715
+rainfed,2017-09-01,Random Forest,t-SNE (3D),0.2892513788,0.2909452091
+rainfed,2017-10-01,Random Forest,t-SNE (3D),0.2045641906,0.2196868707
+rainfed,2017-11-01,Random Forest,t-SNE (3D),0.2189984113,0.21593645
+rainfed,2017-12-01,Random Forest,t-SNE (3D),0.2362687251,0.2107216845
+rainfed,2018-01-01,Random Forest,t-SNE (3D),0.2421802966,0.2422562798
+rainfed,2018-02-01,Random Forest,t-SNE (3D),0.2851467024,0.2576627057
+rainfed,2018-03-01,Random Forest,t-SNE (3D),0.2685672402,0.2462631237
+rainfed,2018-04-01,Random Forest,t-SNE (3D),0.2578632164,0.2814057239
+rainfed,2018-05-01,Random Forest,t-SNE (3D),0.2439482901,0.2235233237
+rainfed,2018-06-01,Random Forest,t-SNE (3D),0.2207200464,0.2196862999
+rainfed,2018-07-01,Random Forest,t-SNE (3D),0.3016531074,0.3051634644
+rainfed,2018-08-01,Random Forest,t-SNE (3D),0.3215931092,0.2985925025
+rainfed,2018-09-01,Random Forest,t-SNE (3D),0.2671793719,0.2874647742
+rainfed,2018-10-01,Random Forest,t-SNE (3D),0.2516098441,0.2320558602
+rainfed,2018-11-01,Random Forest,t-SNE (3D),0.2150262198,0.2113403132
+rainfed,2018-12-01,Random Forest,t-SNE (3D),0.2500700135,0.2211191761
+rainfed,2019-01-01,Random Forest,t-SNE (3D),0.2899617124,0.2941438407
+rainfed,2019-02-01,Random Forest,t-SNE (3D),0.3485975039,0.3081969018
+rainfed,2019-03-01,Random Forest,t-SNE (3D),0.3181171073,0.3225851114
+rainfed,2019-04-01,Random Forest,t-SNE (3D),0.2886978826,0.2917752149
+rainfed,2019-05-01,Random Forest,t-SNE (3D),0.2394805897,0.223896525
+rainfed,2019-06-01,Random Forest,t-SNE (3D),0.213729825,0.2136026141
+rainfed,2019-07-01,Random Forest,t-SNE (3D),0.2856198448,0.3001707793
+rainfed,2019-08-01,Random Forest,t-SNE (3D),0.3273499552,0.3038639326
+rainfed,2019-09-01,Random Forest,t-SNE (3D),0.3054457233,0.2968911263
+rainfed,2019-10-01,Random Forest,t-SNE (3D),0.2717675918,0.24455133
+rainfed,2019-11-01,Random Forest,t-SNE (3D),0.2496513988,0.2456343619
+rainfed,2019-12-01,Random Forest,t-SNE (3D),0.2716246674,0.2173159511
+rainfed,2020-01-01,Random Forest,t-SNE (3D),0.3184069452,0.2973740345
+rainfed,2020-02-01,Random Forest,t-SNE (3D),0.2709156672,0.2851038558
+rainfed,2020-03-01,Random Forest,t-SNE (3D),0.3352780703,0.2883598514
+rainfed,2020-04-01,Random Forest,t-SNE (3D),0.3418524509,0.2607755966
+rainfed,2020-05-01,Random Forest,t-SNE (3D),0.2956925028,0.2536305079
+rainfed,2020-06-01,Random Forest,t-SNE (3D),0.2516930396,0.2403348394
+rainfed,2020-07-01,Random Forest,t-SNE (3D),0.2898986735,0.3012052106
+rainfed,2020-08-01,Random Forest,t-SNE (3D),0.3515932572,0.3426038773
+rainfed,2020-09-01,Random Forest,t-SNE (3D),0.3487038586,0.3114143933
+rainfed,2020-10-01,Random Forest,t-SNE (3D),0.2128438307,0.226320398
+rainfed,2020-11-01,Random Forest,t-SNE (3D),0.2410592147,0.2237428731
+rainfed,2020-12-01,Random Forest,t-SNE (3D),0.290014307,0.2446685706
+rainfed,2021-01-01,Random Forest,t-SNE (3D),0.2821845108,0.2823127017
+rainfed,2021-02-01,Random Forest,t-SNE (3D),0.2799934739,0.2851463946
+rainfed,2021-03-01,Random Forest,t-SNE (3D),0.2942253638,0.2806824933
+rainfed,2021-04-01,Random Forest,t-SNE (3D),0.2626417971,0.258335236
+rainfed,2021-05-01,Random Forest,t-SNE (3D),0.2372172587,0.2269606867
+rainfed,2021-06-01,Random Forest,t-SNE (3D),0.2211718658,0.2285347889
+rainfed,2021-07-01,Random Forest,t-SNE (3D),0.2942568438,0.2958575751
+rainfed,2021-08-01,Random Forest,t-SNE (3D),0.319605576,0.2902653171
+rainfed,2021-09-01,Random Forest,t-SNE (3D),0.335411178,0.3293482472
+rainfed,2021-10-01,Random Forest,t-SNE (3D),0.2834228721,0.239410423
+rainfed,2021-11-01,Random Forest,t-SNE (3D),0.2051325266,0.2139928509
+rainfed,2021-12-01,Random Forest,t-SNE (3D),0.2127923155,0.2379599617
+rainfed,2022-01-01,Random Forest,t-SNE (3D),0.359028286,0.2956950266
+rainfed,2022-02-01,Random Forest,t-SNE (3D),0.3192904539,0.2794363626
+rainfed,2022-03-01,Random Forest,t-SNE (3D),0.2913185665,0.2485593675
+rainfed,2022-04-01,Random Forest,t-SNE (3D),0.2065121226,0.2096541144
+rainfed,2022-05-01,Random Forest,t-SNE (3D),0.200380365,0.223012357
+rainfed,2022-06-01,Random Forest,t-SNE (3D),0.2206414327,0.2194235988
+rainfed,2022-07-01,Random Forest,t-SNE (3D),0.3290080121,0.3263060804
+rainfed,2022-08-01,Random Forest,t-SNE (3D),0.3489103452,0.3246551884
+rainfed,2022-09-01,Random Forest,t-SNE (3D),0.3340641385,0.317614693
+rainfed,2022-10-01,Random Forest,t-SNE (3D),0.2594611444,0.2443134772
+rainfed,2022-11-01,Random Forest,t-SNE (3D),0.2768966518,0.2282436537
+rainfed,2022-12-01,Random Forest,t-SNE (3D),0.2258793362,0.2335903698
+rainfed,2014-10-01,Gradient Boosting,t-SNE (3D),0.2792555599,0.2405474868
+rainfed,2014-11-01,Gradient Boosting,t-SNE (3D),0.2493861798,0.2263792733
+rainfed,2014-12-01,Gradient Boosting,t-SNE (3D),0.2083430383,0.206657707
+rainfed,2015-01-01,Gradient Boosting,t-SNE (3D),0.2758653017,0.2582173084
+rainfed,2015-02-01,Gradient Boosting,t-SNE (3D),0.3169744048,0.3032822254
+rainfed,2015-03-01,Gradient Boosting,t-SNE (3D),0.3441433693,0.3220818216
+rainfed,2015-04-01,Gradient Boosting,t-SNE (3D),0.3091100436,0.2816782011
+rainfed,2015-05-01,Gradient Boosting,t-SNE (3D),0.2576648542,0.2283600357
+rainfed,2015-06-01,Gradient Boosting,t-SNE (3D),0.2126138513,0.2124553478
+rainfed,2015-07-01,Gradient Boosting,t-SNE (3D),0.3012530879,0.3005511688
+rainfed,2015-08-01,Gradient Boosting,t-SNE (3D),0.3496056991,0.3238496022
+rainfed,2015-09-01,Gradient Boosting,t-SNE (3D),0.3184552836,0.2867240892
+rainfed,2015-10-01,Gradient Boosting,t-SNE (3D),0.2882666849,0.2381948023
+rainfed,2015-11-01,Gradient Boosting,t-SNE (3D),0.2563057375,0.2224172949
+rainfed,2015-12-01,Gradient Boosting,t-SNE (3D),0.2597446253,0.2334977592
+rainfed,2016-01-01,Gradient Boosting,t-SNE (3D),0.2914786847,0.2719156389
+rainfed,2016-02-01,Gradient Boosting,t-SNE (3D),0.2738130618,0.2579876052
+rainfed,2016-03-01,Gradient Boosting,t-SNE (3D),0.2920384984,0.3184579234
+rainfed,2016-04-01,Gradient Boosting,t-SNE (3D),0.2628841744,0.2520610487
+rainfed,2016-05-01,Gradient Boosting,t-SNE (3D),0.2351618983,0.217520001
+rainfed,2016-06-01,Gradient Boosting,t-SNE (3D),0.2494157128,0.2147042692
+rainfed,2016-07-01,Gradient Boosting,t-SNE (3D),0.3163738246,0.2999967151
+rainfed,2016-08-01,Gradient Boosting,t-SNE (3D),0.3224987206,0.2999996218
+rainfed,2016-09-01,Gradient Boosting,t-SNE (3D),0.2872892636,0.283707039
+rainfed,2016-10-01,Gradient Boosting,t-SNE (3D),0.2368988702,0.2251442942
+rainfed,2016-11-01,Gradient Boosting,t-SNE (3D),0.2079666053,0.2137271664
+rainfed,2016-12-01,Gradient Boosting,t-SNE (3D),0.2093824103,0.2009681631
+rainfed,2017-01-01,Gradient Boosting,t-SNE (3D),0.2654398782,0.2964236503
+rainfed,2017-02-01,Gradient Boosting,t-SNE (3D),0.3171042451,0.2792467105
+rainfed,2017-03-01,Gradient Boosting,t-SNE (3D),0.2652783668,0.2753184793
+rainfed,2017-04-01,Gradient Boosting,t-SNE (3D),0.2522992762,0.2426661059
+rainfed,2017-05-01,Gradient Boosting,t-SNE (3D),0.2889779769,0.2173012313
+rainfed,2017-06-01,Gradient Boosting,t-SNE (3D),0.2416724846,0.2147042692
+rainfed,2017-07-01,Gradient Boosting,t-SNE (3D),0.3099106914,0.2974882565
+rainfed,2017-08-01,Gradient Boosting,t-SNE (3D),0.3269555018,0.3338810008
+rainfed,2017-09-01,Gradient Boosting,t-SNE (3D),0.2892513788,0.283707039
+rainfed,2017-10-01,Gradient Boosting,t-SNE (3D),0.2045641906,0.2134474801
+rainfed,2017-11-01,Gradient Boosting,t-SNE (3D),0.2189984113,0.2165040361
+rainfed,2017-12-01,Gradient Boosting,t-SNE (3D),0.2362687251,0.2098012071
+rainfed,2018-01-01,Gradient Boosting,t-SNE (3D),0.2421802966,0.2356591568
+rainfed,2018-02-01,Gradient Boosting,t-SNE (3D),0.2851467024,0.2597534293
+rainfed,2018-03-01,Gradient Boosting,t-SNE (3D),0.2685672402,0.2383490695
+rainfed,2018-04-01,Gradient Boosting,t-SNE (3D),0.2578632164,0.2781152495
+rainfed,2018-05-01,Gradient Boosting,t-SNE (3D),0.2439482901,0.2176103289
+rainfed,2018-06-01,Gradient Boosting,t-SNE (3D),0.2207200464,0.2184449753
+rainfed,2018-07-01,Gradient Boosting,t-SNE (3D),0.3016531074,0.2909852814
+rainfed,2018-08-01,Gradient Boosting,t-SNE (3D),0.3215931092,0.2975140017
+rainfed,2018-09-01,Gradient Boosting,t-SNE (3D),0.2671793719,0.2770855663
+rainfed,2018-10-01,Gradient Boosting,t-SNE (3D),0.2516098441,0.2291473407
+rainfed,2018-11-01,Gradient Boosting,t-SNE (3D),0.2150262198,0.2194368524
+rainfed,2018-12-01,Gradient Boosting,t-SNE (3D),0.2500700135,0.2194273696
+rainfed,2019-01-01,Gradient Boosting,t-SNE (3D),0.2899617124,0.2971302983
+rainfed,2019-02-01,Gradient Boosting,t-SNE (3D),0.3485975039,0.3087014917
+rainfed,2019-03-01,Gradient Boosting,t-SNE (3D),0.3181171073,0.3220818216
+rainfed,2019-04-01,Gradient Boosting,t-SNE (3D),0.2886978826,0.2816782011
+rainfed,2019-05-01,Gradient Boosting,t-SNE (3D),0.2394805897,0.2305509231
+rainfed,2019-06-01,Gradient Boosting,t-SNE (3D),0.213729825,0.2193707399
+rainfed,2019-07-01,Gradient Boosting,t-SNE (3D),0.2856198448,0.2970872396
+rainfed,2019-08-01,Gradient Boosting,t-SNE (3D),0.3273499552,0.3080262262
+rainfed,2019-09-01,Gradient Boosting,t-SNE (3D),0.3054457233,0.2924940783
+rainfed,2019-10-01,Gradient Boosting,t-SNE (3D),0.2717675918,0.2501480652
+rainfed,2019-11-01,Gradient Boosting,t-SNE (3D),0.2496513988,0.230991544
+rainfed,2019-12-01,Gradient Boosting,t-SNE (3D),0.2716246674,0.2112984236
+rainfed,2020-01-01,Gradient Boosting,t-SNE (3D),0.3184069452,0.3013959278
+rainfed,2020-02-01,Gradient Boosting,t-SNE (3D),0.2709156672,0.2870934728
+rainfed,2020-03-01,Gradient Boosting,t-SNE (3D),0.3352780703,0.2846458169
+rainfed,2020-04-01,Gradient Boosting,t-SNE (3D),0.3418524509,0.2624941311
+rainfed,2020-05-01,Gradient Boosting,t-SNE (3D),0.2956925028,0.2504541598
+rainfed,2020-06-01,Gradient Boosting,t-SNE (3D),0.2516930396,0.2334637994
+rainfed,2020-07-01,Gradient Boosting,t-SNE (3D),0.2898986735,0.3053874432
+rainfed,2020-08-01,Gradient Boosting,t-SNE (3D),0.3515932572,0.3682312743
+rainfed,2020-09-01,Gradient Boosting,t-SNE (3D),0.3487038586,0.3260583225
+rainfed,2020-10-01,Gradient Boosting,t-SNE (3D),0.2128438307,0.2236291264
+rainfed,2020-11-01,Gradient Boosting,t-SNE (3D),0.2410592147,0.2233845658
+rainfed,2020-12-01,Gradient Boosting,t-SNE (3D),0.290014307,0.2433540579
+rainfed,2021-01-01,Gradient Boosting,t-SNE (3D),0.2821845108,0.2725633902
+rainfed,2021-02-01,Gradient Boosting,t-SNE (3D),0.2799934739,0.2897613536
+rainfed,2021-03-01,Gradient Boosting,t-SNE (3D),0.2942253638,0.2907990137
+rainfed,2021-04-01,Gradient Boosting,t-SNE (3D),0.2626417971,0.25619167
+rainfed,2021-05-01,Gradient Boosting,t-SNE (3D),0.2372172587,0.2333180027
+rainfed,2021-06-01,Gradient Boosting,t-SNE (3D),0.2211718658,0.2205063097
+rainfed,2021-07-01,Gradient Boosting,t-SNE (3D),0.2942568438,0.2983176057
+rainfed,2021-08-01,Gradient Boosting,t-SNE (3D),0.319605576,0.300828971
+rainfed,2021-09-01,Gradient Boosting,t-SNE (3D),0.335411178,0.3689430172
+rainfed,2021-10-01,Gradient Boosting,t-SNE (3D),0.2834228721,0.2388588396
+rainfed,2021-11-01,Gradient Boosting,t-SNE (3D),0.2051325266,0.220211728
+rainfed,2021-12-01,Gradient Boosting,t-SNE (3D),0.2127923155,0.2362125675
+rainfed,2022-01-01,Gradient Boosting,t-SNE (3D),0.359028286,0.3016573549
+rainfed,2022-02-01,Gradient Boosting,t-SNE (3D),0.3192904539,0.2945764016
+rainfed,2022-03-01,Gradient Boosting,t-SNE (3D),0.2913185665,0.2608153608
+rainfed,2022-04-01,Gradient Boosting,t-SNE (3D),0.2065121226,0.2084767503
+rainfed,2022-05-01,Gradient Boosting,t-SNE (3D),0.200380365,0.2176103289
+rainfed,2022-06-01,Gradient Boosting,t-SNE (3D),0.2206414327,0.2132765782
+rainfed,2022-07-01,Gradient Boosting,t-SNE (3D),0.3290080121,0.3387470368
+rainfed,2022-08-01,Gradient Boosting,t-SNE (3D),0.3489103452,0.3434967156
+rainfed,2022-09-01,Gradient Boosting,t-SNE (3D),0.3340641385,0.3270430904
+rainfed,2022-10-01,Gradient Boosting,t-SNE (3D),0.2594611444,0.2381948023
+rainfed,2022-11-01,Gradient Boosting,t-SNE (3D),0.2768966518,0.2249044731
+rainfed,2022-12-01,Gradient Boosting,t-SNE (3D),0.2258793362,0.2279672107
+rainfed,2014-10-01,Neural network,t-SNE (3D),0.2792555599,0.2400475872
+rainfed,2014-11-01,Neural network,t-SNE (3D),0.2493861798,0.2060202476
+rainfed,2014-12-01,Neural network,t-SNE (3D),0.2083430383,0.2082784038
+rainfed,2015-01-01,Neural network,t-SNE (3D),0.2758653017,0.2519296667
+rainfed,2015-02-01,Neural network,t-SNE (3D),0.3169744048,0.3098864808
+rainfed,2015-03-01,Neural network,t-SNE (3D),0.3441433693,0.3013520208
+rainfed,2015-04-01,Neural network,t-SNE (3D),0.3091100436,0.2686175961
+rainfed,2015-05-01,Neural network,t-SNE (3D),0.2576648542,0.2278459237
+rainfed,2015-06-01,Neural network,t-SNE (3D),0.2126138513,0.2138726597
+rainfed,2015-07-01,Neural network,t-SNE (3D),0.3012530879,0.3019411907
+rainfed,2015-08-01,Neural network,t-SNE (3D),0.3496056991,0.3146337607
+rainfed,2015-09-01,Neural network,t-SNE (3D),0.3184552836,0.2902255453
+rainfed,2015-10-01,Neural network,t-SNE (3D),0.2882666849,0.2362408875
+rainfed,2015-11-01,Neural network,t-SNE (3D),0.2563057375,0.2083226613
+rainfed,2015-12-01,Neural network,t-SNE (3D),0.2597446253,0.2347664465
+rainfed,2016-01-01,Neural network,t-SNE (3D),0.2914786847,0.2647311269
+rainfed,2016-02-01,Neural network,t-SNE (3D),0.2738130618,0.2576263522
+rainfed,2016-03-01,Neural network,t-SNE (3D),0.2920384984,0.2994063923
+rainfed,2016-04-01,Neural network,t-SNE (3D),0.2628841744,0.2509642551
+rainfed,2016-05-01,Neural network,t-SNE (3D),0.2351618983,0.2116878148
+rainfed,2016-06-01,Neural network,t-SNE (3D),0.2494157128,0.2135259366
+rainfed,2016-07-01,Neural network,t-SNE (3D),0.3163738246,0.3072790501
+rainfed,2016-08-01,Neural network,t-SNE (3D),0.3224987206,0.306156402
+rainfed,2016-09-01,Neural network,t-SNE (3D),0.2872892636,0.2902837933
+rainfed,2016-10-01,Neural network,t-SNE (3D),0.2368988702,0.2220029453
+rainfed,2016-11-01,Neural network,t-SNE (3D),0.2079666053,0.2007165558
+rainfed,2016-12-01,Neural network,t-SNE (3D),0.2093824103,0.196212735
+rainfed,2017-01-01,Neural network,t-SNE (3D),0.2654398782,0.3106286122
+rainfed,2017-02-01,Neural network,t-SNE (3D),0.3171042451,0.2890781776
+rainfed,2017-03-01,Neural network,t-SNE (3D),0.2652783668,0.2786267936
+rainfed,2017-04-01,Neural network,t-SNE (3D),0.2522992762,0.2420312558
+rainfed,2017-05-01,Neural network,t-SNE (3D),0.2889779769,0.2190771214
+rainfed,2017-06-01,Neural network,t-SNE (3D),0.2416724846,0.2135469879
+rainfed,2017-07-01,Neural network,t-SNE (3D),0.3099106914,0.2984791059
+rainfed,2017-08-01,Neural network,t-SNE (3D),0.3269555018,0.3169217287
+rainfed,2017-09-01,Neural network,t-SNE (3D),0.2892513788,0.2904022386
+rainfed,2017-10-01,Neural network,t-SNE (3D),0.2045641906,0.2213581148
+rainfed,2017-11-01,Neural network,t-SNE (3D),0.2189984113,0.1952309116
+rainfed,2017-12-01,Neural network,t-SNE (3D),0.2362687251,0.2087069784
+rainfed,2018-01-01,Neural network,t-SNE (3D),0.2421802966,0.2289195182
+rainfed,2018-02-01,Neural network,t-SNE (3D),0.2851467024,0.2638278306
+rainfed,2018-03-01,Neural network,t-SNE (3D),0.2685672402,0.2579406518
+rainfed,2018-04-01,Neural network,t-SNE (3D),0.2578632164,0.2626203146
+rainfed,2018-05-01,Neural network,t-SNE (3D),0.2439482901,0.2115600144
+rainfed,2018-06-01,Neural network,t-SNE (3D),0.2207200464,0.210823308
+rainfed,2018-07-01,Neural network,t-SNE (3D),0.3016531074,0.2956248978
+rainfed,2018-08-01,Neural network,t-SNE (3D),0.3215931092,0.3010090543
+rainfed,2018-09-01,Neural network,t-SNE (3D),0.2671793719,0.2874594181
+rainfed,2018-10-01,Neural network,t-SNE (3D),0.2516098441,0.2319759677
+rainfed,2018-11-01,Neural network,t-SNE (3D),0.2150262198,0.2080724411
+rainfed,2018-12-01,Neural network,t-SNE (3D),0.2500700135,0.2173096253
+rainfed,2019-01-01,Neural network,t-SNE (3D),0.2899617124,0.3073872294
+rainfed,2019-02-01,Neural network,t-SNE (3D),0.3485975039,0.313207573
+rainfed,2019-03-01,Neural network,t-SNE (3D),0.3181171073,0.3017939706
+rainfed,2019-04-01,Neural network,t-SNE (3D),0.2886978826,0.2645040125
+rainfed,2019-05-01,Neural network,t-SNE (3D),0.2394805897,0.2205482601
+rainfed,2019-06-01,Neural network,t-SNE (3D),0.213729825,0.2064228584
+rainfed,2019-07-01,Neural network,t-SNE (3D),0.2856198448,0.2932501354
+rainfed,2019-08-01,Neural network,t-SNE (3D),0.3273499552,0.3140914532
+rainfed,2019-09-01,Neural network,t-SNE (3D),0.3054457233,0.2947104747
+rainfed,2019-10-01,Neural network,t-SNE (3D),0.2717675918,0.2420256251
+rainfed,2019-11-01,Neural network,t-SNE (3D),0.2496513988,0.2089982124
+rainfed,2019-12-01,Neural network,t-SNE (3D),0.2716246674,0.2222685248
+rainfed,2020-01-01,Neural network,t-SNE (3D),0.3184069452,0.3121029522
+rainfed,2020-02-01,Neural network,t-SNE (3D),0.2709156672,0.2923439317
+rainfed,2020-03-01,Neural network,t-SNE (3D),0.3352780703,0.313686794
+rainfed,2020-04-01,Neural network,t-SNE (3D),0.3418524509,0.2763011801
+rainfed,2020-05-01,Neural network,t-SNE (3D),0.2956925028,0.2596876758
+rainfed,2020-06-01,Neural network,t-SNE (3D),0.2516930396,0.2392361475
+rainfed,2020-07-01,Neural network,t-SNE (3D),0.2898986735,0.3018205074
+rainfed,2020-08-01,Neural network,t-SNE (3D),0.3515932572,0.3248558671
+rainfed,2020-09-01,Neural network,t-SNE (3D),0.3487038586,0.300167427
+rainfed,2020-10-01,Neural network,t-SNE (3D),0.2128438307,0.2251103506
+rainfed,2020-11-01,Neural network,t-SNE (3D),0.2410592147,0.2083389363
+rainfed,2020-12-01,Neural network,t-SNE (3D),0.290014307,0.2627762082
+rainfed,2021-01-01,Neural network,t-SNE (3D),0.2821845108,0.2768776182
+rainfed,2021-02-01,Neural network,t-SNE (3D),0.2799934739,0.2902363992
+rainfed,2021-03-01,Neural network,t-SNE (3D),0.2942253638,0.2821669594
+rainfed,2021-04-01,Neural network,t-SNE (3D),0.2626417971,0.2510845404
+rainfed,2021-05-01,Neural network,t-SNE (3D),0.2372172587,0.2207851877
+rainfed,2021-06-01,Neural network,t-SNE (3D),0.2211718658,0.2157623908
+rainfed,2021-07-01,Neural network,t-SNE (3D),0.2942568438,0.3026617368
+rainfed,2021-08-01,Neural network,t-SNE (3D),0.319605576,0.3049711695
+rainfed,2021-09-01,Neural network,t-SNE (3D),0.335411178,0.3190239062
+rainfed,2021-10-01,Neural network,t-SNE (3D),0.2834228721,0.2341715036
+rainfed,2021-11-01,Neural network,t-SNE (3D),0.2051325266,0.203850081
+rainfed,2021-12-01,Neural network,t-SNE (3D),0.2127923155,0.2255981618
+rainfed,2022-01-01,Neural network,t-SNE (3D),0.359028286,0.3134586025
+rainfed,2022-02-01,Neural network,t-SNE (3D),0.3192904539,0.2916567732
+rainfed,2022-03-01,Neural network,t-SNE (3D),0.2913185665,0.2560104764
+rainfed,2022-04-01,Neural network,t-SNE (3D),0.2065121226,0.2163147221
+rainfed,2022-05-01,Neural network,t-SNE (3D),0.200380365,0.2108135461
+rainfed,2022-06-01,Neural network,t-SNE (3D),0.2206414327,0.2100480837
+rainfed,2022-07-01,Neural network,t-SNE (3D),0.3290080121,0.321716325
+rainfed,2022-08-01,Neural network,t-SNE (3D),0.3489103452,0.3168884966
+rainfed,2022-09-01,Neural network,t-SNE (3D),0.3340641385,0.2995145495
+rainfed,2022-10-01,Neural network,t-SNE (3D),0.2594611444,0.2389414756
+rainfed,2022-11-01,Neural network,t-SNE (3D),0.2768966518,0.2085525331
+rainfed,2022-12-01,Neural network,t-SNE (3D),0.2258793362,0.2383078897
